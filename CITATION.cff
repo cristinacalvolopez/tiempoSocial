@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usa tiempoSocial, cítelo con estos datos."
+type: software
+title: "tiempoSocial: análisis temporal de fenómenos sociológicos en jamovi"
+authors:
+  - family-names: "Calvo López"
+    given-names: "Cristina"
+    affiliation: "Universidad Nacional de Educación a Distancia (UNED)"
+date-released: 2026-12-29
+license: GPL-3.0-or-later
+url: "https://github.com/cristinacalvolopez/tiempoSocial"
+repository-code: "https://github.com/cristinacalvolopez/tiempoSocial"
+abstract: "Módulo de jamovi en castellano para explorar, describir e interpretar series temporales y datos longitudinales en ciencias sociales."
+keywords:
+  - jamovi
+  - series temporales
+  - datos longitudinales
+  - sociología
