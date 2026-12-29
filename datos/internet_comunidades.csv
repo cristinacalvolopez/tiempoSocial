@@ -1,0 +1,221 @@
+comunidad,anio,internet
+España,2015,78.7
+España,2016,80.6
+España,2017,84.6
+España,2018,86.1
+España,2019,90.7
+España,2020,93.2
+España,2021,93.9
+España,2022,94.5
+España,2023,95.4
+España,2024,95.8
+España,2025,96.3
+Andalucía,2015,74.1
+Andalucía,2016,78.8
+Andalucía,2017,83.9
+Andalucía,2018,84.8
+Andalucía,2019,89.4
+Andalucía,2020,92.4
+Andalucía,2021,92.8
+Andalucía,2022,93.1
+Andalucía,2023,94.8
+Andalucía,2024,95.0
+Andalucía,2025,94.7
+Aragón,2015,79.8
+Aragón,2016,83.9
+Aragón,2017,89.8
+Aragón,2018,89.2
+Aragón,2019,91.8
+Aragón,2020,94.2
+Aragón,2021,94.8
+Aragón,2022,94.6
+Aragón,2023,95.5
+Aragón,2024,96.2
+Aragón,2025,97.3
+Asturias,2015,78.3
+Asturias,2016,76.7
+Asturias,2017,82.3
+Asturias,2018,85.7
+Asturias,2019,89.2
+Asturias,2020,91.1
+Asturias,2021,92.6
+Asturias,2022,92.2
+Asturias,2023,95.4
+Asturias,2024,92.8
+Asturias,2025,93.3
+Illes Balears,2015,82.6
+Illes Balears,2016,81.7
+Illes Balears,2017,88.5
+Illes Balears,2018,89.8
+Illes Balears,2019,94.1
+Illes Balears,2020,94.3
+Illes Balears,2021,95.1
+Illes Balears,2022,97.1
+Illes Balears,2023,97.2
+Illes Balears,2024,96.3
+Illes Balears,2025,97.3
+Canarias,2015,75.7
+Canarias,2016,78.7
+Canarias,2017,83.5
+Canarias,2018,84.6
+Canarias,2019,89.7
+Canarias,2020,91.6
+Canarias,2021,93.3
+Canarias,2022,93.9
+Canarias,2023,96.2
+Canarias,2024,96.1
+Canarias,2025,96.4
+Cantabria,2015,78.8
+Cantabria,2016,80.1
+Cantabria,2017,82.7
+Cantabria,2018,82.3
+Cantabria,2019,89.1
+Cantabria,2020,91.7
+Cantabria,2021,92.5
+Cantabria,2022,92.2
+Cantabria,2023,93.7
+Cantabria,2024,94.3
+Cantabria,2025,96.7
+Castilla y León,2015,77.6
+Castilla y León,2016,77.0
+Castilla y León,2017,81.3
+Castilla y León,2018,82.5
+Castilla y León,2019,88.6
+Castilla y León,2020,90.7
+Castilla y León,2021,92.1
+Castilla y León,2022,92.3
+Castilla y León,2023,94.3
+Castilla y León,2024,94.7
+Castilla y León,2025,96.0
+Castilla-La Mancha,2015,74.3
+Castilla-La Mancha,2016,78.0
+Castilla-La Mancha,2017,78.3
+Castilla-La Mancha,2018,80.5
+Castilla-La Mancha,2019,87.2
+Castilla-La Mancha,2020,92.7
+Castilla-La Mancha,2021,92.7
+Castilla-La Mancha,2022,92.9
+Castilla-La Mancha,2023,94.2
+Castilla-La Mancha,2024,95.9
+Castilla-La Mancha,2025,94.8
+Cataluña,2015,83.1
+Cataluña,2016,82.8
+Cataluña,2017,85.7
+Cataluña,2018,88.0
+Cataluña,2019,93.7
+Cataluña,2020,95.7
+Cataluña,2021,95.5
+Cataluña,2022,95.7
+Cataluña,2023,96.8
+Cataluña,2024,97.0
+Cataluña,2025,97.8
+Comunitat Valenciana,2015,77.1
+Comunitat Valenciana,2016,78.4
+Comunitat Valenciana,2017,84.0
+Comunitat Valenciana,2018,86.3
+Comunitat Valenciana,2019,89.7
+Comunitat Valenciana,2020,93.1
+Comunitat Valenciana,2021,94.8
+Comunitat Valenciana,2022,95.4
+Comunitat Valenciana,2023,94.8
+Comunitat Valenciana,2024,95.8
+Comunitat Valenciana,2025,97.2
+Extremadura,2015,72.6
+Extremadura,2016,75.7
+Extremadura,2017,80.2
+Extremadura,2018,82.5
+Extremadura,2019,88.6
+Extremadura,2020,91.6
+Extremadura,2021,90.9
+Extremadura,2022,91.9
+Extremadura,2023,90.9
+Extremadura,2024,92.1
+Extremadura,2025,93.9
+Galicia,2015,71.9
+Galicia,2016,74.6
+Galicia,2017,79.4
+Galicia,2018,80.4
+Galicia,2019,84.0
+Galicia,2020,87.4
+Galicia,2021,90.2
+Galicia,2022,91.7
+Galicia,2023,92.2
+Galicia,2024,92.5
+Galicia,2025,93.9
+Comunidad de Madrid,2015,85.9
+Comunidad de Madrid,2016,86.9
+Comunidad de Madrid,2017,90.0
+Comunidad de Madrid,2018,91.0
+Comunidad de Madrid,2019,94.1
+Comunidad de Madrid,2020,96.0
+Comunidad de Madrid,2021,95.9
+Comunidad de Madrid,2022,96.9
+Comunidad de Madrid,2023,97.4
+Comunidad de Madrid,2024,97.7
+Comunidad de Madrid,2025,98.0
+Región de Murcia,2015,78.0
+Región de Murcia,2016,79.1
+Región de Murcia,2017,84.5
+Región de Murcia,2018,85.7
+Región de Murcia,2019,89.8
+Región de Murcia,2020,90.6
+Región de Murcia,2021,94.8
+Región de Murcia,2022,93.5
+Región de Murcia,2023,96.2
+Región de Murcia,2024,95.4
+Región de Murcia,2025,95.7
+Navarra,2015,79.6
+Navarra,2016,81.9
+Navarra,2017,86.7
+Navarra,2018,88.1
+Navarra,2019,95.0
+Navarra,2020,95.4
+Navarra,2021,93.6
+Navarra,2022,95.4
+Navarra,2023,96.0
+Navarra,2024,95.7
+Navarra,2025,97.1
+País Vasco,2015,81.5
+País Vasco,2016,84.8
+País Vasco,2017,85.7
+País Vasco,2018,86.3
+País Vasco,2019,91.5
+País Vasco,2020,93.4
+País Vasco,2021,93.3
+País Vasco,2022,95.3
+País Vasco,2023,95.3
+País Vasco,2024,95.8
+País Vasco,2025,95.5
+La Rioja,2015,78.7
+La Rioja,2016,80.1
+La Rioja,2017,82.0
+La Rioja,2018,82.8
+La Rioja,2019,89.6
+La Rioja,2020,92.7
+La Rioja,2021,92.5
+La Rioja,2022,93.4
+La Rioja,2023,93.7
+La Rioja,2024,94.3
+La Rioja,2025,96.3
+Ceuta,2015,82.9
+Ceuta,2016,74.7
+Ceuta,2017,81.4
+Ceuta,2018,85.9
+Ceuta,2019,94.9
+Ceuta,2020,95.3
+Ceuta,2021,94.0
+Ceuta,2022,94.3
+Ceuta,2023,94.6
+Ceuta,2024,95.2
+Ceuta,2025,91.6
+Melilla,2015,74.3
+Melilla,2016,79.4
+Melilla,2017,88.0
+Melilla,2018,88.8
+Melilla,2019,87.6
+Melilla,2020,96.7
+Melilla,2021,97.4
+Melilla,2022,99.0
+Melilla,2023,99.3
+Melilla,2024,96.4
+Melilla,2025,98.4

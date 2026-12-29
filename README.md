@@ -48,7 +48,9 @@ Puede usar sus datos en cualquier formato que abra jamovi, como CSV, Excel o SPS
 
 Los meses y los trimestres pueden estar en castellano, inglés, portugués, francés, italiano, catalán, gallego, alemán o euskera. También vale una sola columna con fechas completas, como `2020-03-01`, `3/1/2020`, `Mar 2020` o `2020Q1`: se pone en la casilla «Año». Los datos diarios, semanales o semestrales hay que agruparlos antes.
 
-## Datos de ejemplo
+## Datos para practicar
+
+### Una serie inventada, dentro del módulo
 
 El módulo incluye una **serie inventada**, [`biblioteca_inventada.csv`](data/biblioteca_inventada.csv): los préstamos mensuales de dos bibliotecas que no existen, entre 2010 y 2021. No son datos reales y solo sirven para practicar. En marzo de 2018, la primera biblioteca abre una sala de estudio y sus préstamos aumentan. La segunda sirve de comparación.
 
@@ -57,6 +59,27 @@ El módulo incluye una **serie inventada**, [`biblioteca_inventada.csv`](data/bi
 3. Ponga `prestamos` en «Qué se mide», `anio` en «Año» y `mes` en «Mes o trimestre».
 
 Deben salir 144 datos, una media de 3025, un mínimo de 1341 en agosto de 2010 y un máximo de 4569 en mayo de 2021. La misma serie sirve para los menús 2, 3 y 4.
+
+### Datos reales, en la carpeta `datos`
+
+La carpeta [`datos`](datos/) contiene nueve archivos con datos reales de España, listos para abrir en jamovi. No van dentro del módulo: hay que descargarlos aparte.
+
+| Archivo | Contenido | Menús | Origen |
+|---|---|---|---|
+| `matrimonios_mes` | Bodas civiles y religiosas | 1 a 4 | INE, tabla 37643 |
+| `nacimientos_mes` | Nacimientos, España y comunidades | 1 a 4 | INE, tabla 46682 |
+| `paro_trimestre` | Tasa de paro por edad y sexo | 1 a 4 | INE, tabla 65219 |
+| `religiosidad_mes` | Autodefinición religiosa | 1, 2 y 4 | CIS, serie F.1.04.01.103 |
+| `ideologia_mes` | Escala de izquierda a derecha | 1, 2 y 4 | CIS, series A.3.06.01.087 y A.3.06.01.032 |
+| `internet_comunidades` | Uso de internet por comunidades | 1 | INE, tabla 45877 |
+| `ecv_panel` y `ecv_panel_4_anios` | Panel de condiciones de vida | 5 | INE, Encuesta de Condiciones de Vida 2022-2025 |
+| `fecundidad_edad` | Fecundidad por edad de la madre | 6 | INE, tabla 1406 |
+
+Las dos series del CIS tienen meses sin encuesta. Por eso no sirven para predecir (menú 3) y el menú 2 no calcula con ellas las pruebas ADF y KPSS. En `internet_comunidades` hay que elegir antes una comunidad con un filtro de jamovi, por ejemplo `comunidad == 'España'`.
+
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Origen de los datos de religiosidad e ideología: Centro de Investigaciones Sociológicas. Consulta: 29 de diciembre de 2026. Ni el INE ni el CIS participan en este módulo, lo patrocinan o lo apoyan.
+
+Antes de usarlos, lea [las fuentes, las condiciones y los límites de cada archivo](datos/README.md). Si los emplea en un trabajo, cite al organismo que los publica, no solo el módulo.
 
 ## Comprobaciones
 
@@ -86,6 +109,8 @@ GitHub ofrece también la cita en el botón «Cite this repository», a la derec
 ## Licencia
 
 [GPL-3.0 o posterior](LICENSE). Puede usar, copiar, modificar y compartir `tiempoSocial` libremente, también con fines comerciales. Si distribuye el módulo o una versión modificada, debe conservar los avisos de autoría, indicar los cambios y mantener la misma licencia. Se pide además citarlo como se indica arriba.
+
+Esta licencia no cubre los datos de la carpeta [`datos`](datos/). Los del INE se difunden con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y los del CIS, con sus [condiciones de reutilización](https://www.cis.es/es/condiciones-reutilizacion-datos-cis). En los dos casos hay que citar la fuente.
 
 ## Autoría y contacto
 
