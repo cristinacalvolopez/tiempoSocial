@@ -1,0 +1,73 @@
+---
+title: Análisis temporal de fenómenos sociológicos
+name: tiempoSocial
+version: 0.4.2
+jms: '1.0'
+authors:
+  - Cristina Calvo López (UNED)
+maintainer: Cristina Calvo López <cristina.calvo@poli.uned.es>
+date: '2026-12-29'
+type: R
+description: >-
+  Explorar, describir e interpretar series temporales y datos longitudinales en
+  ciencias sociales, con ayuda en castellano.
+analyses:
+  - title: Explorar la serie
+    name: explorar
+    ns: tiempoSocial
+    menuGroup: tiempoSocial
+    menuTitle: 1. Explorar la serie
+    category: analyses
+    description: Dibuja una serie temporal y describe su tendencia y su estacionalidad.
+  - title: Dependencia y estacionariedad
+    name: dependencia
+    ns: tiempoSocial
+    menuGroup: tiempoSocial
+    menuTitle: 2. Dependencia y estacionariedad
+    category: analyses
+    description: >-
+      Mide cuánto se parece cada dato a los anteriores y si la serie mantiene su
+      nivel y su variación.
+  - title: Predecir y evaluar
+    name: predecir
+    ns: tiempoSocial
+    menuGroup: tiempoSocial
+    menuTitle: 3. Predecir y evaluar
+    category: analyses
+    description: >-
+      Anticipa los próximos datos de una serie y comprueba si la predicción
+      acierta.
+  - title: Cambios y acontecimientos
+    name: acontecimientos
+    ns: tiempoSocial
+    menuGroup: tiempoSocial
+    menuTitle: 4. Cambios y acontecimientos
+    category: analyses
+    description: Compara una serie antes y después de una fecha.
+  - title: Trayectorias
+    name: trayectorias
+    ns: tiempoSocial
+    menuGroup: tiempoSocial
+    menuTitle: 5. Trayectorias
+    category: analyses
+    description: >-
+      Sigue a las mismas personas u hogares y muestra quién cambia y quién no.
+  - title: Edad, periodo y cohorte
+    name: generaciones
+    ns: tiempoSocial
+    menuGroup: tiempoSocial
+    menuTitle: 6. Edad, periodo y cohorte
+    category: analyses
+    description: Compara edades, épocas y generaciones.
+datasets:
+  - name: Biblioteca inventada (datos ficticios)
+    path: biblioteca_inventada.csv
+    description: >-
+      Préstamos mensuales de dos bibliotecas que no existen. Serie inventada para
+      practicar
+    tags:
+      - Series temporales
+usesNative: false
+minApp: 2.3.0
+
+...

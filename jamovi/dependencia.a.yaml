@@ -1,0 +1,75 @@
+---
+name: dependencia
+title: Dependencia y estacionariedad
+menuGroup: tiempoSocial
+menuTitle: 2. Dependencia y estacionariedad
+version: '0.4.2'
+jas: '1.2'
+description:
+  main: Mide cuánto se parece cada dato a los anteriores y si la serie mantiene su nivel y su variación.
+options:
+  - name: data
+    type: Data
+  - name: valor
+    title: Qué se mide
+    type: Variable
+    suggested: [continuous]
+    permitted: [numeric]
+  - name: anio
+    title: Año
+    type: Variable
+    suggested: [continuous, ordinal, nominal]
+    permitted: [numeric, factor, id]
+  - name: periodo
+    title: Mes o trimestre (opcional)
+    type: Variable
+    suggested: [nominal, ordinal]
+    permitted: [numeric, factor, id]
+    default: null
+  - name: serie
+    title: Serie que se analiza
+    type: List
+    options:
+      - name: 'no'
+        title: Sin cambios
+      - name: dif1
+        title: Diferencia con el dato anterior
+      - name: difa
+        title: Diferencia con el año anterior
+      - name: ambas
+        title: Las dos diferencias
+    default: 'no'
+  - name: frente
+    title: Comparar cada dato con uno anterior
+    type: Bool
+    default: true
+  - name: distancia
+    title: Con
+    type: List
+    options:
+      - name: uno
+        title: El dato anterior
+      - name: anio
+        title: Un año antes
+    default: uno
+  - name: correlograma
+    title: Correlograma
+    type: Bool
+    default: true
+  - name: valores
+    title: Tabla de autocorrelaciones
+    type: Bool
+    default: false
+  - name: comparar
+    title: Comparar tramos de la serie
+    type: Bool
+    default: false
+  - name: pruebas
+    title: Pruebas ADF y KPSS
+    type: Bool
+    default: false
+  - name: ayuda
+    title: Mostrar «Cómo se lee»
+    type: Bool
+    default: true
+...

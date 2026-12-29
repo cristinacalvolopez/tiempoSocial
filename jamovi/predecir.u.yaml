@@ -1,0 +1,72 @@
+title: Predecir y evaluar
+name: predecir
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+  - type: VariableSupplier
+    persistentItems: false
+    permitted: [numeric, factor, id]
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Qué se mide
+        children:
+          - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Año
+        children:
+          - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Mes o trimestre (opcional)
+        children:
+          - {type: VariablesListBox, name: periodo, maxItemCount: 1, isTarget: true}
+  - type: LayoutBox
+    margin: large
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        cell: {column: 0, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Forma de predecir
+            children:
+              - {type: RadioButton, name: metodo_repetir, optionName: metodo, optionPart: repetir}
+              - {type: RadioButton, name: metodo_suavizado, optionName: metodo, optionPart: suavizado}
+              - {type: RadioButton, name: metodo_autorregresivo, optionName: metodo, optionPart: autorregresivo}
+          - type: Label
+            label: Resultados
+            children:
+              - {type: CheckBox, name: tabla}
+              - {type: CheckBox, name: comparar}
+      - type: LayoutBox
+        cell: {column: 1, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Predicción
+            children:
+              - {type: TextBox, name: anios, format: number}
+              - {type: CheckBox, name: reservar}
+          - type: Label
+            label: Último año que se usa (opcional)
+            children:
+              - {type: TextBox, name: hasta, format: string, label: ''}
+          - type: Label
+            label: Ayuda
+            children:
+              - {type: CheckBox, name: ayuda}
+  - type: CollapseBox
+    label: Para saber más
+    collapsed: true
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        margin: large
+        children:
+          - {type: RadioButton, name: metodo_arima, optionName: metodo, optionPart: arima}
+          - {type: CheckBox, name: modelos}
+          - {type: CheckBox, name: residuos}

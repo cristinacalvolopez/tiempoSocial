@@ -1,0 +1,74 @@
+---
+name: explorar
+title: Explorar la serie
+menuGroup: tiempoSocial
+menuTitle: 1. Explorar la serie
+version: '0.4.2'
+jas: '1.2'
+description:
+  main: Dibuja una serie temporal y describe su tendencia y su estacionalidad.
+options:
+  - name: data
+    type: Data
+  - name: valor
+    title: Qué se mide
+    type: Variable
+    suggested: [continuous]
+    permitted: [numeric]
+  - name: anio
+    title: Año
+    type: Variable
+    suggested: [continuous, ordinal, nominal]
+    permitted: [numeric, factor, id]
+  - name: periodo
+    title: Mes o trimestre (opcional)
+    type: Variable
+    suggested: [nominal, ordinal]
+    permitted: [numeric, factor, id]
+    default: null
+  - name: grafico
+    title: Gráfico de la serie
+    type: Bool
+    default: true
+  - name: tendencia
+    title: Añadir la línea de tendencia
+    type: Bool
+    default: false
+  - name: cero
+    title: Empezar el eje vertical en cero
+    type: Bool
+    default: false
+  - name: comparar
+    title: Comparar los años entre sí
+    type: Bool
+    default: false
+  - name: destacar
+    title: Año que se destaca
+    type: String
+    default: ''
+  - name: tabla
+    title: Tabla de meses o trimestres
+    type: Bool
+    default: false
+  - name: componentes
+    title: Separar los componentes
+    type: Bool
+    default: false
+  - name: tipo
+    title: Forma
+    type: List
+    options:
+      - name: aditivo
+        title: Aditiva
+      - name: multiplicativo
+        title: Multiplicativa
+    default: aditivo
+  - name: logaritmo
+    title: Usar logaritmos
+    type: Bool
+    default: false
+  - name: ayuda
+    title: Mostrar «Cómo se lee»
+    type: Bool
+    default: true
+...

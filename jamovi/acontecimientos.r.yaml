@@ -1,0 +1,90 @@
+---
+name: acontecimientos
+title: Cambios y acontecimientos
+jrs: '1.1'
+clearWith: [valor, anio, periodo, otra, fanio, fper, ventana]
+items:
+  - name: aviso
+    title: ''
+    type: Html
+    visible: false
+  - name: medias
+    title: Antes y después
+    type: Table
+    rows: 2
+    columns:
+      - {name: tramo, title: Tramo, type: text}
+      - {name: desde, title: Desde, type: text}
+      - {name: hasta, title: Hasta, type: text}
+      - {name: n, title: Datos, type: integer}
+      - {name: media, title: Media, type: text}
+      - {name: dif, title: Cambio, type: text}
+      - {name: pct, title: Cambio en %, type: text}
+  - name: grafico
+    title: La serie, antes y después
+    type: Image
+    width: 680
+    height: 340
+    renderFun: .grafico
+  - name: mediasAyuda
+    title: ''
+    type: Html
+    visible: (ayuda)
+  - name: esperado
+    title: Lo que cabía esperar y lo que ocurrió
+    type: Table
+    rows: 1
+    visible: (esperado)
+    columns:
+      - {name: real, title: Media real después, type: text}
+      - {name: esp, title: Media esperada, type: text}
+      - {name: dif, title: Diferencia, type: text}
+      - {name: pct, title: Diferencia en %, type: text}
+  - name: graficoEsp
+    title: Si todo hubiera seguido igual
+    type: Image
+    width: 680
+    height: 340
+    renderFun: .graficoEsp
+    visible: (esperado)
+  - name: esperadoAyuda
+    title: ''
+    type: Html
+    visible: (esperado && ayuda)
+  - name: chow
+    title: Prueba de Chow
+    type: Table
+    rows: 1
+    visible: (chow)
+    columns:
+      - {name: F, title: F, type: text}
+      - {name: g1, title: gl1, type: integer}
+      - {name: g2, title: gl2, type: integer}
+      - {name: p, title: p, type: number, format: 'zto,pvalue'}
+      - {name: d, title: Conclusión, type: text}
+  - name: chowAyuda
+    title: ''
+    type: Html
+    visible: (chow && ayuda)
+  - name: doble
+    title: Doble diferencia
+    type: Table
+    rows: 3
+    visible: (doble)
+    columns:
+      - {name: serie, title: Serie, type: text}
+      - {name: antes, title: Media antes, type: text}
+      - {name: despues, title: Media después, type: text}
+      - {name: cambio, title: Cambio, type: text}
+  - name: graficoDoble
+    title: Las dos series
+    type: Image
+    width: 680
+    height: 400
+    renderFun: .graficoDoble
+    visible: (doble)
+  - name: dobleAyuda
+    title: ''
+    type: Html
+    visible: (doble && ayuda)
+...

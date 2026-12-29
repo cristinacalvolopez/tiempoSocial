@@ -1,0 +1,65 @@
+---
+name: acontecimientos
+title: Cambios y acontecimientos
+menuGroup: tiempoSocial
+menuTitle: 4. Cambios y acontecimientos
+version: '0.4.2'
+jas: '1.2'
+description:
+  main: Compara una serie antes y después de una fecha.
+options:
+  - name: data
+    type: Data
+  - name: valor
+    title: Qué se mide
+    type: Variable
+    suggested: [continuous]
+    permitted: [numeric]
+  - name: anio
+    title: Año
+    type: Variable
+    suggested: [continuous, ordinal, nominal]
+    permitted: [numeric, factor, id]
+  - name: periodo
+    title: Mes o trimestre (opcional)
+    type: Variable
+    suggested: [nominal, ordinal]
+    permitted: [numeric, factor, id]
+    default: null
+  - name: otra
+    title: Serie de comparación (opcional)
+    type: Variable
+    suggested: [continuous]
+    permitted: [numeric]
+    default: null
+  - name: fanio
+    title: Año del acontecimiento
+    type: String
+    default: ''
+  - name: fper
+    title: Mes o trimestre del acontecimiento
+    type: String
+    default: ''
+  - name: ventana
+    title: Años que se comparan, antes y después
+    type: Integer
+    min: 1
+    max: 20
+    default: 2
+  - name: esperado
+    title: Comparar con lo que cabía esperar
+    type: Bool
+    default: true
+  - name: chow
+    title: Prueba de Chow
+    type: Bool
+    default: false
+  - name: doble
+    title: Doble diferencia
+    type: Bool
+    default: false
+  - name: ayuda
+    title: Mostrar «Cómo se lee»
+    type: Bool
+    default: true
+...

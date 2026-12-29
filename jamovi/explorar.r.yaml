@@ -1,0 +1,75 @@
+---
+name: explorar
+title: Explorar la serie
+jrs: '1.1'
+clearWith: [valor, anio, periodo, logaritmo]
+items:
+  - name: aviso
+    title: ''
+    type: Html
+    visible: false
+  - name: resumen
+    title: La serie en pocas cifras
+    type: Table
+    rows: 1
+    columns:
+      - {name: n, title: Datos, type: integer}
+      - {name: desde, title: Desde, type: text}
+      - {name: hasta, title: Hasta, type: text}
+      - {name: media, title: Media, type: number}
+      - {name: min, title: Mínimo, type: number}
+      - {name: cmin, title: Cuándo, type: text}
+      - {name: max, title: Máximo, type: number}
+      - {name: cmax, title: Cuándo, type: text}
+  - name: serie
+    title: Evolución en el tiempo
+    type: Image
+    width: 680
+    height: 340
+    renderFun: .serie
+    visible: (grafico)
+    clearWith: [valor, anio, periodo, logaritmo, tendencia, cero]
+  - name: serieAyuda
+    title: ''
+    type: Html
+    visible: (grafico && ayuda)
+  - name: anios
+    title: Los años, uno sobre otro
+    type: Image
+    width: 680
+    height: 340
+    renderFun: .anios
+    visible: (comparar)
+    clearWith: [valor, anio, periodo, logaritmo, destacar, cero]
+  - name: aniosAyuda
+    title: ''
+    type: Html
+    visible: (comparar && ayuda)
+  - name: meses
+    title: Qué tiene de particular cada periodo del año
+    type: Table
+    rows: 0
+    visible: (tabla)
+    columns:
+      - {name: p, title: Periodo, type: text}
+      - {name: media, title: Media, type: number}
+      - {name: dif, title: Diferencia con la media, type: text}
+      - {name: min, title: Mínimo, type: number}
+      - {name: max, title: Máximo, type: number}
+  - name: mesesAyuda
+    title: ''
+    type: Html
+    visible: (tabla && ayuda)
+  - name: comp
+    title: La serie, separada en sus componentes
+    type: Image
+    width: 680
+    height: 560
+    renderFun: .comp
+    visible: (componentes)
+    clearWith: [valor, anio, periodo, logaritmo, tipo]
+  - name: compAyuda
+    title: ''
+    type: Html
+    visible: (componentes && ayuda)
+...

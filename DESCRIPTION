@@ -1,0 +1,12 @@
+Package: tiempoSocial
+Type: Package
+Title: Análisis temporal de fenómenos sociológicos
+Version: 0.4.2
+Date: 2026-12-29
+Author: Cristina Calvo López (UNED)
+Maintainer: Cristina Calvo López <cristina.calvo@poli.uned.es>
+Description: Explorar, describir e interpretar series temporales y datos longitudinales en ciencias sociales, con ayuda en castellano.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: jmvcore (>= 2.0), R6, ggplot2

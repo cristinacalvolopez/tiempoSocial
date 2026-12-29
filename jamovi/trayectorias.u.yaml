@@ -1,0 +1,74 @@
+title: Trayectorias
+name: trayectorias
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+  - type: VariableSupplier
+    persistentItems: false
+    permitted: [numeric, factor, id]
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Persona u hogar
+        children:
+          - {type: VariablesListBox, name: id, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Año
+        children:
+          - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Situación que se estudia
+        children:
+          - {type: VariablesListBox, name: situacion, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Qué puede influir (opcional)
+        children:
+          - {type: VariablesListBox, name: explica, maxItemCount: 1, isTarget: true}
+  - type: LayoutBox
+    margin: large
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        cell: {column: 0, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Categorías que cuentan
+            children:
+              - {type: TextBox, name: cuenta, format: string, label: '', width: largest}
+          - type: Label
+            label: Resultados
+            children:
+              - {type: CheckBox, name: entradas}
+              - {type: CheckBox, name: dibujo}
+              - {type: CheckBox, name: abandono}
+              - {type: CheckBox, name: fijos}
+      - type: LayoutBox
+        cell: {column: 1, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Categoría que influye
+            children:
+              - {type: TextBox, name: xsi, format: string, label: '', width: largest}
+          - type: Label
+            label: Se compara con (opcional)
+            children:
+              - {type: TextBox, name: xno, format: string, label: '', width: largest}
+          - type: Label
+            label: Opciones
+            children:
+              - {type: CheckBox, name: completas}
+              - {type: CheckBox, name: ayuda}
+  - type: CollapseBox
+    label: Para saber más
+    collapsed: true
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        margin: large
+        children:
+          - {type: CheckBox, name: aleatorios}

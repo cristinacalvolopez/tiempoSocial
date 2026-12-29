@@ -1,0 +1,73 @@
+title: Explorar la serie
+name: explorar
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+  - type: VariableSupplier
+    persistentItems: false
+    permitted: [numeric, factor, id]
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Qué se mide
+        children:
+          - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Año
+        children:
+          - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Mes o trimestre (opcional)
+        children:
+          - {type: VariablesListBox, name: periodo, maxItemCount: 1, isTarget: true}
+  - type: LayoutBox
+    margin: large
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        cell: {column: 0, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Ver la evolución
+            children:
+              - type: CheckBox
+                name: grafico
+                children:
+                  - {type: CheckBox, name: tendencia, enable: (grafico)}
+              - {type: CheckBox, name: cero}
+          - type: Label
+            label: Comparar periodos
+            children:
+              - type: CheckBox
+                name: comparar
+                children:
+                  - {type: TextBox, name: destacar, format: string, enable: (comparar)}
+              - {type: CheckBox, name: tabla}
+      - type: LayoutBox
+        cell: {column: 1, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Componentes
+            children:
+              - type: CheckBox
+                name: componentes
+                children:
+                  - {type: ComboBox, name: tipo, enable: (componentes)}
+          - type: Label
+            label: Ayuda
+            children:
+              - {type: CheckBox, name: ayuda}
+  - type: CollapseBox
+    label: Para saber más
+    collapsed: true
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        margin: large
+        children:
+          - {type: CheckBox, name: logaritmo}

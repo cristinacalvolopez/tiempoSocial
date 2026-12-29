@@ -1,0 +1,74 @@
+---
+name: trayectorias
+title: Trayectorias
+menuGroup: tiempoSocial
+menuTitle: 5. Trayectorias
+version: '0.4.2'
+jas: '1.2'
+description:
+  main: Sigue a las mismas personas u hogares y muestra quién cambia y quién no.
+options:
+  - name: data
+    type: Data
+  - name: id
+    title: Persona u hogar
+    type: Variable
+    suggested: [id, nominal, continuous]
+    permitted: [numeric, factor, id]
+  - name: anio
+    title: Año
+    type: Variable
+    suggested: [continuous, ordinal, nominal]
+    permitted: [numeric, factor, id]
+  - name: situacion
+    title: Situación que se estudia
+    type: Variable
+    suggested: [nominal, ordinal]
+    permitted: [numeric, factor]
+  - name: explica
+    title: Qué puede influir (opcional)
+    type: Variable
+    suggested: [nominal, ordinal]
+    permitted: [numeric, factor]
+    default: null
+  - name: cuenta
+    title: Categorías que cuentan
+    type: String
+    default: ''
+  - name: completas
+    title: Solo casos completos
+    type: Bool
+    default: true
+  - name: entradas
+    title: Quién entra y quién sale
+    type: Bool
+    default: true
+  - name: dibujo
+    title: Dibujar trayectorias
+    type: Bool
+    default: true
+  - name: abandono
+    title: Quién abandona
+    type: Bool
+    default: false
+  - name: xsi
+    title: Categoría que influye
+    type: String
+    default: ''
+  - name: xno
+    title: Se compara con (opcional)
+    type: String
+    default: ''
+  - name: fijos
+    title: La misma persona (efectos fijos)
+    type: Bool
+    default: false
+  - name: aleatorios
+    title: Efectos aleatorios y prueba de Hausman
+    type: Bool
+    default: false
+  - name: ayuda
+    title: Mostrar «Cómo se lee»
+    type: Bool
+    default: true
+...

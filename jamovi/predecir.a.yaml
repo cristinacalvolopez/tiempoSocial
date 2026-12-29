@@ -1,0 +1,76 @@
+---
+name: predecir
+title: Predecir y evaluar
+menuGroup: tiempoSocial
+menuTitle: 3. Predecir y evaluar
+version: '0.4.2'
+jas: '1.2'
+description:
+  main: Anticipa los próximos datos de una serie y comprueba si la predicción acierta.
+options:
+  - name: data
+    type: Data
+  - name: valor
+    title: Qué se mide
+    type: Variable
+    suggested: [continuous]
+    permitted: [numeric]
+  - name: anio
+    title: Año
+    type: Variable
+    suggested: [continuous, ordinal, nominal]
+    permitted: [numeric, factor, id]
+  - name: periodo
+    title: Mes o trimestre (opcional)
+    type: Variable
+    suggested: [nominal, ordinal]
+    permitted: [numeric, factor, id]
+    default: null
+  - name: metodo
+    title: Forma de predecir
+    type: List
+    options:
+      - name: repetir
+        title: Repetir el último año
+      - name: suavizado
+        title: Suavizado
+      - name: autorregresivo
+        title: Autorregresivo
+      - name: arima
+        title: ARIMA
+    default: suavizado
+  - name: anios
+    title: Años que se predicen
+    type: Integer
+    min: 1
+    max: 5
+    default: 1
+  - name: reservar
+    title: Reservar datos para comprobar
+    type: Bool
+    default: true
+  - name: hasta
+    title: Último año que se usa (opcional)
+    type: String
+    default: ''
+  - name: tabla
+    title: Tabla de predicciones
+    type: Bool
+    default: true
+  - name: comparar
+    title: Comparar las formas de predecir
+    type: Bool
+    default: false
+  - name: modelos
+    title: Elegir entre modelos ARIMA (AIC y BIC)
+    type: Bool
+    default: false
+  - name: residuos
+    title: Revisar lo que queda sin explicar (Ljung-Box)
+    type: Bool
+    default: false
+  - name: ayuda
+    title: Mostrar «Cómo se lee»
+    type: Bool
+    default: true
+...

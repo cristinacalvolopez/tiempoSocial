@@ -6,6 +6,7 @@ authors:
   - family-names: "Calvo López"
     given-names: "Cristina"
     affiliation: "Universidad Nacional de Educación a Distancia (UNED)"
+version: 0.4.2
 date-released: 2026-12-29
 license: GPL-3.0-or-later
 url: "https://github.com/cristinacalvolopez/tiempoSocial"

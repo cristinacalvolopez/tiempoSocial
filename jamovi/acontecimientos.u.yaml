@@ -1,0 +1,68 @@
+title: Cambios y acontecimientos
+name: acontecimientos
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+  - type: VariableSupplier
+    persistentItems: false
+    permitted: [numeric, factor, id]
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Qué se mide
+        children:
+          - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Año
+        children:
+          - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Mes o trimestre (opcional)
+        children:
+          - {type: VariablesListBox, name: periodo, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Serie de comparación (opcional)
+        children:
+          - {type: VariablesListBox, name: otra, maxItemCount: 1, isTarget: true}
+  - type: LayoutBox
+    margin: large
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        cell: {column: 0, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Año del acontecimiento
+            children:
+              - {type: TextBox, name: fanio, format: string, label: ''}
+          - type: Label
+            label: Mes o trimestre del acontecimiento
+            children:
+              - {type: TextBox, name: fper, format: string, label: ''}
+      - type: LayoutBox
+        cell: {column: 1, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Años antes y después
+            children:
+              - {type: TextBox, name: ventana, format: number, label: ''}
+          - type: Label
+            label: Resultados
+            children:
+              - {type: CheckBox, name: esperado}
+              - {type: CheckBox, name: ayuda}
+  - type: CollapseBox
+    label: Para saber más
+    collapsed: true
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        margin: large
+        children:
+          - {type: CheckBox, name: chow}
+          - {type: CheckBox, name: doble}

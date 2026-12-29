@@ -1,0 +1,61 @@
+title: Edad, periodo y cohorte
+name: generaciones
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+  - type: VariableSupplier
+    persistentItems: false
+    permitted: [numeric, factor, id]
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Qué se mide
+        children:
+          - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Edad
+        children:
+          - {type: VariablesListBox, name: edad, maxItemCount: 1, isTarget: true}
+      - type: TargetLayoutBox
+        label: Año
+        children:
+          - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
+  - type: LayoutBox
+    margin: large
+    stretchFactor: 1
+    children:
+      - type: LayoutBox
+        cell: {column: 0, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Resultados
+            children:
+              - {type: CheckBox, name: mapa}
+              - {type: CheckBox, name: epocas}
+              - {type: CheckBox, name: cohortes}
+              - {type: CheckBox, name: tabla}
+          - type: Label
+            label: Dividir los datos entre
+            children:
+              - {type: TextBox, name: divisor, format: number, label: '', width: largest}
+      - type: LayoutBox
+        cell: {column: 1, row: 0}
+        stretchFactor: 1
+        fitToGrid: true
+        children:
+          - type: Label
+            label: Años que se comparan
+            children:
+              - {type: TextBox, name: anios, format: string, label: '', width: largest}
+          - type: Label
+            label: Generaciones que se comparan
+            children:
+              - {type: TextBox, name: generaciones, format: string, label: '', width: largest}
+          - type: Label
+            label: Opciones
+            children:
+              - {type: CheckBox, name: acumular}
+              - {type: CheckBox, name: ayuda}

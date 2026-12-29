@@ -1,0 +1,51 @@
+---
+name: generaciones
+title: Edad, periodo y cohorte
+jrs: '1.1'
+clearWith: [valor, edad, anio, anios, generaciones, acumular, divisor]
+items:
+  - name: aviso
+    title: ''
+    type: Html
+    visible: false
+  - name: mapa
+    title: Los tres relojes a la vez
+    type: Image
+    width: 680
+    height: 420
+    renderFun: .mapa
+    visible: (mapa)
+  - name: mapaAyuda
+    title: ''
+    type: Html
+    visible: (mapa && ayuda)
+  - name: epocas
+    title: Las edades, en distintas épocas
+    type: Image
+    width: 680
+    height: 340
+    renderFun: .epocas
+    visible: (epocas)
+  - name: epocasAyuda
+    title: ''
+    type: Html
+    visible: (epocas && ayuda)
+  - name: cohortes
+    title: Las generaciones, a cada edad
+    type: Image
+    width: 680
+    height: 340
+    renderFun: .cohortes
+    visible: (cohortes)
+  - name: cohortesAyuda
+    title: ''
+    type: Html
+    visible: (cohortes && ayuda)
+  - name: tabla
+    title: Las generaciones, en cifras
+    type: Table
+    rows: 0
+    visible: (tabla)
+    columns:
+      - {name: edad, title: Edad, type: integer}
+...
