@@ -1,7 +1,7 @@
 ---
-title: Análisis temporal de fenómenos sociológicos
+title: Temporal analysis of social phenomena
 name: tiempoSocial
-version: 0.4.2
+version: 0.5.0
 jms: '1.0'
 authors:
   - Cristina Calvo López (UNED)
@@ -9,64 +9,93 @@ maintainer: Cristina Calvo López <cristina.calvo@poli.uned.es>
 date: '2026-12-29'
 type: R
 description: >-
-  Explorar, describir e interpretar series temporales y datos longitudinales en
-  ciencias sociales, con ayuda en castellano.
+  Explore, describe and interpret time series and longitudinal data in the social sciences. Every result comes with a short text on how to read it. In English and Spanish.
 analyses:
-  - title: Explorar la serie
+  - title: Explore the series
     name: explorar
     ns: tiempoSocial
     menuGroup: tiempoSocial
-    menuTitle: 1. Explorar la serie
+    menuTitle: 1. Explore the series
     category: analyses
-    description: Dibuja una serie temporal y describe su tendencia y su estacionalidad.
-  - title: Dependencia y estacionariedad
+    description: Plots a time series and describes its trend and seasonality.
+  - title: Dependence and stationarity
     name: dependencia
     ns: tiempoSocial
     menuGroup: tiempoSocial
-    menuTitle: 2. Dependencia y estacionariedad
+    menuTitle: 2. Dependence and stationarity
     category: analyses
-    description: >-
-      Mide cuánto se parece cada dato a los anteriores y si la serie mantiene su
-      nivel y su variación.
-  - title: Predecir y evaluar
+    description: Measures how similar each observation is to the previous ones and whether the series keeps its level and variation.
+  - title: Forecast and evaluate
     name: predecir
     ns: tiempoSocial
     menuGroup: tiempoSocial
-    menuTitle: 3. Predecir y evaluar
+    menuTitle: 3. Forecast and evaluate
     category: analyses
-    description: >-
-      Anticipa los próximos datos de una serie y comprueba si la predicción
-      acierta.
-  - title: Cambios y acontecimientos
+    description: Anticipates the next observations of a series and checks whether the forecast is right.
+  - title: Changes and events
     name: acontecimientos
     ns: tiempoSocial
     menuGroup: tiempoSocial
-    menuTitle: 4. Cambios y acontecimientos
+    menuTitle: 4. Changes and events
     category: analyses
-    description: Compara una serie antes y después de una fecha.
-  - title: Trayectorias
+    description: Compares a series before and after a date.
+  - title: Trajectories
     name: trayectorias
     ns: tiempoSocial
     menuGroup: tiempoSocial
-    menuTitle: 5. Trayectorias
+    menuTitle: 5. Trajectories
     category: analyses
-    description: >-
-      Sigue a las mismas personas u hogares y muestra quién cambia y quién no.
-  - title: Edad, periodo y cohorte
+    description: Follows the same people or households and shows who changes and who does not.
+  - title: Age, period and cohort
     name: generaciones
     ns: tiempoSocial
     menuGroup: tiempoSocial
-    menuTitle: 6. Edad, periodo y cohorte
+    menuTitle: 6. Age, period and cohort
     category: analyses
-    description: Compara edades, épocas y generaciones.
+    description: Compares ages, periods and generations.
 datasets:
-  - name: Biblioteca inventada (datos ficticios)
-    path: biblioteca_inventada.csv
+  - name: Marriages per month (Spain, 2010-2025)
+    path: marriages_month.csv
     description: >-
-      Préstamos mensuales de dos bibliotecas que no existen. Serie inventada para
-      practicar
+      Menus 1 to 4. Civil and religious marriages per month. INE, table 37643. Adapted by the author from data extracted from the INE website, www.ine.es (CC BY 4.0).
+    tags:
+      - Time series
+      - English
+  - name: Living conditions panel (Spain, 2022-2025)
+    path: living_conditions_panel.csv
+    description: >-
+      Menu 5. People interviewed four years running, from one household in ten. Unweighted. INE, Living Conditions Survey, longitudinal file 2022-2025. Adapted by the author from data extracted from the INE website, www.ine.es (CC BY 4.0).
+    tags:
+      - Panel
+      - English
+  - name: Fertility rates by age (Spain, 1975-2025)
+    path: fertility_age.csv
+    description: >-
+      Menu 6. Births per 1,000 women at each age. INE, table 1406. Adapted by the author from data extracted from the INE website, www.ine.es (CC BY 4.0).
+    tags:
+      - Age, period and cohort
+      - English
+  - name: Matrimonios por mes (España, 2010-2025)
+    path: matrimonios_mes.csv
+    description: >-
+      Menús 1 a 4. Matrimonios civiles y religiosos de cada mes. INE, tabla 37643. Elaboración propia con datos extraídos del sitio web del INE: www.ine.es (CC BY 4.0).
     tags:
       - Series temporales
+      - Español
+  - name: Panel de condiciones de vida (España, 2022-2025)
+    path: panel_condiciones_vida.csv
+    description: >-
+      Menú 5. Personas entrevistadas cuatro años seguidos, de uno de cada diez hogares. Sin ponderar. INE, Encuesta de Condiciones de Vida, archivo longitudinal 2022-2025. Elaboración propia con datos extraídos del sitio web del INE: www.ine.es (CC BY 4.0).
+    tags:
+      - Panel
+      - Español
+  - name: Fecundidad por edad (España, 1975-2025)
+    path: fecundidad_edad.csv
+    description: >-
+      Menú 6. Nacimientos por cada 1.000 mujeres de cada edad. INE, tabla 1406. Elaboración propia con datos extraídos del sitio web del INE: www.ine.es (CC BY 4.0).
+    tags:
+      - Edad, periodo y cohorte
+      - Español
 usesNative: false
 minApp: 2.3.0
 

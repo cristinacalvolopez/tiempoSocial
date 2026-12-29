@@ -1,4 +1,5 @@
 import(jmvcore)
+importFrom(jmvcore,.)
 importFrom(R6,R6Class)
 export(explorar)
 export(explorarClass)

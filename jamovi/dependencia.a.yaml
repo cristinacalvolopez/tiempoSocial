@@ -1,75 +1,75 @@
 ---
 name: dependencia
-title: Dependencia y estacionariedad
+title: Dependence and stationarity
 menuGroup: tiempoSocial
-menuTitle: 2. Dependencia y estacionariedad
-version: '0.4.2'
+menuTitle: 2. Dependence and stationarity
+version: '0.5.0'
 jas: '1.2'
 description:
-  main: Mide cuánto se parece cada dato a los anteriores y si la serie mantiene su nivel y su variación.
+  main: Measures how similar each observation is to the previous ones and whether the series keeps its level and variation.
 options:
   - name: data
     type: Data
   - name: valor
-    title: Qué se mide
+    title: What is measured
     type: Variable
     suggested: [continuous]
     permitted: [numeric]
   - name: anio
-    title: Año
+    title: Year
     type: Variable
     suggested: [continuous, ordinal, nominal]
     permitted: [numeric, factor, id]
   - name: periodo
-    title: Mes o trimestre (opcional)
+    title: Month or quarter (optional)
     type: Variable
     suggested: [nominal, ordinal]
     permitted: [numeric, factor, id]
     default: null
   - name: serie
-    title: Serie que se analiza
+    title: Series analyzed
     type: List
     options:
       - name: 'no'
-        title: Sin cambios
+        title: Unchanged
       - name: dif1
-        title: Diferencia con el dato anterior
+        title: Difference from previous value
       - name: difa
-        title: Diferencia con el año anterior
+        title: Difference from previous year
       - name: ambas
-        title: Las dos diferencias
+        title: Both differences
     default: 'no'
   - name: frente
-    title: Comparar cada dato con uno anterior
+    title: Compare with an earlier observation
     type: Bool
     default: true
   - name: distancia
-    title: Con
+    title: With
     type: List
     options:
       - name: uno
-        title: El dato anterior
+        title: The previous observation
       - name: anio
-        title: Un año antes
+        title: One year before
     default: uno
   - name: correlograma
-    title: Correlograma
+    title: Correlogram
     type: Bool
     default: true
   - name: valores
-    title: Tabla de autocorrelaciones
+    title: Table of autocorrelations
     type: Bool
     default: false
   - name: comparar
-    title: Comparar tramos de la serie
+    title: Compare segments of the series
     type: Bool
     default: false
   - name: pruebas
-    title: Pruebas ADF y KPSS
+    title: ADF and KPSS tests
     type: Bool
     default: false
   - name: ayuda
-    title: Mostrar «Cómo se lee»
+    title: Show “How to read it”
     type: Bool
     default: true
 ...

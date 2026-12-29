@@ -1,6 +1,6 @@
 ---
 name: trayectorias
-title: Trayectorias
+title: Trajectories
 jrs: '1.1'
 clearWith: [id, anio, situacion, cuenta, completas]
 items:
@@ -9,47 +9,47 @@ items:
     type: Html
     visible: false
   - name: agregado
-    title: El conjunto, año a año
+    title: 'The whole group, year by year'
     type: Table
     rows: 0
     columns:
-      - {name: anio, title: Año, type: text}
-      - {name: n, title: Casos, type: text}
-      - {name: si, title: En la situación, type: text}
+      - {name: anio, title: Year, type: text}
+      - {name: n, title: Cases, type: text}
+      - {name: si, title: In the situation, type: text}
       - {name: pct, title: '%', type: text}
   - name: personal
-    title: Las trayectorias, en pocas cifras
+    title: 'The trajectories, in a few figures'
     type: Table
     rows: 1
     columns:
-      - {name: n, title: Trayectorias, type: text}
-      - {name: alguna, title: Alguna vez, type: text}
-      - {name: siempre, title: Siempre, type: text}
-      - {name: nunca, title: Nunca, type: text}
-      - {name: mueve, title: Cambian al menos una vez, type: text}
+      - {name: n, title: Trajectories, type: text}
+      - {name: alguna, title: At least once, type: text}
+      - {name: siempre, title: Always, type: text}
+      - {name: nunca, title: Never, type: text}
+      - {name: mueve, title: Change at least once, type: text}
   - name: personalAyuda
     title: ''
     type: Html
     visible: (ayuda)
   - name: entradas
-    title: Quién entra y quién sale
+    title: Who enters and who leaves
     type: Table
     rows: 0
     visible: (entradas)
     columns:
-      - {name: de, title: Años, type: text}
-      - {name: entran, title: Entran, type: text}
-      - {name: salen, title: Salen, type: text}
-      - {name: saldo, title: Saldo, type: text}
-      - {name: sigue, title: Siguen en ella, superTitle: De quienes estaban, type: text}
-      - {name: sale, title: Salen, superTitle: De quienes estaban, type: text}
-      - {name: entra, title: Entran, superTitle: De quienes no estaban, type: text}
+      - {name: de, title: Years, type: text}
+      - {name: entran, title: Enter, type: text}
+      - {name: salen, title: Leave, type: text}
+      - {name: saldo, title: Balance, type: text}
+      - {name: sigue, title: Stay in it, superTitle: Of those who were in it, type: text}
+      - {name: sale, title: Leave, superTitle: Of those who were in it, type: text}
+      - {name: entra, title: Enter, superTitle: Of those who were not, type: text}
   - name: entradasAyuda
     title: ''
     type: Html
     visible: (entradas && ayuda)
   - name: dibujo
-    title: Cuarenta trayectorias
+    title: Forty trajectories
     type: Image
     width: 680
     height: 320
@@ -60,50 +60,50 @@ items:
     type: Html
     visible: (dibujo && ayuda)
   - name: abandono
-    title: Quién sigue y quién abandona
+    title: Who stays and who drops out
     type: Table
     rows: 0
     visible: (abandono)
     columns:
-      - {name: anio, title: Año, type: text}
-      - {name: n, title: Siguen, type: text}
-      - {name: todos, title: Todos, superTitle: '% que sigue', type: text}
-      - {name: si, title: Estaban en la situación, superTitle: '% que sigue', type: text}
-      - {name: no, title: No estaban, superTitle: '% que sigue', type: text}
+      - {name: anio, title: Year, type: text}
+      - {name: n, title: Still in the panel, type: text}
+      - {name: todos, title: Everyone, superTitle: '% still in the panel', type: text}
+      - {name: si, title: Were in the situation, superTitle: '% still in the panel', type: text}
+      - {name: no, title: Were not, superTitle: '% still in the panel', type: text}
   - name: abandonoAyuda
     title: ''
     type: Html
     visible: (abandono && ayuda)
   - name: fijos
-    title: Personas distintas y la misma persona
+    title: Different people and the same person
     type: Table
     rows: 0
     visible: (fijos)
     clearWith: [id, anio, situacion, cuenta, explica, xsi, xno]
     columns:
-      - {name: que, title: Comparación, type: text}
+      - {name: que, title: Comparison, type: text}
       - {name: no, title: '', type: text}
       - {name: si, title: '', type: text}
-      - {name: dif, title: Diferencia en puntos, type: text}
-      - {name: ic, title: Intervalo del 95%, type: text}
-      - {name: n, title: Personas, type: text}
+      - {name: dif, title: Difference in points, type: text}
+      - {name: ic, title: '95% interval', type: text}
+      - {name: n, title: People, type: text}
   - name: fijosAyuda
     title: ''
     type: Html
     visible: (fijos && ayuda)
   - name: hausman
-    title: Prueba de Hausman
+    title: Hausman test
     type: Table
     rows: 1
     visible: (aleatorios)
     clearWith: [id, anio, situacion, cuenta, explica, xsi, xno]
     columns:
-      - {name: fe, title: Efectos fijos, type: text}
-      - {name: re, title: Efectos aleatorios, type: text}
-      - {name: h, title: Resultado, type: text}
-      - {name: gl, title: gl, type: integer}
+      - {name: fe, title: Fixed effects, type: text}
+      - {name: re, title: Random effects, type: text}
+      - {name: h, title: Statistic, type: text}
+      - {name: gl, title: df, type: integer}
       - {name: p, title: p, type: number, format: 'zto,pvalue'}
-      - {name: d, title: Conclusión, type: text}
+      - {name: d, title: Conclusion, type: text}
   - name: hausmanAyuda
     title: ''
     type: Html

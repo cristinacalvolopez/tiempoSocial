@@ -1,74 +1,74 @@
 ---
 name: explorar
-title: Explorar la serie
+title: Explore the series
 menuGroup: tiempoSocial
-menuTitle: 1. Explorar la serie
-version: '0.4.2'
+menuTitle: 1. Explore the series
+version: '0.5.0'
 jas: '1.2'
 description:
-  main: Dibuja una serie temporal y describe su tendencia y su estacionalidad.
+  main: Plots a time series and describes its trend and seasonality.
 options:
   - name: data
     type: Data
   - name: valor
-    title: Qué se mide
+    title: What is measured
     type: Variable
     suggested: [continuous]
     permitted: [numeric]
   - name: anio
-    title: Año
+    title: Year
     type: Variable
     suggested: [continuous, ordinal, nominal]
     permitted: [numeric, factor, id]
   - name: periodo
-    title: Mes o trimestre (opcional)
+    title: Month or quarter (optional)
     type: Variable
     suggested: [nominal, ordinal]
     permitted: [numeric, factor, id]
     default: null
   - name: grafico
-    title: Gráfico de la serie
+    title: Plot of the series
     type: Bool
     default: true
   - name: tendencia
-    title: Añadir la línea de tendencia
+    title: Add the trend line
     type: Bool
     default: false
   - name: cero
-    title: Empezar el eje vertical en cero
+    title: Start the vertical axis at zero
     type: Bool
     default: false
   - name: comparar
-    title: Comparar los años entre sí
+    title: Compare the years with each other
     type: Bool
     default: false
   - name: destacar
-    title: Año que se destaca
+    title: Highlighted year
     type: String
     default: ''
   - name: tabla
-    title: Tabla de meses o trimestres
+    title: Table of months or quarters
     type: Bool
     default: false
   - name: componentes
-    title: Separar los componentes
+    title: Separate the components
     type: Bool
     default: false
   - name: tipo
-    title: Forma
+    title: Form
     type: List
     options:
       - name: aditivo
-        title: Aditiva
+        title: Additive
       - name: multiplicativo
-        title: Multiplicativa
+        title: Multiplicative
     default: aditivo
   - name: logaritmo
-    title: Usar logaritmos
+    title: Use logarithms
     type: Bool
     default: false
   - name: ayuda
-    title: Mostrar «Cómo se lee»
+    title: Show “How to read it”
     type: Bool
     default: true
 ...

@@ -1,76 +1,76 @@
 ---
 name: predecir
-title: Predecir y evaluar
+title: Forecast and evaluate
 menuGroup: tiempoSocial
-menuTitle: 3. Predecir y evaluar
-version: '0.4.2'
+menuTitle: 3. Forecast and evaluate
+version: '0.5.0'
 jas: '1.2'
 description:
-  main: Anticipa los próximos datos de una serie y comprueba si la predicción acierta.
+  main: Anticipates the next observations of a series and checks whether the forecast is right.
 options:
   - name: data
     type: Data
   - name: valor
-    title: Qué se mide
+    title: What is measured
     type: Variable
     suggested: [continuous]
     permitted: [numeric]
   - name: anio
-    title: Año
+    title: Year
     type: Variable
     suggested: [continuous, ordinal, nominal]
     permitted: [numeric, factor, id]
   - name: periodo
-    title: Mes o trimestre (opcional)
+    title: Month or quarter (optional)
     type: Variable
     suggested: [nominal, ordinal]
     permitted: [numeric, factor, id]
     default: null
   - name: metodo
-    title: Forma de predecir
+    title: Forecasting method
     type: List
     options:
       - name: repetir
-        title: Repetir el último año
+        title: Repeat the last year
       - name: suavizado
-        title: Suavizado
+        title: Smoothing
       - name: autorregresivo
-        title: Autorregresivo
+        title: Autoregressive
       - name: arima
         title: ARIMA
     default: suavizado
   - name: anios
-    title: Años que se predicen
+    title: Years to forecast
     type: Integer
     min: 1
     max: 5
     default: 1
   - name: reservar
-    title: Reservar datos para comprobar
+    title: Hold back data for checking
     type: Bool
     default: true
   - name: hasta
-    title: Último año que se usa (opcional)
+    title: Last year used (optional)
     type: String
     default: ''
   - name: tabla
-    title: Tabla de predicciones
+    title: Table of forecasts
     type: Bool
     default: true
   - name: comparar
-    title: Comparar las formas de predecir
+    title: Compare the forecasting methods
     type: Bool
     default: false
   - name: modelos
-    title: Elegir entre modelos ARIMA (AIC y BIC)
+    title: Choose among ARIMA models (AIC and BIC)
     type: Bool
     default: false
   - name: residuos
-    title: Revisar lo que queda sin explicar (Ljung-Box)
+    title: Check what is left unexplained (Ljung-Box)
     type: Bool
     default: false
   - name: ayuda
-    title: Mostrar «Cómo se lee»
+    title: Show “How to read it”
     type: Bool
     default: true
 ...

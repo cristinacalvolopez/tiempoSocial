@@ -1,0 +1,2775 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tiempoSocial\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: R/predecir.b.R
+#: R/trayectorias.b.R
+msgid "{from} to {to}"
+msgstr "{from} a {to}"
+
+#: R/util.R
+msgid "{hits} of {total}"
+msgstr "{hits} de {total}"
+
+#: R/util.R
+msgid "{month} {year}"
+msgstr "{month_lower} de {year}"
+
+#: R/trayectorias.b.R
+msgid "{n} trajectories"
+msgstr "{n} trayectorias"
+
+#: R/dependencia.b.R
+msgid "{variable} (difference)"
+msgstr "{variable} (diferencia)"
+
+#: R/explorar.b.R
+msgid "{variable} (logarithm)"
+msgstr "{variable} (logaritmo)"
+
+#: R/generaciones.b.R
+msgid "{variable} (sum)"
+msgstr "{variable} (suma)"
+
+#: R/trayectorias.b.R
+msgid "{variable} contains: {list}."
+msgstr "En {variable} hay: {list}."
+
+#: R/dependencia.b.R
+msgid "{variable}, each {period}"
+msgstr "{variable}, cada {period}"
+
+#: R/util.R
+msgid "{year}, quarter {quarter}"
+msgstr "{year}, trimestre {quarter}"
+
+#: trayectorias/results/agregado.columns.title
+msgid "%"
+msgstr ""
+
+#: trayectorias/results/abandono.columns.superTitle
+msgid "% still in the panel"
+msgstr "% que sigue"
+
+#: R/util.R
+msgid ""
+"<b>{n} dates are missing</b> within the series. They appear as gaps in the "
+"plot."
+msgstr ""
+"<b>Faltan {n} fechas</b> dentro de la serie. En el gráfico aparecen como "
+"huecos."
+
+#: R/util.R
+msgid "<b>{n} rows without a recognizable date</b> have not been used."
+msgstr "<b>{n} filas sin fecha reconocible</b> no se han usado."
+
+#: R/util.R
+msgid "<b>1 date is missing</b> within the series. It appears as a gap in the plot."
+msgstr "<b>Falta 1 fecha</b> dentro de la serie. En el gráfico aparece como un hueco."
+
+#: R/util.R
+msgid "<b>1 row without a recognizable date</b> has not been used."
+msgstr "<b>1 fila sin fecha reconocible</b> no se ha usado."
+
+#: R/predecir.b.R
+msgid ""
+"<b>Actual data</b> are needed to compare the forecasting methods. Tick “Hold "
+"back data for checking” or enter a last year earlier than the end of the "
+"series."
+msgstr ""
+"Para comparar las formas de predecir hacen falta <b>datos reales</b>. Marque "
+"«Reservar datos para comprobar» o escriba un último año anterior al final de "
+"la serie."
+
+#: R/dependencia.b.R
+msgid ""
+"<b>Beware of seasonality.</b> These tests do not take it into account. The "
+"autocorrelation with the same {period} of the previous year is {value} and "
+"stands out from the neighboring lags: part of the series repeats every year. "
+"Such a series is not stationary in the strict sense, because its mean "
+"depends on the time of year."
+msgstr ""
+"<b>Atención a la estacionalidad.</b> Estas pruebas no la tienen en cuenta. "
+"La autocorrelación con el mismo {period} del año anterior es de {value} y "
+"destaca sobre las distancias vecinas: parte de la serie se repite cada año. "
+"Una serie así no es estacionaria en sentido estricto, porque su media "
+"depende de la época del año."
+
+#: R/util.R
+msgid ""
+"<b>Check the thousands separator.</b> Almost all the values have three "
+"decimal places. If they are large numbers in the original file, such as "
+"34.123 for more than thirty-four thousand, jamovi has read the full stop as "
+"a decimal point: remove the full stops in a copy of the file and open it "
+"again. If the decimals are correct, ignore this warning."
+msgstr ""
+"<b>Compruebe el separador de miles.</b> Casi todos los datos tienen tres "
+"decimales. Si en el original son números grandes, como 34.123, jamovi ha "
+"leído el punto de los miles como decimal: quite los puntos en una copia del "
+"archivo y vuelva a abrirla. Si los decimales son correctos, no haga caso de "
+"este aviso."
+
+#: R/util.R
+msgid ""
+"<b>Check the thousands separator.</b> jamovi seems to have read a full stop "
+"that separates thousands as a decimal point: 7.485, meaning more than seven "
+"thousand, has become a little over seven. The results below are not valid. "
+"Make a copy of the original file, remove the full stops with a text editor "
+"and open it again."
+msgstr ""
+"<b>Revise el separador de miles.</b> Parece que jamovi ha leído como decimal "
+"el punto que separa los miles: 7.485 matrimonios se convierten en 7,485. Los "
+"resultados de abajo no son válidos. Haga una copia del archivo original, "
+"quite los puntos con un editor de texto y vuelva a abrirla."
+
+#: R/acontecimientos.b.R
+msgid ""
+"<b>That a change coincides with an event does not prove that the event "
+"caused it.</b> Other things may have happened at the same time, or the "
+"series may already have been changing. Ask what else happened around those "
+"dates."
+msgstr ""
+"<b>Que un cambio coincida con un acontecimiento no demuestra que se deba a "
+"él.</b> Pudieron ocurrir otras cosas a la vez, o la serie podía estar "
+"cambiando desde antes. Conviene preguntarse qué más pasó en esas fechas."
+
+#: R/dependencia.b.R
+msgid ""
+"<b>The tests disagree.</b> ADF indicates that the series is stationary and "
+"KPSS that it is not. This often happens when there is a gentle trend or a "
+"sudden change of level. Decide with the plots and explain why."
+msgstr ""
+"<b>Las pruebas no coinciden.</b> ADF indica que la serie es estacionaria y "
+"KPSS, que no lo es. Suele ocurrir si hay una tendencia suave o un cambio "
+"brusco de nivel. Decida con los gráficos y explique por qué."
+
+#: R/dependencia.b.R
+msgid ""
+"<b>The tests do not settle the question.</b> Both keep their starting point, "
+"and those starting points are opposites. There are few observations or the "
+"series is a borderline case. Decide with the plots and explain why."
+msgstr ""
+"<b>Las pruebas no permiten decidir.</b> Las dos mantienen su punto de "
+"partida y esos puntos de partida son opuestos. Los datos son pocos o la "
+"serie está en un caso intermedio. Decida con los gráficos y explique por qué."
+
+#: R/dependencia.b.R
+msgid ""
+"<b>The two tests agree: the series behaves as stationary.</b> There is no "
+"sign of a lasting change in its level."
+msgstr ""
+"<b>Las dos pruebas coinciden: la serie se comporta como estacionaria.</b> No "
+"se aprecia que su nivel cambie de forma duradera."
+
+#: R/dependencia.b.R
+msgid ""
+"<b>The two tests agree: the series does not look stationary.</b> Its level "
+"changes over time."
+msgstr ""
+"<b>Las dos pruebas coinciden: la serie no parece estacionaria.</b> Su nivel "
+"cambia con el tiempo."
+
+#: R/trayectorias.b.R
+msgid ""
+"<b>To begin</b>, drag the identifier to “Person or household”, the year of "
+"the interview to “Year” and the variable that may change, for example "
+"employment status, to “Situation studied”."
+msgstr ""
+"<b>Para empezar</b>, arrastre a «Persona u hogar» el identificador, a «Año» "
+"el año de la entrevista y a «Situación que se estudia» la variable que puede "
+"cambiar, por ejemplo la situación laboral."
+
+#: R/generaciones.b.R
+msgid ""
+"<b>To begin</b>, drag the variable of interest to “What is measured”, the "
+"age to “Age” and the year to “Year”. The generation is worked out "
+"automatically: it is the year minus the age."
+msgstr ""
+"<b>Para empezar</b>, arrastre a «Qué se mide» la variable que le interesa, a "
+"«Edad» la edad y a «Año» el año. La generación se calcula sola: es el año "
+"menos la edad."
+
+#: R/dependencia.b.R
+#: R/explorar.b.R
+#: R/predecir.b.R
+msgid ""
+"<b>To begin</b>, drag the variable that changes over time to “What is "
+"measured” and the variable with the years to “Year”. If the data are monthly "
+"or quarterly, add the month or quarter as well."
+msgstr ""
+"<b>Para empezar</b>, arrastre a «Qué se mide» la variable que cambia con el "
+"tiempo y a «Año» la variable con los años. Si los datos son mensuales o "
+"trimestrales, añada también el mes o el trimestre."
+
+#: R/acontecimientos.b.R
+msgid ""
+"<b>To begin</b>, drag the variable that changes over time to “What is "
+"measured” and the variable with the years to “Year”. If the data are monthly "
+"or quarterly, add the month or quarter as well. Then enter the date of the "
+"event."
+msgstr ""
+"<b>Para empezar</b>, arrastre a «Qué se mide» la variable que cambia con el "
+"tiempo y a «Año» la variable con los años. Si los datos son mensuales o "
+"trimestrales, añada también el mes o el trimestre. Después, escriba la fecha "
+"del acontecimiento."
+
+#: R/trayectorias.b.R
+msgid ""
+"<b>Unweighted data.</b> The module gives every row the same weight. The "
+"results describe those who responded and are not an estimate for the whole "
+"population."
+msgstr ""
+"<b>Datos sin ponderar.</b> El módulo da el mismo peso a cada fila. Los "
+"resultados describen a quienes han respondido y no son una estimación para "
+"toda la población."
+
+#: R/util.R
+msgid "1,234.5"
+msgstr "1.234,5"
+
+#: package/analyses/explorar.menuTitle
+#: explorar/options.menuTitle
+msgid "1. Explore the series"
+msgstr "1. Explorar la serie"
+
+#: package/analyses/dependencia.menuTitle
+#: dependencia/options.menuTitle
+msgid "2. Dependence and stationarity"
+msgstr "2. Dependencia y estacionariedad"
+
+#: package/analyses/predecir.menuTitle
+#: predecir/options.menuTitle
+msgid "3. Forecast and evaluate"
+msgstr "3. Predecir y evaluar"
+
+#: package/analyses/acontecimientos.menuTitle
+#: acontecimientos/options.menuTitle
+msgid "4. Changes and events"
+msgstr "4. Cambios y acontecimientos"
+
+#: package/analyses/trayectorias.menuTitle
+#: trayectorias/options.menuTitle
+msgid "5. Trajectories"
+msgstr "5. Trayectorias"
+
+#: package/analyses/generaciones.menuTitle
+#: generaciones/options.menuTitle
+msgid "6. Age, period and cohort"
+msgstr "6. Edad, periodo y cohorte"
+
+#: predecir/results/tabla.columns.superTitle
+#: trayectorias/results/fijos.columns.title
+msgid "95% interval"
+msgstr "Intervalo del 95%"
+
+#: R/predecir.b.R
+msgid ""
+"A forecast is not fortune-telling: it assumes that nothing important will "
+"change. If the actual data leave the band, something has changed. The module "
+"cannot say what it was."
+msgstr ""
+"Una predicción no adivina: supone que nada importante cambiará. Si los datos "
+"reales se salen de la franja, algo ha cambiado. El módulo no puede decir qué "
+"ha sido."
+
+#: R/dependencia.b.R
+msgid "A single exceptional event can widen the band of its segment."
+msgstr "Un solo acontecimiento excepcional puede ensanchar la franja de su tramo."
+
+#: acontecimientos/results/esperado.columns.title
+msgid "Actual mean after"
+msgstr "Media real después"
+
+#: predecir/results/tabla.columns.title
+msgid "Actual value"
+msgstr "Dato real"
+
+#: explorar/options/tendencia.title
+msgid "Add the trend line"
+msgstr "Añadir la línea de tendencia"
+
+#: generaciones/options/acumular.title
+msgid "Add up over age"
+msgstr "Sumar a lo largo de la edad"
+
+#: explorar/options/tipo/aditivo.title
+msgid "Additive"
+msgstr "Aditiva"
+
+#: dependencia/options/pruebas.title
+msgid "ADF and KPSS tests"
+msgstr "Pruebas ADF y KPSS"
+
+#: R/acontecimientos.b.R
+msgid "After"
+msgstr "Después"
+
+#: R/generaciones.b.R
+#: generaciones/options/edad.title
+#: generaciones/ui[0][1].label
+#: generaciones/results/tabla.columns.title
+msgid "Age"
+msgstr "Edad"
+
+#: package/analyses/generaciones.title
+#: generaciones/options.title
+#: generaciones/ui.title
+#: generaciones/results.title
+msgid "Age, period and cohort"
+msgstr "Edad, periodo y cohorte"
+
+#: generaciones/results/epocas.title
+msgid "Ages, in different periods"
+msgstr "Las edades, en distintas épocas"
+
+#: predecir/results/modelos.columns.title
+msgid "AIC"
+msgstr "AIC"
+
+#: R/predecir.b.R
+msgid ""
+"AIC and BIC reward fit and penalize complexity. A lower value is better, but "
+"only models of the same series and with the same differences can be "
+"compared. BIC penalizes more and tends to prefer simple models."
+msgstr ""
+"AIC y BIC premian el ajuste y penalizan la complicación. Un valor más bajo "
+"es mejor, pero solo se comparan modelos de la misma serie y con las mismas "
+"diferencias. El BIC penaliza más y suele preferir modelos sencillos."
+
+#: R/trayectorias.b.R
+msgid "All others"
+msgstr "El resto"
+
+#: R/predecir.b.R
+msgid ""
+"All the observations are <b>equal</b>. If nothing varies, there is nothing "
+"to forecast."
+msgstr "Todos los datos son <b>iguales</b>. Si nada varía, no hay nada que predecir."
+
+#: R/dependencia.b.R
+msgid ""
+"All the observations in the series analyzed are <b>equal</b>. If nothing "
+"varies, there is no dependence to measure."
+msgstr ""
+"Todos los datos de la serie que se analiza son <b>iguales</b>. Si nada "
+"varía, no hay dependencia que medir."
+
+#: trayectorias/results/personal.columns.title
+msgid "Always"
+msgstr "Siempre"
+
+#: package/analyses/predecir.description
+#: predecir/options.description.main
+msgid ""
+"Anticipates the next observations of a series and checks whether the "
+"forecast is right."
+msgstr ""
+"Anticipa los próximos datos de una serie y comprueba si la predicción "
+"acierta."
+
+#: predecir/options/metodo/arima.title
+msgid "ARIMA"
+msgstr "ARIMA"
+
+#: R/predecir.b.R
+msgid ""
+"ARIMA combines three ideas: what the series keeps of its past, the "
+"differences that make it stationary and the recent errors. The model is the "
+"candidate with the lowest BIC."
+msgstr ""
+"ARIMA combina tres ideas: lo que la serie conserva de su pasado, las "
+"diferencias que la hacen estacionaria y los errores recientes. El modelo es "
+"el que tiene el BIC más bajo entre los candidatos."
+
+#: R/dependencia.b.R
+msgid ""
+"As dates are missing, the autocorrelations are calculated only with the "
+"pairs of dates that have data. Read them with caution."
+msgstr ""
+"Al faltar fechas, las autocorrelaciones se calculan solo con las parejas de "
+"fechas que tienen dato. Léalas con prudencia."
+
+#: R/dependencia.b.R
+msgid "At least <b>four full years</b> are needed to compare segments."
+msgstr "Para comparar tramos hacen falta al menos <b>cuatro años completos</b>."
+
+#: R/acontecimientos.b.R
+msgid ""
+"At least <b>one full year</b> before the event and another after it are "
+"needed."
+msgstr ""
+"Hace falta al menos <b>un año completo</b> antes del acontecimiento y otro "
+"después."
+
+#: R/dependencia.b.R
+msgid "At least <b>ten years</b> are needed to compare segments."
+msgstr "Para comparar tramos hacen falta al menos <b>diez años</b>."
+
+#: R/generaciones.b.R
+msgid "At least <b>two ages and two years</b> with data are needed."
+msgstr "Hacen falta al menos <b>dos edades y dos años</b> con datos."
+
+#: R/explorar.b.R
+msgid "At least <b>two full years</b> are needed to separate the components."
+msgstr "Para separar los componentes hacen falta al menos <b>dos años completos</b>."
+
+#: R/dependencia.b.R
+msgid ""
+"At least <b>two years</b> are needed to compare each observation with the "
+"one a year before."
+msgstr ""
+"Para comparar cada dato con el de un año antes hacen falta al menos <b>dos "
+"años</b>."
+
+#: trayectorias/results/personal.columns.title
+msgid "At least once"
+msgstr "Alguna vez"
+
+#: R/generaciones.b.R
+msgid "At most <b>six generations</b> are drawn, so that the plot is easy to read."
+msgstr ""
+"Se dibujan como mucho <b>seis generaciones</b>, para que el gráfico se "
+"entienda."
+
+#: R/generaciones.b.R
+msgid "At most <b>six years</b> are drawn, so that the plot is easy to read."
+msgstr "Se dibujan como mucho <b>seis años</b>, para que el gráfico se entienda."
+
+#: R/dependencia.b.R
+#: dependencia/results/resumen.columns.superTitle
+#: dependencia/results/tabla.columns.title
+msgid "Autocorrelation"
+msgstr "Autocorrelación"
+
+#: R/dependencia.b.R
+msgid ""
+"Autocorrelation sums up that relationship in one number. It runs from −1 to "
+"1, and a value near 0 means there is none. That an observation resembles the "
+"previous one does not mean that one causes the other."
+msgstr ""
+"La autocorrelación resume esa relación en un número. Va de −1 a 1 y cerca de "
+"0 indica que no la hay. Que un dato se parezca al anterior no significa que "
+"lo cause."
+
+#: R/dependencia.b.R
+msgid "Autocorrelation: {value}"
+msgstr "Autocorrelación: {value}"
+
+#: dependencia/results/tabla.title
+msgid "Autocorrelations"
+msgstr "Autocorrelaciones"
+
+#: R/predecir.b.R
+#: predecir/options/metodo/autorregresivo.title
+msgid "Autoregressive"
+msgstr "Autorregresivo"
+
+#: trayectorias/results/entradas.columns.title
+msgid "Balance"
+msgstr "Saldo"
+
+#: R/acontecimientos.b.R
+msgid "Before"
+msgstr "Antes"
+
+#: acontecimientos/results/medias.title
+msgid "Before and after"
+msgstr "Antes y después"
+
+#: predecir/results/modelos.columns.title
+msgid "BIC"
+msgstr "BIC"
+
+#: R/dependencia.b.R
+#: dependencia/options/serie/ambas.title
+msgid "Both differences"
+msgstr "Las dos diferencias"
+
+#: R/acontecimientos.b.R
+msgid ""
+"Both segments contain full years, so that the time of year does not distort "
+"the comparison."
+msgstr ""
+"Los dos tramos contienen años completos, para que la época del año no altere "
+"la comparación."
+
+#: predecir/results/modelos.title
+msgid "Candidate ARIMA models"
+msgstr "Modelos ARIMA candidatos"
+
+#: trayectorias/results/agregado.columns.title
+msgid "Cases"
+msgstr "Casos"
+
+#: trayectorias/options/cuenta.title
+#: trayectorias/ui[1][0][0].label
+msgid "Categories that count"
+msgstr "Categorías que cuentan"
+
+#: dependencia/results/resumen.columns.title
+msgid "Chance band"
+msgstr "Banda del azar"
+
+#: acontecimientos/results/medias.columns.title
+#: acontecimientos/results/doble.columns.title
+msgid "Change"
+msgstr "Cambio"
+
+#: trayectorias/results/personal.columns.title
+msgid "Change at least once"
+msgstr "Cambian al menos una vez"
+
+#: acontecimientos/results/medias.columns.title
+msgid "Change in %"
+msgstr "Cambio en %"
+
+#: explorar/results/serie.title
+msgid "Change over time"
+msgstr "Evolución en el tiempo"
+
+#: package/analyses/acontecimientos.title
+#: acontecimientos/options.title
+#: acontecimientos/ui.title
+#: acontecimientos/results.title
+msgid "Changes and events"
+msgstr "Cambios y acontecimientos"
+
+#: predecir/options/residuos.title
+msgid "Check what is left unexplained (Ljung-Box)"
+msgstr "Revisar lo que queda sin explicar (Ljung-Box)"
+
+#: predecir/options/modelos.title
+msgid "Choose among ARIMA models (AIC and BIC)"
+msgstr "Elegir entre modelos ARIMA (AIC y BIC)"
+
+#: acontecimientos/options/chow.title
+#: acontecimientos/results/chow.title
+msgid "Chow test"
+msgstr "Prueba de Chow"
+
+#: generaciones/options/cohortes.title
+msgid "Compare generations"
+msgstr "Comparar generaciones"
+
+#: explorar/ui[1][0][1].label
+msgid "Compare periods"
+msgstr "Comparar periodos"
+
+#: generaciones/options/epocas.title
+msgid "Compare periods in time"
+msgstr "Comparar épocas"
+
+#: dependencia/options/comparar.title
+msgid "Compare segments of the series"
+msgstr "Comparar tramos de la serie"
+
+#: predecir/options/comparar.title
+msgid "Compare the forecasting methods"
+msgstr "Comparar las formas de predecir"
+
+#: R/generaciones.b.R
+msgid ""
+"Compare the lines at the same age. Those of the younger generations end "
+"earlier, because their future has not happened yet. Do not assume how they "
+"will continue."
+msgstr ""
+"Compare las líneas a la misma edad. Las de las generaciones jóvenes acaban "
+"antes, porque su futuro no ha ocurrido todavía. No suponga cómo van a seguir."
+
+#: explorar/options/comparar.title
+msgid "Compare the years with each other"
+msgstr "Comparar los años entre sí"
+
+#: dependencia/options/frente.title
+msgid "Compare with an earlier observation"
+msgstr "Comparar cada dato con uno anterior"
+
+#: acontecimientos/options/esperado.title
+msgid "Compare with what could be expected"
+msgstr "Comparar con lo que cabía esperar"
+
+#: trayectorias/options/xno.title
+#: trayectorias/ui[1][1][1].label
+msgid "Compared with (optional)"
+msgstr "Se compara con (opcional)"
+
+#: package/analyses/acontecimientos.description
+#: acontecimientos/options.description.main
+msgid "Compares a series before and after a date."
+msgstr "Compara una serie antes y después de una fecha."
+
+#: package/analyses/generaciones.description
+#: generaciones/options.description.main
+msgid "Compares ages, periods and generations."
+msgstr "Compara edades, épocas y generaciones."
+
+#: R/acontecimientos.b.R
+msgid ""
+"Comparing means is not enough if the series was already rising or falling. "
+"Here, everything before the event is used to trace its direction and the "
+"pattern of each {period}, and both are extended as if nothing had happened. "
+"What was expected is in orange and what happened, in green."
+msgstr ""
+"Comparar medias no basta si la serie ya subía o bajaba. Aquí se usa todo lo "
+"anterior al acontecimiento para trazar su dirección y la pauta de cada "
+"{period} y se prolonga, como si nada hubiera ocurrido. En naranja está lo "
+"esperado y en verde, lo real."
+
+#: R/acontecimientos.b.R
+msgid ""
+"Comparing means is not enough if the series was already rising or falling. "
+"Here, everything before the event is used to trace its direction, which is "
+"extended as if nothing had happened. What was expected is in orange and what "
+"happened, in green."
+msgstr ""
+"Comparar medias no basta si la serie ya subía o bajaba. Aquí se usa todo lo "
+"anterior al acontecimiento para trazar su dirección y se prolonga, como si "
+"nada hubiera ocurrido. En naranja está lo esperado y en verde, lo real."
+
+#: trayectorias/results/fijos.columns.title
+msgid "Comparison"
+msgstr "Comparación"
+
+#: acontecimientos/options/otra.title
+#: acontecimientos/ui[0][3].label
+msgid "Comparison series (optional)"
+msgstr "Serie de comparación (opcional)"
+
+#: trayectorias/options/completas.title
+msgid "Complete cases only"
+msgstr "Solo casos completos"
+
+#: explorar/ui[1][1][0].label
+msgid "Components"
+msgstr "Componentes"
+
+#: acontecimientos/results/chow.columns.title
+#: predecir/results/residuos.columns.title
+#: trayectorias/results/hausman.columns.title
+msgid "Conclusion"
+msgstr "Conclusión"
+
+#: dependencia/options/correlograma.title
+#: dependencia/results/corr.title
+msgid "Correlogram"
+msgstr "Correlograma"
+
+#: R/explorar.b.R
+msgid "Data"
+msgstr "Datos"
+
+#: predecir/results/resumen.columns.title
+msgid "Data used"
+msgstr "Datos que usa"
+
+#: predecir/results/tabla.columns.title
+msgid "Date"
+msgstr "Fecha"
+
+#: R/acontecimientos.b.R
+msgid ""
+"Dates are missing from the comparison series in the segments compared. If "
+"different months are missing in each segment, the time of year may distort "
+"the difference in differences."
+msgstr ""
+"A la serie de comparación le faltan fechas en los tramos que se comparan. Si "
+"faltan meses distintos en cada tramo, la época del año puede alterar la "
+"doble diferencia."
+
+#: R/acontecimientos.b.R
+msgid ""
+"Dates are missing in the segments compared. If different months are missing "
+"in each segment, the time of year may distort the comparison."
+msgstr ""
+"Faltan fechas en los tramos que se comparan. Si faltan meses distintos en "
+"cada tramo, la época del año puede alterar la comparación."
+
+#: dependencia/results/pruebas.columns.title
+msgid "Decision"
+msgstr "Decisión"
+
+#: dependencia/ui[1][0][0].label
+msgid "Dependence"
+msgstr "Dependencia"
+
+#: package/analyses/dependencia.title
+#: dependencia/options.title
+#: dependencia/ui.title
+#: dependencia/results.title
+msgid "Dependence and stationarity"
+msgstr "Dependencia y estacionariedad"
+
+#: predecir/results/residuos.columns.title
+#: trayectorias/results/hausman.columns.title
+msgid "df"
+msgstr "gl"
+
+#: acontecimientos/results/chow.columns.title
+msgid "df1"
+msgstr "gl1"
+
+#: acontecimientos/results/chow.columns.title
+msgid "df2"
+msgstr "gl2"
+
+#: acontecimientos/results/esperado.columns.title
+#: predecir/results/tabla.columns.title
+msgid "Difference"
+msgstr "Diferencia"
+
+#: R/dependencia.b.R
+#: dependencia/options/serie/dif1.title
+msgid "Difference from previous value"
+msgstr "Diferencia con el dato anterior"
+
+#: R/dependencia.b.R
+#: dependencia/options/serie/difa.title
+msgid "Difference from previous year"
+msgstr "Diferencia con el año anterior"
+
+#: explorar/results/meses.columns.title
+msgid "Difference from the mean"
+msgstr "Diferencia con la media"
+
+#: acontecimientos/results/esperado.columns.title
+msgid "Difference in %"
+msgstr "Diferencia en %"
+
+#: R/acontecimientos.b.R
+#: acontecimientos/options/doble.title
+#: acontecimientos/results/doble.title
+msgid "Difference in differences"
+msgstr "Doble diferencia"
+
+#: trayectorias/results/fijos.columns.title
+msgid "Difference in points"
+msgstr "Diferencia en puntos"
+
+#: R/trayectorias.b.R
+msgid "Different people"
+msgstr "Personas distintas"
+
+#: trayectorias/results/fijos.title
+msgid "Different people and the same person"
+msgstr "Personas distintas y la misma persona"
+
+#: generaciones/options/divisor.title
+#: generaciones/ui[1][0][1].label
+msgid "Divide the data by"
+msgstr "Dividir los datos entre"
+
+#: dependencia/results/medias.title
+msgid "Do the level and the variation hold steady?"
+msgstr "¿Se mantienen el nivel y la variación?"
+
+#: trayectorias/options/dibujo.title
+msgid "Draw trajectories"
+msgstr "Dibujar trayectorias"
+
+#: R/dependencia.b.R
+msgid "Each {period} against the {earlier}"
+msgstr "Cada {period} frente al {earlier}"
+
+#: R/predecir.b.R
+msgid ""
+"Each {period} is assumed to equal the same {period} of the last year. It is "
+"the simplest benchmark: a complicated technique is only worthwhile if it "
+"makes smaller errors."
+msgstr ""
+"Se supone que cada {period} será igual que el mismo {period} del último año. "
+"Es la referencia más sencilla: una técnica complicada solo merece la pena si "
+"se equivoca menos."
+
+#: R/dependencia.b.R
+msgid ""
+"Each bar is an autocorrelation. The first compares each observation with the "
+"previous one; the second, with the one two {periods} before, and so on."
+msgstr ""
+"Cada barra es una autocorrelación. La primera compara cada dato con el "
+"anterior; la segunda, con el de dos {periods} antes, y así sucesivamente."
+
+#: R/trayectorias.b.R
+msgid "Each column is a case"
+msgstr "Cada columna es un caso"
+
+#: R/trayectorias.b.R
+msgid ""
+"Each column is a person or household and each row a year. Years in the "
+"situation are shown in orange. Only cases that were in it at some point are "
+"drawn, chosen at regular intervals from the file."
+msgstr ""
+"Cada columna es una persona u hogar y cada fila, un año. En naranja están "
+"los años en la situación. Solo se dibujan casos que pasaron por ella alguna "
+"vez, elegidos a intervalos regulares del archivo."
+
+#: R/generaciones.b.R
+msgid ""
+"Each line is a generation, identified by its approximate year of birth, and "
+"shows how much it adds up to by each age."
+msgstr ""
+"Cada línea es una generación, identificada por su año aproximado de "
+"nacimiento, y muestra cuánto suma hasta cada edad."
+
+#: R/generaciones.b.R
+msgid ""
+"Each line is a generation, identified by its approximate year of birth, and "
+"shows its value at each age."
+msgstr ""
+"Cada línea es una generación, identificada por su año aproximado de "
+"nacimiento, y muestra su valor a cada edad."
+
+#: R/generaciones.b.R
+msgid ""
+"Each line is a year and shows the value at each age in that period. They are "
+"different people: those aged 20 and those aged 40 belong to different "
+"generations."
+msgstr ""
+"Cada línea es un año y muestra el valor de cada edad en esa época. Son "
+"personas distintas: quienes tenían 20 años y quienes tenían 40 pertenecen a "
+"generaciones diferentes."
+
+#: R/explorar.b.R
+msgid ""
+"Each line is a year. If the lines have a similar shape, there is "
+"seasonality. A line that stands apart from the others points to an unusual "
+"year. The sociological task is to explain why."
+msgstr ""
+"Cada línea es un año. Si las líneas tienen un dibujo parecido, hay "
+"estacionalidad. Una línea que se separa de las demás señala un año distinto. "
+"La tarea sociológica es explicar por qué."
+
+#: dependencia/results/frente.title
+msgid "Each observation against the previous one"
+msgstr "Cada dato frente al anterior"
+
+#: R/dependencia.b.R
+msgid ""
+"Each point is one {period}. Its position from left to right shows the value "
+"of the {earlier} and its height, the value of that {period}. If the points "
+"form a rising band, a high value tends to be followed by another high one: "
+"the series has memory. If the band falls, a high value tends to be followed "
+"by a low one. If they form a shapeless cloud, knowing the past value does "
+"not help to know the next one. Points very far from the others are "
+"exceptional moments."
+msgstr ""
+"Cada punto es un {period}. Hacia la derecha está el valor del {earlier} y "
+"hacia arriba, el de ese {period}. Si los puntos forman una banda que sube, a "
+"un valor alto le suele seguir otro alto: la serie tiene memoria. Si la banda "
+"baja, a un valor alto le suele seguir uno bajo. Si forman una nube sin "
+"dirección, conocer el dato pasado no ayuda a saber el siguiente. Los puntos "
+"muy alejados de los demás son momentos excepcionales."
+
+#: R/dependencia.b.R
+msgid ""
+"Each point on the lower line is the value of one {period} minus that of the "
+"previous {period}. Above zero, the series has risen; below, it has fallen."
+msgstr ""
+"Cada punto de la línea de abajo es el valor de un {period} menos el del "
+"{period} anterior. Por encima de cero, la serie ha subido; por debajo, ha "
+"bajado."
+
+#: R/dependencia.b.R
+msgid ""
+"Each point on the lower line is the value of one {period} minus that of the "
+"same {period} of the previous year. This removes what repeats every year. "
+"Above zero, the series has risen since the previous year; below, it has "
+"fallen."
+msgstr ""
+"Cada punto de la línea de abajo es el valor de un {period} menos el del "
+"mismo {period} del año anterior. Así desaparece lo que se repite todos los "
+"años. Por encima de cero, la serie ha subido respecto al año anterior; por "
+"debajo, ha bajado."
+
+#: R/dependencia.b.R
+msgid ""
+"Each segment contains full years, so that the time of year does not distort "
+"the comparison. For that reason, this plot does not show the seasonality."
+msgstr ""
+"Cada tramo contiene años completos, para que la época del año no altere la "
+"comparación. Por eso, este gráfico no permite ver la estacionalidad."
+
+#: R/dependencia.b.R
+msgid ""
+"Each test starts from an idea and keeps it unless the data clearly "
+"contradict it. ADF (augmented Dickey-Fuller) starts from the idea that the "
+"series is not stationary. KPSS starts from the opposite. That is why they "
+"are read together: the conclusion is firmer if both lead to the same place."
+msgstr ""
+"Cada prueba parte de una idea y la mantiene mientras los datos no la "
+"contradigan con claridad. ADF (Dickey-Fuller aumentada) parte de que la "
+"serie no es estacionaria. KPSS parte de lo contrario. Por eso se leen "
+"juntas: la conclusión es más firme si las dos llevan al mismo sitio."
+
+#: R/trayectorias.b.R
+msgid "Either can be used"
+msgstr "Puede usarse cualquiera"
+
+#: trayectorias/results/entradas.columns.title
+msgid "Enter"
+msgstr "Entran"
+
+#: R/acontecimientos.b.R
+msgid "Enter the <b>year of the event</b>, for example 2020."
+msgstr "Escriba el <b>año del acontecimiento</b>, por ejemplo 2020."
+
+#: trayectorias/results/abandono.columns.title
+msgid "Everyone"
+msgstr "Todos"
+
+#: R/predecir.b.R
+msgid ""
+"Everything is assumed to stay as in the last observation. It is the simplest "
+"benchmark: a complicated technique is only worthwhile if it makes smaller "
+"errors."
+msgstr ""
+"Se supone que todo seguirá como en el último dato. Es la referencia más "
+"sencilla: una técnica complicada solo merece la pena si se equivoca menos."
+
+#: acontecimientos/results/esperado.columns.title
+msgid "Expected mean"
+msgstr "Media esperada"
+
+#: package/analyses/explorar.title
+#: explorar/options.title
+#: explorar/ui.title
+#: explorar/results.title
+msgid "Explore the series"
+msgstr "Explorar la serie"
+
+#: package.description
+msgid ""
+"Explore, describe and interpret time series and longitudinal data in the "
+"social sciences. Every result comes with a short text on how to read it. In "
+"English and Spanish."
+msgstr ""
+"Explorar, describir e interpretar series temporales y datos longitudinales "
+"en ciencias sociales. Cada resultado incluye un texto breve sobre cómo se "
+"lee. En inglés y en castellano."
+
+#: package/datasets/Fecundidadporedad,España1975-2025.name
+msgid "Fecundidad por edad (España, 1975-2025)"
+msgstr "Fecundidad por edad (España, 1975-2025)"
+
+#: package/datasets/Fertilityratesbyage,Spain1975-2025.name
+msgid "Fertility rates by age (Spain, 1975-2025)"
+msgstr "Fertility rates by age (Spain, 1975-2025)"
+
+#: R/dependencia.b.R
+msgid ""
+"First the same {period} of the previous year is subtracted and then the "
+"previous observation. This removes the seasonality and the trend. The result "
+"shows whether the change from one year to the next is speeding up or slowing "
+"down."
+msgstr ""
+"Primero se resta el mismo {period} del año anterior y después, el dato "
+"anterior. Se quitan así la estacionalidad y la tendencia. El resultado "
+"indica si el cambio de un año a otro se acelera o se frena."
+
+#: R/trayectorias.b.R
+#: trayectorias/results/hausman.columns.title
+msgid "Fixed effects"
+msgstr "Efectos fijos"
+
+#: R/trayectorias.b.R
+msgid "Fixed effects preferred"
+msgstr "Mejor efectos fijos"
+
+#: package/analyses/trayectorias.description
+#: trayectorias/options.description.main
+msgid "Follows the same people or households and shows who changes and who does not."
+msgstr "Sigue a las mismas personas u hogares y muestra quién cambia y quién no."
+
+#: R/acontecimientos.b.R
+msgid ""
+"For the difference in differences, add a <b>comparison series</b>: one that "
+"did not experience the event or experienced it less strongly."
+msgstr ""
+"Para la doble diferencia, añada una <b>serie de comparación</b>: otra que no "
+"haya vivido el acontecimiento o que lo haya vivido con menos fuerza."
+
+#: predecir/ui[1][1][0].label
+#: predecir/results/tabla.columns.title
+msgid "Forecast"
+msgstr "Predicción"
+
+#: package/analyses/predecir.title
+#: predecir/options.title
+#: predecir/ui.title
+#: predecir/results.title
+msgid "Forecast and evaluate"
+msgstr "Predecir y evaluar"
+
+#: R/predecir.b.R
+msgid ""
+"Forecasting is not possible while <b>dates are missing</b>, because these "
+"techniques need a series without gaps. You can use a stretch that is "
+"complete or look for a series without interruptions."
+msgstr ""
+"No se puede predecir mientras <b>falten fechas</b>, porque estas técnicas "
+"necesitan una serie sin huecos. Puede usar un tramo que esté completo o "
+"buscar una serie sin interrupciones."
+
+#: predecir/options/metodo.title
+#: predecir/ui[1][0][0].label
+#: predecir/results/resumen.columns.title
+#: predecir/results/comparacion.columns.title
+msgid "Forecasting method"
+msgstr "Forma de predecir"
+
+#: predecir/results/tabla.title
+msgid "Forecasts, one by one"
+msgstr "Predicciones, una a una"
+
+#: explorar/options/tipo.title
+msgid "Form"
+msgstr "Forma"
+
+#: trayectorias/results/dibujo.title
+msgid "Forty trajectories"
+msgstr "Cuarenta trayectorias"
+
+#: acontecimientos/results/medias.columns.title
+#: dependencia/results/medias.columns.title
+#: explorar/results/resumen.columns.title
+#: predecir/results/tabla.columns.title
+msgid "From"
+msgstr "Desde"
+
+#: R/dependencia.b.R
+msgid ""
+"From here on, all the results refer to the lower line. They no longer "
+"describe how much there is, but how much it changes."
+msgstr ""
+"Desde aquí, todos los resultados se refieren a la línea de abajo. Ya no "
+"hablan de cuánto hay, sino de cuánto cambia."
+
+#: R/explorar.b.R
+msgid ""
+"From top to bottom: the data, the trend, the part that repeats every year "
+"and what is left unexplained. A large remainder on a date means that "
+"something happened that neither the trend nor the time of year explains. The "
+"data and the trend share the same vertical axis, so that they can be "
+"compared. The other two plots each have their own."
+msgstr ""
+"De arriba abajo: los datos, la tendencia, la parte que se repite cada año y "
+"lo que queda sin explicar. Un resto grande en una fecha indica que ocurrió "
+"algo que ni la tendencia ni la época del año explican. Los datos y la "
+"tendencia tienen el mismo eje vertical, para que puedan compararse. Los "
+"otros dos gráficos tienen cada uno el suyo."
+
+#: acontecimientos/ui[2].label
+#: dependencia/ui[2].label
+#: explorar/ui[2].label
+#: predecir/ui[2].label
+#: trayectorias/ui[2].label
+msgid "Further options"
+msgstr "Para saber más"
+
+#: R/generaciones.b.R
+msgid "Generation"
+msgstr "Generación"
+
+#: generaciones/options/generaciones.title
+#: generaciones/ui[1][1][1].label
+msgid "Generations compared"
+msgstr "Generaciones que se comparan"
+
+#: generaciones/results/cohortes.title
+msgid "Generations, at each age"
+msgstr "Las generaciones, a cada edad"
+
+#: generaciones/results/tabla.title
+msgid "Generations, in figures"
+msgstr "Las generaciones, en cifras"
+
+#: trayectorias/results/hausman.title
+msgid "Hausman test"
+msgstr "Prueba de Hausman"
+
+#: dependencia/ui[1][1][1].label
+#: explorar/ui[1][1][1].label
+#: predecir/ui[1][1][2].label
+msgid "Help"
+msgstr "Ayuda"
+
+#: R/predecir.b.R
+msgid ""
+"Here, the change is the difference from the same {period} of the previous "
+"year."
+msgstr "Aquí el cambio es la diferencia con el mismo {period} del año anterior."
+
+#: explorar/options/destacar.title
+msgid "Highlighted year"
+msgstr "Año que se destaca"
+
+#: predecir/options/reservar.title
+msgid "Hold back data for checking"
+msgstr "Reservar datos para comprobar"
+
+#: R/util.R
+msgid "How to read it."
+msgstr "Cómo se lee."
+
+#: R/trayectorias.b.R
+msgid ""
+"If “At least once” is much larger than the percentage for each year, they "
+"are not always the same cases. If “Always” is close to it, they are."
+msgstr ""
+"Si «Alguna vez» es mucho mayor que el porcentaje de cada año, no son siempre "
+"los mismos. Si «Siempre» se acerca a él, sí lo son."
+
+#: R/dependencia.b.R
+msgid "If almost all of them stay within the band, the series has hardly any memory."
+msgstr "Si casi todas quedan dentro de la banda, la serie apenas tiene memoria."
+
+#: acontecimientos/results/graficoEsp.title
+msgid "If everything had stayed the same"
+msgstr "Si todo hubiera seguido igual"
+
+#: R/trayectorias.b.R
+msgid ""
+"If one group drops out more than another, those who remain do not represent "
+"those who started well. Results based on complete trajectories have this "
+"limitation, and it should be stated."
+msgstr ""
+"Si un grupo abandona más que otro, quienes quedan no representan bien a "
+"quienes empezaron. Los resultados con trayectorias completas tienen ese "
+"límite y conviene decirlo."
+
+#: R/dependencia.b.R
+msgid ""
+"If the bars fall very slowly, the series has a trend or its level changes "
+"little by little."
+msgstr ""
+"Si las barras bajan muy despacio, la serie tiene una tendencia o cambia de "
+"nivel poco a poco."
+
+#: R/dependencia.b.R
+msgid "If the orange bars stand out from the others, there is seasonality."
+msgstr "Si las barras naranjas destacan sobre las demás, hay estacionalidad."
+
+#: R/acontecimientos.b.R
+msgid ""
+"If the two separate patterns describe the data much better, something "
+"changed. This is taken to be so when p is below 0.05."
+msgstr ""
+"Si las dos por separado describen mucho mejor los datos, algo cambió. Se "
+"considera así cuando p es menor que 0,05."
+
+#: R/trayectorias.b.R
+msgid ""
+"In “Categories that count”, enter the situation you want to follow. If there "
+"are several, separate them with semicolons."
+msgstr ""
+"Escriba en «Categorías que cuentan» la situación que quiere seguir. Si son "
+"varias, sepárelas con punto y coma."
+
+#: R/explorar.b.R
+msgid ""
+"In the additive form, the components are added together and the seasonality "
+"is expressed in the same units as the data."
+msgstr ""
+"En la forma aditiva, los componentes se suman y la estacionalidad se expresa "
+"en las mismas unidades que los datos."
+
+#: R/explorar.b.R
+msgid ""
+"In the multiplicative form, the components are multiplied: a seasonality of "
+"1.5 means 50% more than the trend."
+msgstr ""
+"En la forma multiplicativa, los componentes se multiplican: una "
+"estacionalidad de 1,5 significa un 50% más que la tendencia."
+
+#: R/trayectorias.b.R
+#: trayectorias/results/agregado.columns.title
+msgid "In the situation"
+msgstr "En la situación"
+
+#: R/predecir.b.R
+msgid ""
+"In this series, a larger change than usual tends to be followed by a smaller "
+"one: the movement is offset instead of continuing."
+msgstr ""
+"En esta serie, a un cambio mayor de lo habitual le suele seguir otro menor: "
+"el movimiento se compensa en lugar de continuar."
+
+#: R/predecir.b.R
+msgid ""
+"In this series, each change keeps %s%% of the previous one. Near 100%%, the "
+"series remembers a lot; near 0, it forgets at once."
+msgstr ""
+"En esta serie, cada cambio conserva un %s%% del anterior. Cerca del 100%%, "
+"la serie recuerda mucho; cerca de 0, olvida enseguida."
+
+#: R/predecir.b.R
+msgid "In this way it calculates the level and the trend and extends them forward."
+msgstr "Calcula así el nivel y la tendencia y los prolonga hacia delante."
+
+#: R/predecir.b.R
+msgid ""
+"In this way it calculates the level, the trend and the seasonality and "
+"extends them forward."
+msgstr ""
+"Calcula así el nivel, la tendencia y la estacionalidad y los prolonga hacia "
+"delante."
+
+#: trayectorias/options/xsi.title
+#: trayectorias/ui[1][1][0].label
+msgid "Influencing category"
+msgstr "Categoría que influye"
+
+#: R/acontecimientos.b.R
+msgid ""
+"It is a good estimate only if the two series ran in parallel before the "
+"event. Check this in the plot. Nor is it useful if the event also affected "
+"the comparison series."
+msgstr ""
+"Solo es una buena estimación si las dos series iban en paralelo antes del "
+"acontecimiento. Compruébelo en el gráfico. Tampoco sirve si el "
+"acontecimiento afectó también a la serie de comparación."
+
+#: R/dependencia.b.R
+msgid "it is above {limit}"
+msgstr "es mayor que {limit}"
+
+#: R/dependencia.b.R
+msgid "it is below {limit}"
+msgstr "es menor que {limit}"
+
+#: R/trayectorias.b.R
+msgid ""
+"It is informative only about those who change. Nor does it remove what "
+"changed at the same time in the life of each person, so it does not prove a "
+"cause."
+msgstr ""
+"Solo informa sobre quienes cambian. Tampoco descuenta lo que cambió a la vez "
+"en la vida de cada persona, así que no demuestra una causa."
+
+#: R/dependencia.b.R
+msgid "It is not stationary"
+msgstr "No es estacionaria"
+
+#: R/dependencia.b.R
+msgid "It is stationary"
+msgstr "Es estacionaria"
+
+#: R/util.R
+msgid "Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;Nov;Dec"
+msgstr "Ene;Feb;Mar;Abr;May;Jun;Jul;Ago;Sep;Oct;Nov;Dic"
+
+#: R/util.R
+msgid "Jan.;Feb.;Mar.;Apr.;May;June;July;Aug.;Sept.;Oct.;Nov.;Dec."
+msgstr "ene.;feb.;mar.;abr.;may.;jun.;jul.;ago.;sept.;oct.;nov.;dic."
+
+#: R/util.R
+msgid ""
+"January;February;March;April;May;June;July;August;September;October;November;"
+"December"
+msgstr ""
+"Enero;Febrero;Marzo;Abril;Mayo;Junio;Julio;Agosto;Septiembre;Octubre;Noviembr"
+"e;Diciembre"
+
+#: R/dependencia.b.R
+msgid "Kept"
+msgstr "Se mantiene"
+
+#: dependencia/results/tabla.columns.title
+msgid "Lag"
+msgstr "Distancia"
+
+#: R/dependencia.b.R
+msgid "Lag in {periods}"
+msgstr "Distancia en {periods}"
+
+#: dependencia/results/pruebas.columns.title
+#: predecir/results/residuos.columns.title
+msgid "Lags"
+msgstr "Retardos"
+
+#: R/dependencia.b.R
+msgid "Lags of full years are shown in orange."
+msgstr "En naranja están las distancias de años completos."
+
+#: predecir/options/hasta.title
+#: predecir/ui[1][1][1].label
+msgid "Last year used (optional)"
+msgstr "Último año que se usa (opcional)"
+
+#: trayectorias/results/entradas.columns.title
+msgid "Leave"
+msgstr "Salen"
+
+#: package/datasets/Livingconditionspanel,Spain2022-2025.name
+msgid "Living conditions panel (Spain, 2022-2025)"
+msgstr "Living conditions panel (Spain, 2022-2025)"
+
+#: predecir/results/residuos.title
+msgid "Ljung-Box test"
+msgstr "Prueba de Ljung-Box"
+
+#: R/util.R
+msgid "Logarithms require all values to be greater than zero."
+msgstr "Los logaritmos exigen que todos los valores sean mayores que cero."
+
+#: R/trayectorias.b.R
+msgid ""
+"Look at the shapes: a single year, several in a row, back and forth or every "
+"year. The same situation can be experienced in very different ways."
+msgstr ""
+"Fíjese en las formas: un solo año, varios seguidos, idas y vueltas o los "
+"años completos. La misma situación puede vivirse de maneras muy distintas."
+
+#: R/predecir.b.R
+msgid "Lowest BIC"
+msgstr "BIC más bajo"
+
+#: generaciones/options/mapa.title
+msgid "Map of ages and years"
+msgstr "Mapa de edades y años"
+
+#: package/datasets/Marriagespermonth,Spain2010-2025.name
+msgid "Marriages per month (Spain, 2010-2025)"
+msgstr "Marriages per month (Spain, 2010-2025)"
+
+#: package/datasets/Matrimoniospormes,España2010-2025.name
+msgid "Matrimonios por mes (España, 2010-2025)"
+msgstr "Matrimonios por mes (España, 2010-2025)"
+
+#: explorar/results/resumen.columns.title
+#: explorar/results/meses.columns.title
+msgid "Maximum"
+msgstr "Máximo"
+
+#: acontecimientos/results/medias.columns.title
+#: dependencia/results/medias.columns.title
+#: explorar/results/resumen.columns.title
+#: explorar/results/meses.columns.title
+msgid "Mean"
+msgstr "Media"
+
+#: acontecimientos/results/doble.columns.title
+msgid "Mean after"
+msgstr "Media después"
+
+#: acontecimientos/results/doble.columns.title
+msgid "Mean before"
+msgstr "Media antes"
+
+#: predecir/results/resumen.columns.title
+#: predecir/results/comparacion.columns.title
+msgid "Mean error"
+msgstr "Error medio"
+
+#: predecir/results/resumen.columns.title
+#: predecir/results/comparacion.columns.title
+msgid "Mean error in %"
+msgstr "Error medio en %"
+
+#: package/analyses/dependencia.description
+#: dependencia/options.description.main
+msgid ""
+"Measures how similar each observation is to the previous ones and whether "
+"the series keeps its level and variation."
+msgstr ""
+"Mide cuánto se parece cada dato a los anteriores y si la serie mantiene su "
+"nivel y su variación."
+
+#: package/datasets/Livingconditionspanel,Spain2022-2025.description
+msgid ""
+"Menu 5. People interviewed four years running, from one household in ten. "
+"Unweighted. INE, Living Conditions Survey, longitudinal file 2022-2025. "
+"Adapted by the author from data extracted from the INE website, www.ine.es "
+"(CC BY 4.0)."
+msgstr ""
+"Menu 5. People interviewed four years running, from one household in ten. "
+"Unweighted. INE, Living Conditions Survey, longitudinal file 2022-2025. "
+"Adapted by the author from data extracted from the INE website, www.ine.es "
+"(CC BY 4.0)."
+
+#: package/datasets/Paneldecondicionesdevida,España2022-2025.description
+msgid ""
+"Menú 5. Personas entrevistadas cuatro años seguidos, de uno de cada diez "
+"hogares. Sin ponderar. INE, Encuesta de Condiciones de Vida, archivo "
+"longitudinal 2022-2025. Elaboración propia con datos extraídos del sitio web "
+"del INE: www.ine.es (CC BY 4.0)."
+msgstr ""
+"Menú 5. Personas entrevistadas cuatro años seguidos, de uno de cada diez "
+"hogares. Sin ponderar. INE, Encuesta de Condiciones de Vida, archivo "
+"longitudinal 2022-2025. Elaboración propia con datos extraídos del sitio web "
+"del INE: www.ine.es (CC BY 4.0)."
+
+#: package/datasets/Fertilityratesbyage,Spain1975-2025.description
+msgid ""
+"Menu 6. Births per 1,000 women at each age. INE, table 1406. Adapted by the "
+"author from data extracted from the INE website, www.ine.es (CC BY 4.0)."
+msgstr ""
+"Menu 6. Births per 1,000 women at each age. INE, table 1406. Adapted by the "
+"author from data extracted from the INE website, www.ine.es (CC BY 4.0)."
+
+#: package/datasets/Fecundidadporedad,España1975-2025.description
+msgid ""
+"Menú 6. Nacimientos por cada 1.000 mujeres de cada edad. INE, tabla 1406. "
+"Elaboración propia con datos extraídos del sitio web del INE: www.ine.es (CC "
+"BY 4.0)."
+msgstr ""
+"Menú 6. Nacimientos por cada 1.000 mujeres de cada edad. INE, tabla 1406. "
+"Elaboración propia con datos extraídos del sitio web del INE: www.ine.es (CC "
+"BY 4.0)."
+
+#: package/datasets/Matrimoniospormes,España2010-2025.description
+msgid ""
+"Menús 1 a 4. Matrimonios civiles y religiosos de cada mes. INE, tabla 37643. "
+"Elaboración propia con datos extraídos del sitio web del INE: www.ine.es (CC "
+"BY 4.0)."
+msgstr ""
+"Menús 1 a 4. Matrimonios civiles y religiosos de cada mes. INE, tabla 37643. "
+"Elaboración propia con datos extraídos del sitio web del INE: www.ine.es (CC "
+"BY 4.0)."
+
+#: package/datasets/Marriagespermonth,Spain2010-2025.description
+msgid ""
+"Menus 1 to 4. Civil and religious marriages per month. INE, table 37643. "
+"Adapted by the author from data extracted from the INE website, www.ine.es "
+"(CC BY 4.0)."
+msgstr ""
+"Menus 1 to 4. Civil and religious marriages per month. INE, table 37643. "
+"Adapted by the author from data extracted from the INE website, www.ine.es "
+"(CC BY 4.0)."
+
+#: explorar/results/resumen.columns.title
+#: explorar/results/meses.columns.title
+msgid "Minimum"
+msgstr "Mínimo"
+
+#: predecir/results/modelos.columns.title
+msgid "Model"
+msgstr "Modelo"
+
+#: R/util.R
+msgid "month"
+msgstr "mes"
+
+#: acontecimientos/options/periodo.title
+#: acontecimientos/ui[0][2].label
+#: dependencia/options/periodo.title
+#: dependencia/ui[0][2].label
+#: explorar/options/periodo.title
+#: explorar/ui[0][2].label
+#: predecir/options/periodo.title
+#: predecir/ui[0][2].label
+msgid "Month or quarter (optional)"
+msgstr "Mes o trimestre (opcional)"
+
+#: acontecimientos/options/fper.title
+#: acontecimientos/ui[1][0][1].label
+msgid "Month or quarter of the event"
+msgstr "Mes o trimestre del acontecimiento"
+
+#: R/util.R
+msgid "months"
+msgstr "meses"
+
+#: R/trayectorias.b.R
+msgid "More than <b>one year</b> is needed to follow anyone."
+msgstr "Hace falta más de <b>un año</b> para seguir a alguien."
+
+#: explorar/options/tipo/multiplicativo.title
+msgid "Multiplicative"
+msgstr "Multiplicativa"
+
+#: trayectorias/results/personal.columns.title
+msgid "Never"
+msgstr "Nunca"
+
+#: R/dependencia.b.R
+msgid "No"
+msgstr "No"
+
+#: R/acontecimientos.b.R
+msgid "No change is apparent"
+msgstr "No se aprecia un cambio"
+
+#: R/predecir.b.R
+msgid "No memory is apparent"
+msgstr "No se aprecia memoria"
+
+#: R/trayectorias.b.R
+msgid ""
+"No person or household appears <b>more than once</b>. These data come from "
+"repeated surveys and do not allow trajectories to be followed."
+msgstr ""
+"Ninguna persona u hogar aparece <b>más de una vez</b>. Estos datos son de "
+"encuestas repetidas y no permiten seguir trayectorias."
+
+#: R/util.R
+msgid ""
+"No year or period is recognized. Check that the variable in “Year” contains "
+"four-digit years."
+msgstr ""
+"No se reconoce ningún año o periodo. Compruebe que la variable «Año» "
+"contiene años de cuatro cifras."
+
+#: R/trayectorias.b.R
+msgid ""
+"Nobody has an answer in <b>every year</b>. All cases are used and complete "
+"trajectories are not summarized."
+msgstr ""
+"Nadie tiene respuesta en <b>todos los años</b>. Se usan todos los casos y no "
+"se resumen las trayectorias completas."
+
+#: R/acontecimientos.b.R
+#: R/explorar.b.R
+#: R/util.R
+msgid "Not applicable"
+msgstr "No procede"
+
+#: R/trayectorias.b.R
+msgid "Not in it"
+msgstr "Fuera de ella"
+
+#: acontecimientos/results/medias.columns.title
+#: dependencia/results/resumen.columns.title
+#: explorar/results/resumen.columns.title
+msgid "Observations"
+msgstr "Datos"
+
+#: trayectorias/results/entradas.columns.superTitle
+msgid "Of those who were in it"
+msgstr "De quienes estaban"
+
+#: trayectorias/results/entradas.columns.superTitle
+msgid "Of those who were not"
+msgstr "De quienes no estaban"
+
+#: dependencia/options/distancia/anio.title
+msgid "One year before"
+msgstr "Un año antes"
+
+#: generaciones/ui[1][1][2].label
+#: trayectorias/ui[1][1][2].label
+msgid "Options"
+msgstr "Opciones"
+
+#: R/dependencia.b.R
+msgid "Original data"
+msgstr "Datos originales"
+
+#: dependencia/results/tabla.columns.title
+msgid "Outside the band"
+msgstr "Fuera de la banda"
+
+#: package/datasets/Paneldecondicionesdevida,España2022-2025.name
+msgid "Panel de condiciones de vida (España, 2022-2025)"
+msgstr "Panel de condiciones de vida (España, 2022-2025)"
+
+#: trayectorias/results/fijos.columns.title
+msgid "People"
+msgstr "Personas"
+
+#: explorar/results/meses.columns.title
+msgid "Period"
+msgstr "Periodo"
+
+#: predecir/results/resumen.columns.title
+msgid "Period forecast"
+msgstr "Lo que predice"
+
+#: R/util.R
+msgid "Periods must be months (1 to 12) or quarters (1 to 4)."
+msgstr "Los periodos deben ser meses (1 a 12) o trimestres (1 a 4)."
+
+#: trayectorias/options/id.title
+#: trayectorias/ui[0][0].label
+msgid "Person or household"
+msgstr "Persona u hogar"
+
+#: explorar/options/grafico.title
+msgid "Plot of the series"
+msgstr "Gráfico de la serie"
+
+#: package/analyses/explorar.description
+#: explorar/options.description.main
+msgid "Plots a time series and describes its trend and seasonality."
+msgstr "Dibuja una serie temporal y describe su tendencia y su estacionalidad."
+
+#: trayectorias/options/explica.title
+#: trayectorias/ui[0][3].label
+msgid "Possible influence (optional)"
+msgstr "Qué puede influir (opcional)"
+
+#: R/dependencia.b.R
+msgid "previous {period}"
+msgstr "{period} anterior"
+
+#: R/explorar.b.R
+#: R/util.R
+msgid "Q"
+msgstr "T"
+
+#: R/util.R
+msgid "quarter"
+msgstr "trimestre"
+
+#: R/explorar.b.R
+msgid "Quarter {n}"
+msgstr "Trimestre {n}"
+
+#: R/util.R
+msgid "quarters"
+msgstr "trimestres"
+
+#: trayectorias/results/hausman.columns.title
+msgid "Random effects"
+msgstr "Efectos aleatorios"
+
+#: trayectorias/options/aleatorios.title
+msgid "Random effects and Hausman test"
+msgstr "Efectos aleatorios y prueba de Hausman"
+
+#: R/trayectorias.b.R
+msgid ""
+"Random effects combine the comparison between people and within each person. "
+"They are more precise, but they assume that what has not been measured is "
+"unrelated to the influence studied. The test compares the two results. If "
+"they are very different and p is below 0.05, that assumption does not hold "
+"and fixed effects should be used."
+msgstr ""
+"Los efectos aleatorios combinan la comparación entre personas y dentro de "
+"cada una. Son más precisos, pero suponen que lo que no se ha medido no tiene "
+"relación con lo que influye. La prueba compara los dos resultados. Si son "
+"muy distintos y p es menor que 0,05, esa suposición no se sostiene y "
+"conviene usar los efectos fijos."
+
+#: R/dependencia.b.R
+msgid "Rejected"
+msgstr "Se rechaza"
+
+#: dependencia/results/pruebas.columns.title
+msgid "Rejected if"
+msgstr "Se rechaza si"
+
+#: R/explorar.b.R
+msgid "Remainder"
+msgstr "Resto"
+
+#: R/predecir.b.R
+msgid "Repeat the last observation"
+msgstr "Repetir el último dato"
+
+#: R/predecir.b.R
+#: predecir/options/metodo/repetir.title
+msgid "Repeat the last year"
+msgstr "Repetir el último año"
+
+#: acontecimientos/ui[1][1][1].label
+#: generaciones/ui[1][0][0].label
+#: predecir/ui[1][0][1].label
+#: trayectorias/ui[1][0][1].label
+msgid "Results"
+msgstr "Resultados"
+
+#: R/dependencia.b.R
+msgid "same {period} of the previous year"
+msgstr "mismo {period} del año anterior"
+
+#: R/explorar.b.R
+msgid "Seasonality"
+msgstr "Estacionalidad"
+
+#: acontecimientos/results/medias.columns.title
+#: dependencia/results/medias.columns.title
+msgid "Segment"
+msgstr "Tramo"
+
+#: explorar/options/componentes.title
+msgid "Separate the components"
+msgstr "Separar los componentes"
+
+#: acontecimientos/results/doble.columns.title
+msgid "Series"
+msgstr "Serie"
+
+#: dependencia/options/serie.title
+#: dependencia/ui[1][1][0].label
+#: dependencia/results/resumen.columns.title
+msgid "Series analyzed"
+msgstr "Serie que se analiza"
+
+#: acontecimientos/options/ayuda.title
+#: dependencia/options/ayuda.title
+#: explorar/options/ayuda.title
+#: generaciones/options/ayuda.title
+#: predecir/options/ayuda.title
+#: trayectorias/options/ayuda.title
+msgid "Show “How to read it”"
+msgstr "Mostrar «Cómo se lee»"
+
+#: trayectorias/options/situacion.title
+#: trayectorias/ui[0][2].label
+msgid "Situation studied"
+msgstr "Situación que se estudia"
+
+#: R/predecir.b.R
+#: predecir/options/metodo/suavizado.title
+msgid "Smoothing"
+msgstr "Suavizado"
+
+#: R/predecir.b.R
+msgid ""
+"Smoothing sums up the past, giving more weight to recent data than to old "
+"data."
+msgstr "El suavizado resume el pasado dando más peso a lo reciente que a lo antiguo."
+
+#: R/predecir.b.R
+msgid ""
+"Some limits are negative, although the variable may not allow it. This is a "
+"consequence of the calculation: read them as zero."
+msgstr ""
+"Algún límite es negativo, aunque la variable no pueda serlo. Es una "
+"consecuencia del cálculo: léalo como cero."
+
+#: R/predecir.b.R
+msgid "Some memory is left unexplained"
+msgstr "Queda memoria sin explicar"
+
+#: dependencia/results/medias.columns.title
+msgid "Standard deviation"
+msgstr "Desviación típica"
+
+#: explorar/options/cero.title
+msgid "Start the vertical axis at zero"
+msgstr "Empezar el eje vertical en cero"
+
+#: dependencia/results/pruebas.columns.title
+msgid "Starting point"
+msgstr "Punto de partida"
+
+#: dependencia/ui[1][0][1].label
+msgid "Stationarity"
+msgstr "Estacionariedad"
+
+#: dependencia/results/pruebas.title
+msgid "Stationarity tests"
+msgstr "Pruebas de estacionariedad"
+
+#: dependencia/results/pruebas.columns.title
+#: predecir/results/residuos.columns.title
+#: trayectorias/results/hausman.columns.title
+msgid "Statistic"
+msgstr "Resultado"
+
+#: trayectorias/results/entradas.columns.title
+msgid "Stay in it"
+msgstr "Siguen en ella"
+
+#: trayectorias/results/abandono.columns.title
+msgid "Still in the panel"
+msgstr "Siguen"
+
+#: dependencia/options/valores.title
+msgid "Table of autocorrelations"
+msgstr "Tabla de autocorrelaciones"
+
+#: predecir/options/tabla.title
+msgid "Table of forecasts"
+msgstr "Tabla de predicciones"
+
+#: generaciones/options/tabla.title
+msgid "Table of generations"
+msgstr "Tabla de generaciones"
+
+#: explorar/options/tabla.title
+msgid "Table of months or quarters"
+msgstr "Tabla de meses o trimestres"
+
+#: package.title
+msgid "Temporal analysis of social phenomena"
+msgstr "Análisis temporal de fenómenos sociológicos"
+
+#: dependencia/results/pruebas.columns.title
+msgid "Test"
+msgstr "Prueba"
+
+#: R/dependencia.b.R
+msgid ""
+"The “Rejected if” column shows the result beyond which the starting point is "
+"abandoned, with a 5% risk of rejecting it wrongly. The tests help you "
+"decide, but they do not replace the plot or knowledge of the phenomenon."
+msgstr ""
+"La columna «Se rechaza si» indica a partir de qué resultado se abandona el "
+"punto de partida, con un 5% de riesgo de equivocarse. Las pruebas ayudan a "
+"decidir, pero no sustituyen al gráfico ni al conocimiento del fenómeno."
+
+#: R/predecir.b.R
+msgid ""
+"The <b>ARIMA</b> models could not be calculated with this series, because "
+"its values follow an almost exact pattern."
+msgstr ""
+"No se han podido calcular los modelos <b>ARIMA</b> con esta serie, porque "
+"sus datos siguen una pauta casi exacta."
+
+#: R/explorar.b.R
+msgid ""
+"The <b>multiplicative</b> form requires all values to be greater than zero. "
+"Choose the additive form."
+msgstr ""
+"La forma <b>multiplicativa</b> exige que todos los valores sean mayores que "
+"cero. Elija la aditiva."
+
+#: R/dependencia.b.R
+msgid "The ADF and KPSS tests cannot be calculated while dates are missing."
+msgstr "Las pruebas ADF y KPSS no se pueden calcular mientras falten fechas."
+
+#: R/dependencia.b.R
+msgid ""
+"The ADF and KPSS tests could not be calculated with this series, because its "
+"values follow an almost exact pattern."
+msgstr ""
+"Las pruebas ADF y KPSS no se han podido calcular con esta serie, porque sus "
+"datos siguen una pauta casi exacta."
+
+#: R/dependencia.b.R
+msgid "The ADF and KPSS tests need at least <b>25 observations</b>."
+msgstr "Las pruebas ADF y KPSS necesitan al menos <b>25 datos</b>."
+
+#: R/predecir.b.R
+msgid "The autoregressive model forecasts each change from the previous one."
+msgstr "El modelo autorregresivo predice cada cambio a partir del anterior."
+
+#: R/trayectorias.b.R
+msgid ""
+"The balance is the net change, the only thing a series shows. Entries and "
+"exits show how many people have moved. A balance close to zero may hide many "
+"changes."
+msgstr ""
+"El saldo es el cambio neto, lo único que se aprecia en una serie. Las "
+"entradas y las salidas muestran cuánta gente se ha movido. Un saldo cercano "
+"a cero puede esconder muchos cambios."
+
+#: R/predecir.b.R
+msgid ""
+"The band is the 95% interval: if the future behaves like the past, the "
+"actual value should fall inside it 95 times out of 100. It widens with "
+"distance, because less and less is known."
+msgstr ""
+"La franja es el intervalo del 95%: si el futuro se comporta como el pasado, "
+"el dato real debería caer dentro 95 de cada 100 veces. Se ensancha al "
+"alejarse, porque cada vez se sabe menos."
+
+#: R/util.R
+msgid ""
+"The category “{category}” is not in {variable}. The categories are: {list}. "
+"Write them in the same way, separated by semicolons."
+msgstr ""
+"No encuentro la categoría «{category}» en {variable}. Las que hay son: "
+"{list}. Escríbalas igual, separadas por punto y coma."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The Chow test cannot be calculated with this series, because its values "
+"follow an almost exact pattern."
+msgstr ""
+"La prueba de Chow no se puede calcular con esta serie, porque sus datos "
+"siguen una pauta casi exacta."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The Chow test needs more observations on each side. Increase the number of "
+"years compared."
+msgstr ""
+"Para la prueba de Chow hacen falta más datos a cada lado. Amplíe los años "
+"que se comparan."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The comparison series <b>has no data</b> in one of the two segments. The "
+"difference in differences cannot be calculated."
+msgstr ""
+"La serie de comparación <b>no tiene datos</b> en uno de los dos tramos. No "
+"se puede calcular la doble diferencia."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The comparison series shows what might have happened anyway. The change in "
+"the second series is subtracted from the change in the first. What remains "
+"is the difference in differences."
+msgstr ""
+"La serie de comparación muestra lo que pudo ocurrir de todos modos. Al "
+"cambio de la primera se le resta el cambio de la segunda. Lo que queda es la "
+"doble diferencia."
+
+#: R/explorar.b.R
+msgid "The components cannot be separated while dates are missing."
+msgstr "No se pueden separar los componentes mientras falten fechas."
+
+#: R/dependencia.b.R
+msgid ""
+"The correlogram <b>does not reach a lag of one year</b>, because there are "
+"few observations. It cannot show whether there is seasonality."
+msgstr ""
+"El correlograma <b>no llega a un año</b> de distancia, porque hay pocos "
+"datos. No permite ver si hay estacionalidad."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The dashed line marks the event. The orange lines are the mean of each "
+"segment. The observation on that date already counts as “after”."
+msgstr ""
+"La línea discontinua marca el acontecimiento. Las naranjas son la media de "
+"cada tramo. El dato de esa fecha ya cuenta como «después»."
+
+#: R/dependencia.b.R
+msgid "The data are at the top and their changes below."
+msgstr "Arriba están los datos y debajo, lo que cambian."
+
+#: R/util.R
+msgid ""
+"The data look weekly or half-yearly. The module works with annual, quarterly "
+"or monthly data: aggregate them first, for example with the mean of each "
+"month or year."
+msgstr ""
+"Los datos parecen semanales o semestrales. El módulo trabaja con datos "
+"anuales, trimestrales o mensuales: agrúpelos antes, por ejemplo con la media "
+"de cada mes o de cada año."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The date of the event must fall <b>within the series</b>, which runs from %s "
+"to %s."
+msgstr ""
+"La fecha del acontecimiento debe quedar <b>dentro de la serie</b>, que va de "
+"%s a %s."
+
+#: R/explorar.b.R
+msgid ""
+"The difference column compares each period with the overall mean. A figure "
+"of 50% means that the period is half as high again as the mean, and −50% "
+"that it is half the mean. The minimum and maximum show whether any year is "
+"far from the usual level."
+msgstr ""
+"La columna de diferencia compara cada periodo con la media general. Un 50% "
+"indica que ese periodo está la mitad por encima de ella y un −50%, la mitad "
+"por debajo. El mínimo y el máximo avisan de si algún año se aparta mucho de "
+"lo habitual."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The difference depends on an assumption: that the series would have "
+"continued in a straight line. The further from the event, the less credible "
+"this is."
+msgstr ""
+"La diferencia depende de una suposición: que la serie habría seguido en "
+"línea recta. Cuanto más lejos del acontecimiento, menos creíble es."
+
+#: R/predecir.b.R
+msgid ""
+"The difference is the actual value minus the forecast: if positive, there "
+"was more than expected; if negative, less."
+msgstr ""
+"La diferencia es el dato real menos la predicción: si es positiva, hubo más "
+"de lo esperado; si es negativa, menos."
+
+#: R/trayectorias.b.R
+msgid ""
+"The first row compares different people. The second compares each person "
+"with themselves: their situation when they were in one category and when "
+"they were in the other. This removes everything about them that does not "
+"change, such as their origin or childhood, even if it was not measured."
+msgstr ""
+"La primera fila compara a personas distintas. La segunda, a cada persona "
+"consigo misma: su situación cuando estaba en una categoría y cuando estaba "
+"en la otra. Así se descuenta todo lo que en ella no cambia, como su origen o "
+"su infancia, aunque no se haya medido."
+
+#: R/trayectorias.b.R
+msgid ""
+"The first table is what a series would show: how many there are each year. "
+"The second follows the same cases. “At least once” counts those who were in "
+"the situation for at least one year and “Always” those who were in it every "
+"year."
+msgstr ""
+"La primera tabla es lo que mostraría una serie: cuántos hay cada año. La "
+"segunda sigue a los mismos casos. «Alguna vez» cuenta a quienes pasaron por "
+"la situación al menos un año y «Siempre», a quienes estuvieron en ella todos "
+"los años."
+
+#: R/predecir.b.R
+msgid ""
+"The forecast could not be calculated with this method and these data. Try "
+"another forecasting method."
+msgstr ""
+"No se ha podido calcular la predicción con esta forma y estos datos. Pruebe "
+"con otra forma de predecir."
+
+#: predecir/results/resumen.title
+msgid "The forecast in a few figures"
+msgstr "La predicción en pocas cifras"
+
+#: R/predecir.b.R
+msgid ""
+"The forecast rests on <b>less than five years</b>. The results are a guide, "
+"but they do not allow firm conclusions."
+msgstr ""
+"La predicción se apoya en <b>menos de cinco años</b>. Los resultados "
+"orientan, pero no permiten conclusiones firmes."
+
+#: R/dependencia.b.R
+msgid ""
+"The gray band marks what could be due to chance. With many bars, it is "
+"normal for one or another to fall just outside the band."
+msgstr ""
+"La banda gris marca lo que podría deberse al azar. Con muchas barras, es "
+"normal que alguna salga por poco de la banda."
+
+#: R/predecir.b.R
+msgid ""
+"The green line shows the actual data. The dashed line marks the moment from "
+"which the forecast is made and the orange line, the forecast."
+msgstr ""
+"La línea verde son los datos reales. La discontinua marca el momento desde "
+"el que se predice y la naranja, la predicción."
+
+#: R/predecir.b.R
+msgid "The green line shows the data. The orange line marks the forecast."
+msgstr "La línea verde son los datos. La naranja marca la predicción."
+
+#: R/trayectorias.b.R
+msgid "The Hausman test cannot be calculated with these data."
+msgstr "La prueba de Hausman no se puede calcular con estos datos."
+
+#: R/predecir.b.R
+msgid "The interval lies between “From” and “To”."
+msgstr "Entre «Desde» y «Hasta» está el intervalo."
+
+#: R/dependencia.b.R
+msgid ""
+"The last %d observations do not complete a year and are not included in any "
+"segment."
+msgstr "Los últimos %d datos no completan un año y no entran en ningún tramo."
+
+#: R/dependencia.b.R
+msgid ""
+"The last observation does not complete a year and is not included in any "
+"segment."
+msgstr "El último dato no completa un año y no entra en ningún tramo."
+
+#: R/trayectorias.b.R
+msgid ""
+"The last three columns measure risk. Compare the percentage of those who "
+"stay in the situation with that of those who enter it: the larger the gap, "
+"the more it matters to have been in it already."
+msgstr ""
+"Las tres últimas columnas miden el riesgo. Compare el porcentaje de quienes "
+"siguen en la situación con el de quienes entran: cuanto mayor es la "
+"distancia, más pesa haber estado ya en ella."
+
+#: R/predecir.b.R
+msgid ""
+"The last year you entered is not in the series, which runs from %d to %d. "
+"Write it with four digits."
+msgstr ""
+"El último año que ha escrito no está en la serie, que va de %d a %d. "
+"Escríbalo con cuatro cifras."
+
+#: R/predecir.b.R
+msgid ""
+"The Ljung-Box test is available with the “Autoregressive” and “ARIMA” "
+"methods."
+msgstr "La prueba de Ljung-Box se ofrece con las formas «Autorregresivo» y «ARIMA»."
+
+#: R/predecir.b.R
+msgid ""
+"The mean error in % is very high because some actual value is very small. In "
+"that case, the mean error without the percentage is a better guide."
+msgstr ""
+"El error medio en % es muy alto porque algún dato real es muy pequeño. En "
+"ese caso orienta mejor el error medio sin porcentaje."
+
+#: dependencia/results/resumen.title
+msgid "The memory of the series in a few figures"
+msgstr "La memoria de la serie en pocas cifras"
+
+#: R/predecir.b.R
+msgid ""
+"The method that wins here may lose in another period. If the difference is "
+"small, choose the one that is easiest to explain."
+msgstr ""
+"La que gana aquí puede perder en otro periodo. Si la diferencia es pequeña, "
+"conviene elegir la más sencilla de explicar."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The month of the event is not recognized. Enter its name or a number from 1 "
+"to 12."
+msgstr ""
+"No se reconoce el mes del acontecimiento. Escriba su nombre o un número del "
+"1 al 12."
+
+#: R/util.R
+msgid ""
+"The months or quarters have been read from the variable “{variable}”, which "
+"contains full dates."
+msgstr ""
+"Los meses o trimestres se han leído de la variable «{variable}», que "
+"contiene fechas completas."
+
+#: R/predecir.b.R
+msgid ""
+"The numbers in the first brackets show how many previous observations are "
+"used, how many differences are taken and how many recent errors are taken "
+"into account."
+msgstr ""
+"Los números del primer paréntesis indican cuántos datos anteriores se usan, "
+"cuántas diferencias se hacen y cuántos errores recientes se tienen en cuenta."
+
+#: R/acontecimientos.b.R
+msgid "The pattern changes"
+msgstr "La pauta cambia"
+
+#: R/acontecimientos.b.R
+msgid "The pattern includes the trend and the value of each {period}."
+msgstr "La pauta incluye la tendencia y el valor de cada {period}."
+
+#: R/acontecimientos.b.R
+msgid "The pattern is the trend."
+msgstr "La pauta es la tendencia."
+
+#: dependencia/options/distancia/uno.title
+msgid "The previous observation"
+msgstr "El dato anterior"
+
+#: R/acontecimientos.b.R
+msgid "The quarter of the event is not recognized. Enter a number from 1 to 4."
+msgstr "No se reconoce el trimestre del acontecimiento. Escriba un número del 1 al 4."
+
+#: R/predecir.b.R
+msgid ""
+"The residuals are the part of the data that the model does not explain. If "
+"the model has made good use of the past, no memory should be left in them. "
+"The test starts from that idea. If p is below 0.05, there is still "
+"dependence: the model can be improved and its interval should be read with "
+"caution."
+msgstr ""
+"Los residuos son la parte de los datos que el modelo no explica. Si el "
+"modelo ha aprovechado bien el pasado, no debería quedar en ellos ninguna "
+"memoria. La prueba parte de esa idea. Si p es menor que 0,05, todavía hay "
+"dependencia: el modelo se puede mejorar y su intervalo debe leerse con "
+"prudencia."
+
+#: R/trayectorias.b.R
+msgid "The same person"
+msgstr "La misma persona"
+
+#: trayectorias/options/fijos.title
+msgid "The same person (fixed effects)"
+msgstr "La misma persona (efectos fijos)"
+
+#: R/predecir.b.R
+msgid "The second brackets say the same for the previous year."
+msgstr "El segundo paréntesis dice lo mismo para el año anterior."
+
+#: R/predecir.b.R
+msgid ""
+"The series has <b>few observations</b> (%d). The forecast is only a guide: "
+"with so little past, almost any future is possible."
+msgstr ""
+"La serie tiene <b>pocos datos</b> (%d). La predicción solo orienta: con tan "
+"poco pasado, casi cualquier futuro es posible."
+
+#: R/dependencia.b.R
+msgid ""
+"The series has <b>few observations</b> (%d). The results are a guide, but "
+"they do not allow firm conclusions."
+msgstr ""
+"La serie tiene <b>pocos datos</b> (%d). Los resultados orientan, pero no "
+"permiten conclusiones firmes."
+
+#: R/explorar.b.R
+msgid ""
+"The series has <b>negative values</b>: the difference from the mean cannot "
+"be expressed as a percentage."
+msgstr ""
+"La serie tiene <b>valores negativos</b>: la diferencia con la media no se "
+"puede expresar en porcentaje."
+
+#: explorar/results/resumen.title
+msgid "The series in a few figures"
+msgstr "La serie en pocas cifras"
+
+#: R/predecir.b.R
+msgid ""
+"The series is <b>too short</b> to forecast: %d observations would be left "
+"and at least %d are needed, three full years. Ask for fewer years of "
+"forecast or do not hold back data."
+msgstr ""
+"La serie es <b>demasiado corta</b> para predecir: quedarían %d datos y hacen "
+"falta al menos %d, tres años completos. Pida menos años de predicción o no "
+"reserve datos."
+
+#: R/predecir.b.R
+msgid ""
+"The series is <b>too short</b> to forecast: %d observations would be left "
+"and at least %d are needed. Ask for fewer years of forecast or do not hold "
+"back data."
+msgstr ""
+"La serie es <b>demasiado corta</b> para predecir: quedarían %d datos y hacen "
+"falta al menos %d. Pida menos años de predicción o no reserve datos."
+
+#: R/dependencia.b.R
+msgid ""
+"The series is <b>too short</b>: %d observations are left and at least ten "
+"are needed to study dependence."
+msgstr ""
+"La serie es <b>demasiado corta</b>: quedan %d datos y hacen falta al menos "
+"diez para estudiar la dependencia."
+
+#: R/dependencia.b.R
+msgid ""
+"The series is divided into consecutive segments of equal or similar length. "
+"The orange line is the mean of each one and the band shows its usual "
+"variation: one standard deviation above and one below. In a stationary "
+"series, the lines are at a similar height and the bands have a similar "
+"width. If not, the mean or the variation changes over time."
+msgstr ""
+"La serie se divide en tramos seguidos, de duración igual o parecida. La "
+"línea naranja es la media de cada uno y la franja muestra su variación "
+"habitual: una desviación típica por encima y otra por debajo. En una serie "
+"estacionaria, las líneas quedan a una altura parecida y las franjas tienen "
+"un ancho similar. Si no es así, la media o la variación cambian con el "
+"tiempo."
+
+#: R/predecir.b.R
+msgid "The series is too short for the Ljung-Box test."
+msgstr "La serie es demasiado corta para la prueba de Ljung-Box."
+
+#: acontecimientos/results/grafico.title
+msgid "The series, before and after"
+msgstr "La serie, antes y después"
+
+#: dependencia/results/dif.title
+msgid "The series, before and after differencing"
+msgstr "La serie, antes y después de la diferencia"
+
+#: dependencia/results/tramos.title
+msgid "The series, by segments"
+msgstr "La serie, por tramos"
+
+#: explorar/results/comp.title
+msgid "The series, separated into its components"
+msgstr "La serie, separada en sus componentes"
+
+#: R/acontecimientos.b.R
+msgid ""
+"The test assumes that the observations are independent. In a series they "
+"almost never are, so it tends to see more changes than there really are. A "
+"doubtful result should be treated as such."
+msgstr ""
+"La prueba supone que los datos son independientes. En una serie casi nunca "
+"lo son, así que tiende a ver más cambios de los que hay. Un resultado dudoso "
+"debe tomarse como tal."
+
+#: R/acontecimientos.b.R
+msgid ""
+"The test calculates a single pattern for the whole period and a different "
+"one for each segment."
+msgstr ""
+"La prueba calcula una sola pauta para todo el periodo y otra distinta para "
+"cada tramo."
+
+#: R/explorar.b.R
+msgid ""
+"The thick line is the mean of a full year around each date. Averaging over "
+"all the months removes the seasonality and leaves the underlying movement. "
+"That is why it does not reach the two ends."
+msgstr ""
+"La línea gruesa es la media de un año completo alrededor de cada fecha. Al "
+"promediar todos los meses se borra la estacionalidad y queda el movimiento "
+"de fondo. Por eso no llega hasta los extremos."
+
+#: R/trayectorias.b.R
+msgid ""
+"The third makes the same comparison and also removes what changed for "
+"everyone each year. If the difference is much smaller than in the first row, "
+"a good part of it already existed."
+msgstr ""
+"La tercera hace la misma comparación y descuenta además lo que cambió para "
+"todo el mundo cada año. Si la diferencia se reduce mucho respecto a la "
+"primera fila, buena parte de ella ya existía antes."
+
+#: generaciones/results/mapa.title
+msgid "The three clocks at once"
+msgstr "Los tres relojes a la vez"
+
+#: R/generaciones.b.R
+msgid ""
+"The three effects cannot be fully separated, because the generation is the "
+"year minus the age. Say which seems to matter most and why."
+msgstr ""
+"Los tres efectos no se pueden separar por completo, porque la generación es "
+"el año menos la edad. Diga cuál parece pesar más y por qué."
+
+#: trayectorias/results/personal.title
+msgid "The trajectories, in a few figures"
+msgstr "Las trayectorias, en pocas cifras"
+
+#: R/explorar.b.R
+msgid "The trend line cannot be drawn: <b>more than one year</b> of data is needed."
+msgstr ""
+"La línea de tendencia no se puede dibujar: hace falta <b>más de un año</b> "
+"de datos."
+
+#: acontecimientos/results/graficoDoble.title
+msgid "The two series"
+msgstr "Las dos series"
+
+#: R/util.R
+msgid ""
+"The variable “{variable}” contains no numbers. Check that you have chosen "
+"the right column."
+msgstr ""
+"La variable «{variable}» no contiene ningún número. Compruebe que ha elegido "
+"la columna correcta."
+
+#: R/trayectorias.b.R
+msgid "The variable “{variable}” has no data."
+msgstr "La variable «{variable}» no tiene ningún dato."
+
+#: R/trayectorias.b.R
+msgid ""
+"The variable in “Year” does not contain four-digit years. Its numbers are "
+"treated as <b>waves</b> of the survey."
+msgstr ""
+"La variable «Año» no contiene años de cuatro cifras. Sus números se tratan "
+"como <b>oleadas</b> de la encuesta."
+
+#: R/explorar.b.R
+msgid ""
+"The vertical axis does not necessarily start at zero: check the figures "
+"before calling a change large or small."
+msgstr ""
+"El eje vertical no empieza necesariamente en cero: fíjese en las cifras "
+"antes de decir que un cambio es grande o pequeño."
+
+#: trayectorias/results/agregado.title
+msgid "The whole group, year by year"
+msgstr "El conjunto, año a año"
+
+#: R/acontecimientos.b.R
+msgid "The year of the event is not recognized. Write it with four digits."
+msgstr "No se reconoce el año del acontecimiento. Escríbalo con cuatro cifras."
+
+#: R/generaciones.b.R
+msgid ""
+"The year runs from left to right and age from bottom to top. The darker the "
+"color, the higher the value. A dark horizontal stripe suggests an effect of "
+"age; a vertical one, an effect of the period. The orange lines follow the "
+"generations, which cross the map diagonally."
+msgstr ""
+"De izquierda a derecha avanza el año y de abajo arriba, la edad. Cuanto más "
+"oscuro es el color, mayor es el valor. Una franja horizontal oscura indica "
+"un efecto de la edad; una vertical, de la época. Las líneas naranjas siguen "
+"a las generaciones, que recorren el mapa en diagonal."
+
+#: R/explorar.b.R
+msgid ""
+"The year you asked to highlight is not in the series, which runs from %d to "
+"%d. Write it with four digits."
+msgstr ""
+"El año que ha pedido destacar no está en la serie, que va de %d a %d. "
+"Escríbalo con cuatro cifras."
+
+#: R/trayectorias.b.R
+msgid ""
+"The years are not consecutive. There may have been changes between two "
+"interviews that cannot be seen."
+msgstr ""
+"Los años no son seguidos. Entre dos entrevistas pudo haber cambios que no se "
+"ven."
+
+#: R/util.R
+msgid ""
+"The years are recognized, but not the months or quarters. Write them by name "
+"(January), as a number (1) or as Q1."
+msgstr ""
+"Se reconocen los años, pero no los meses o trimestres. Escríbalos con su "
+"nombre (Enero), con un número (1) o como T1."
+
+#: explorar/results/anios.title
+msgid "The years, one on top of another"
+msgstr "Los años, uno sobre otro"
+
+#: R/trayectorias.b.R
+msgid ""
+"There are <b>several rows for the same person or household and the same "
+"year</b>. If you are studying households, filter the data first to leave one "
+"row per household, for example with <i>one_per_household == 1</i>."
+msgstr ""
+"Hay <b>varias filas para la misma persona u hogar y el mismo año</b>. Si "
+"estudia hogares, filtre antes los datos para dejar una fila por hogar, por "
+"ejemplo con <i>cuenta_hogar == 1</i>."
+
+#: R/acontecimientos.b.R
+msgid ""
+"There are <b>too few observations</b> before the event to calculate what "
+"could be expected."
+msgstr ""
+"Antes del acontecimiento hay <b>muy pocos datos</b> para calcular lo que "
+"cabía esperar."
+
+#: R/predecir.b.R
+msgid "There are no actual data to compare with yet."
+msgstr "Todavía no hay datos reales con los que comparar."
+
+#: R/generaciones.b.R
+msgid "There are no data for these generations: {list}."
+msgstr "No hay datos de estas generaciones: {list}."
+
+#: R/generaciones.b.R
+msgid "There are no data for these years: {list}."
+msgstr "No hay datos de estos años: {list}."
+
+#: R/acontecimientos.b.R
+msgid "There are no data in one of the two segments."
+msgstr "No hay datos en uno de los dos tramos."
+
+#: R/acontecimientos.b.R
+msgid ""
+"There are not {asked} full years on both sides. {used} years before are "
+"compared with {used} after."
+msgstr ""
+"No hay {asked} años completos a los dos lados. Se comparan {used} años antes "
+"con {used} después."
+
+#: R/acontecimientos.b.R
+msgid ""
+"There are not %d full years on both sides. One year before is compared with "
+"one year after."
+msgstr ""
+"No hay %d años completos a los dos lados. Se compara un año antes con un año "
+"después."
+
+#: R/util.R
+msgid ""
+"There are several rows for the same date. A series needs a single "
+"observation per date: filter the data first (for example, a single region), "
+"add the month or quarter or, if the data are daily, aggregate them by month."
+msgstr ""
+"Hay varias filas para la misma fecha. Una serie necesita un solo dato por "
+"fecha: filtre antes los datos (por ejemplo, una sola comunidad autónoma), "
+"añada el mes o el trimestre o, si los datos son diarios, agrúpelos por meses."
+
+#: R/generaciones.b.R
+msgid ""
+"There are several rows with the same age and the same year. Their unweighted "
+"<b>mean</b> is used."
+msgstr ""
+"Hay varias filas con la misma edad y el mismo año. Se usa su <b>media</b>, "
+"sin ponderar."
+
+#: R/util.R
+msgid ""
+"There is one observation every three months. They are treated as "
+"<b>quarters</b>."
+msgstr "Hay un dato cada tres meses. Se tratan como <b>trimestres</b>."
+
+#: R/generaciones.b.R
+msgid ""
+"These generations have no data from the first age and cannot be added up: "
+"{list}."
+msgstr ""
+"Estas generaciones no tienen datos desde la primera edad y no se pueden "
+"sumar: {list}."
+
+#: R/predecir.b.R
+msgid ""
+"They all use the same data and forecast the same dates. The mean error shows "
+"how far they are from the actual data, whether above or below. The smaller, "
+"the better."
+msgstr ""
+"Todas usan los mismos datos y predicen las mismas fechas. El error medio "
+"indica cuánto se alejan de los datos reales, sin importar si es por arriba o "
+"por abajo. Cuanto menor, mejor."
+
+#: R/trayectorias.b.R
+msgid ""
+"Those who responded in {year} are followed. The last two columns separate "
+"them by their situation in that year."
+msgstr ""
+"Se sigue a quienes respondieron en {year}. Las dos últimas columnas los "
+"separan según su situación de ese año."
+
+#: package/analyses/explorar.menuGroup
+#: package/analyses/dependencia.menuGroup
+#: package/analyses/predecir.menuGroup
+#: package/analyses/acontecimientos.menuGroup
+#: package/analyses/trayectorias.menuGroup
+#: package/analyses/generaciones.menuGroup
+#: acontecimientos/options.menuGroup
+#: dependencia/options.menuGroup
+#: explorar/options.menuGroup
+#: generaciones/options.menuGroup
+#: predecir/options.menuGroup
+#: trayectorias/options.menuGroup
+msgid "tiempoSocial"
+msgstr ""
+
+#: R/explorar.b.R
+msgid ""
+"Time runs from left to right and the height shows the value of the variable "
+"at each moment. Look at three things: whether the line rises or falls in the "
+"long run, whether it repeats the same shape every year and whether any "
+"moment breaks the pattern."
+msgstr ""
+"El tiempo avanza de izquierda a derecha y la altura indica cuánto vale la "
+"variable en cada momento. Conviene mirar tres cosas: si la línea sube o baja "
+"a la larga, si repite el mismo dibujo cada año y si hay algún momento que "
+"rompe la pauta."
+
+#: acontecimientos/results/medias.columns.title
+#: dependencia/results/medias.columns.title
+#: explorar/results/resumen.columns.title
+#: predecir/results/tabla.columns.title
+msgid "To"
+msgstr "Hasta"
+
+#: R/trayectorias.b.R
+msgid ""
+"To compare each person with themselves, add a variable to “Possible "
+"influence” and enter the category of interest, for example “Unemployed”, in "
+"“Influencing category”."
+msgstr ""
+"Para comparar a cada persona consigo misma, añada una variable en «Qué puede "
+"influir» y escriba en «Categoría que influye» la que le interesa, por "
+"ejemplo «En paro»."
+
+#: package/analyses/trayectorias.title
+#: trayectorias/options.title
+#: trayectorias/ui.title
+#: trayectorias/results.title
+#: trayectorias/results/personal.columns.title
+msgid "Trajectories"
+msgstr "Trayectorias"
+
+#: R/explorar.b.R
+msgid "Trend"
+msgstr "Tendencia"
+
+#: R/dependencia.b.R
+#: dependencia/options/serie/no.title
+msgid "Unchanged"
+msgstr "Sin cambios"
+
+#: explorar/options/logaritmo.title
+msgid "Use logarithms"
+msgstr "Usar logaritmos"
+
+#: R/trayectorias.b.R
+msgid ""
+"Very few people move from one category to another in “Possible influence”. "
+"They cannot be compared with themselves."
+msgstr ""
+"Muy pocas personas cambian de una categoría a otra en «Qué puede influir». "
+"No se puede comparar a cada una consigo misma."
+
+#: explorar/ui[1][0][0].label
+msgid "View change over time"
+msgstr "Ver la evolución"
+
+#: trayectorias/results/abandono.columns.title
+msgid "Were in the situation"
+msgstr "Estaban en la situación"
+
+#: trayectorias/results/abandono.columns.title
+msgid "Were not"
+msgstr "No estaban"
+
+#: R/predecir.b.R
+msgid "What can be expected"
+msgstr "Lo que cabe esperar"
+
+#: acontecimientos/results/esperado.title
+msgid "What could be expected and what happened"
+msgstr "Lo que cabía esperar y lo que ocurrió"
+
+#: acontecimientos/options/valor.title
+#: acontecimientos/ui[0][0].label
+#: dependencia/options/valor.title
+#: dependencia/ui[0][0].label
+#: explorar/options/valor.title
+#: explorar/ui[0][0].label
+#: generaciones/options/valor.title
+#: generaciones/ui[0][0].label
+#: predecir/options/valor.title
+#: predecir/ui[0][0].label
+msgid "What is measured"
+msgstr "Qué se mide"
+
+#: explorar/results/meses.title
+msgid "What is particular about each period of the year"
+msgstr "Qué tiene de particular cada periodo del año"
+
+#: predecir/results/grafico.title
+msgid "What was expected"
+msgstr "Lo que se esperaba"
+
+#: R/predecir.b.R
+msgid "What was expected and what happened"
+msgstr "Lo que se esperaba y lo que ocurrió"
+
+#: explorar/results/resumen.columns.title
+msgid "When"
+msgstr "Cuándo"
+
+#: predecir/results/comparacion.title
+msgid "Which method makes the smallest error?"
+msgstr "¿Qué forma de predecir se equivoca menos?"
+
+#: trayectorias/options/abandono.title
+msgid "Who drops out"
+msgstr "Quién abandona"
+
+#: trayectorias/options/entradas.title
+#: trayectorias/results/entradas.title
+msgid "Who enters and who leaves"
+msgstr "Quién entra y quién sale"
+
+#: trayectorias/results/abandono.title
+msgid "Who stays and who drops out"
+msgstr "Quién sigue y quién abandona"
+
+#: dependencia/options/distancia.title
+msgid "With"
+msgstr "Con"
+
+#: R/dependencia.b.R
+msgid ""
+"With <b>annual data</b> only one difference is possible, that from the "
+"previous year. It is the one calculated."
+msgstr ""
+"Con <b>datos anuales</b> solo hay una diferencia posible, la del año "
+"anterior. Se ha calculado esa."
+
+#: R/explorar.b.R
+msgid ""
+"With <b>annual data</b> there is no seasonality to study: comparing years, "
+"the table of periods, the trend line and the components all need monthly or "
+"quarterly data."
+msgstr ""
+"Con <b>datos anuales</b> no hay estacionalidad que estudiar: comparar años, "
+"la tabla de periodos, la línea de tendencia y los componentes necesitan "
+"datos mensuales o trimestrales."
+
+#: R/dependencia.b.R
+msgid ""
+"With <b>annual data</b>, the previous observation is already that of the "
+"previous year. That difference has been calculated."
+msgstr ""
+"Con <b>datos anuales</b>, el dato anterior ya es el del año anterior. Se ha "
+"calculado esa diferencia."
+
+#: R/dependencia.b.R
+msgid ""
+"With annual data, “One year before” and “The previous observation” are the "
+"same."
+msgstr "Con datos anuales, «Un año antes» y «El dato anterior» son lo mismo."
+
+#: R/acontecimientos.b.R
+msgid ""
+"With annual data, each segment has only <b>{n} observations</b>. Increase "
+"the number of years compared, if you can."
+msgstr ""
+"Con datos anuales, cada tramo tiene solo <b>{n} datos</b>. Amplíe los años "
+"que se comparan, si puede."
+
+#: R/acontecimientos.b.R
+msgid ""
+"With annual data, each segment has only <b>1 observation</b>. Increase the "
+"number of years compared, if you can."
+msgstr ""
+"Con datos anuales, cada tramo tiene solo <b>1 dato</b>. Amplíe los años que "
+"se comparan, si puede."
+
+#: dependencia/results/resumen.columns.title
+msgid "With the previous observation"
+msgstr "Con el dato anterior"
+
+#: dependencia/results/resumen.columns.title
+msgid "With the previous year"
+msgstr "Con el año anterior"
+
+#: predecir/results/resumen.columns.title
+#: predecir/results/comparacion.columns.title
+msgid "Within the interval"
+msgstr "Aciertos del intervalo"
+
+#: acontecimientos/options/anio.title
+#: acontecimientos/ui[0][1].label
+#: dependencia/options/anio.title
+#: dependencia/ui[0][1].label
+#: explorar/options/anio.title
+#: explorar/ui[0][1].label
+#: generaciones/options/anio.title
+#: generaciones/ui[0][2].label
+#: predecir/options/anio.title
+#: predecir/ui[0][1].label
+#: trayectorias/options/anio.title
+#: trayectorias/ui[0][1].label
+#: trayectorias/results/agregado.columns.title
+#: trayectorias/results/abandono.columns.title
+msgid "Year"
+msgstr "Año"
+
+#: R/util.R
+msgid "year"
+msgstr "año"
+
+#: acontecimientos/options/fanio.title
+#: acontecimientos/ui[1][0][0].label
+msgid "Year of the event"
+msgstr "Año del acontecimiento"
+
+#: trayectorias/results/entradas.columns.title
+msgid "Years"
+msgstr "Años"
+
+#: R/util.R
+msgid "years"
+msgstr "años"
+
+#: acontecimientos/ui[1][1][0].label
+msgid "Years before and after"
+msgstr "Años antes y después"
+
+#: generaciones/options/anios.title
+#: generaciones/ui[1][1][0].label
+msgid "Years compared"
+msgstr "Años que se comparan"
+
+#: acontecimientos/options/ventana.title
+msgid "Years compared, before and after"
+msgstr "Años que se comparan, antes y después"
+
+#: predecir/options/anios.title
+msgid "Years to forecast"
+msgstr "Años que se predicen"
+
+#: R/dependencia.b.R
+msgid "Yes"
+msgstr "Sí"
+
+#: R/acontecimientos.b.R
+msgid "You can add the {period}. Otherwise, the first of the year is taken."
+msgstr "Puede añadir el {period}. Si no lo hace, se toma el primero del año."
+
+#: R/dependencia.b.R
+msgid "You can repeat the analysis with one of the differences."
+msgstr "Puede repetir el análisis con una de las diferencias."
+
+#: R/dependencia.b.R
+msgid "You can try another of the differences."
+msgstr "Puede probar con otra de las diferencias."

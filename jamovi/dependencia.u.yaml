@@ -1,4 +1,4 @@
-title: Dependencia y estacionariedad
+title: Dependence and stationarity
 name: dependencia
 jus: '3.0'
 stage: 0
@@ -10,15 +10,15 @@ children:
     stretchFactor: 1
     children:
       - type: TargetLayoutBox
-        label: Qué se mide
+        label: What is measured
         children:
           - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Año
+        label: Year
         children:
           - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Mes o trimestre (opcional)
+        label: Month or quarter (optional)
         children:
           - {type: VariablesListBox, name: periodo, maxItemCount: 1, isTarget: true}
   - type: LayoutBox
@@ -31,7 +31,7 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Dependencia
+            label: Dependence
             children:
               - type: CheckBox
                 name: frente
@@ -40,7 +40,7 @@ children:
               - {type: CheckBox, name: correlograma}
               - {type: CheckBox, name: valores}
           - type: Label
-            label: Estacionariedad
+            label: Stationarity
             children:
               - {type: CheckBox, name: comparar}
       - type: LayoutBox
@@ -49,18 +49,18 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Serie que se analiza
+            label: Series analyzed
             children:
               - {type: RadioButton, name: serie_no, optionName: serie, optionPart: 'no'}
               - {type: RadioButton, name: serie_dif1, optionName: serie, optionPart: dif1}
               - {type: RadioButton, name: serie_difa, optionName: serie, optionPart: difa}
               - {type: RadioButton, name: serie_ambas, optionName: serie, optionPart: ambas}
           - type: Label
-            label: Ayuda
+            label: Help
             children:
               - {type: CheckBox, name: ayuda}
   - type: CollapseBox
-    label: Para saber más
+    label: Further options
     collapsed: true
     stretchFactor: 1
     children:

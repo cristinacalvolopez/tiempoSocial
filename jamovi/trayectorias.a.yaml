@@ -1,74 +1,74 @@
 ---
 name: trayectorias
-title: Trayectorias
+title: Trajectories
 menuGroup: tiempoSocial
-menuTitle: 5. Trayectorias
-version: '0.4.2'
+menuTitle: 5. Trajectories
+version: '0.5.0'
 jas: '1.2'
 description:
-  main: Sigue a las mismas personas u hogares y muestra quién cambia y quién no.
+  main: Follows the same people or households and shows who changes and who does not.
 options:
   - name: data
     type: Data
   - name: id
-    title: Persona u hogar
+    title: Person or household
     type: Variable
     suggested: [id, nominal, continuous]
     permitted: [numeric, factor, id]
   - name: anio
-    title: Año
+    title: Year
     type: Variable
     suggested: [continuous, ordinal, nominal]
     permitted: [numeric, factor, id]
   - name: situacion
-    title: Situación que se estudia
+    title: Situation studied
     type: Variable
     suggested: [nominal, ordinal]
     permitted: [numeric, factor]
   - name: explica
-    title: Qué puede influir (opcional)
+    title: Possible influence (optional)
     type: Variable
     suggested: [nominal, ordinal]
     permitted: [numeric, factor]
     default: null
   - name: cuenta
-    title: Categorías que cuentan
+    title: Categories that count
     type: String
     default: ''
   - name: completas
-    title: Solo casos completos
+    title: Complete cases only
     type: Bool
     default: true
   - name: entradas
-    title: Quién entra y quién sale
+    title: Who enters and who leaves
     type: Bool
     default: true
   - name: dibujo
-    title: Dibujar trayectorias
+    title: Draw trajectories
     type: Bool
     default: true
   - name: abandono
-    title: Quién abandona
+    title: Who drops out
     type: Bool
     default: false
   - name: xsi
-    title: Categoría que influye
+    title: Influencing category
     type: String
     default: ''
   - name: xno
-    title: Se compara con (opcional)
+    title: Compared with (optional)
     type: String
     default: ''
   - name: fijos
-    title: La misma persona (efectos fijos)
+    title: The same person (fixed effects)
     type: Bool
     default: false
   - name: aleatorios
-    title: Efectos aleatorios y prueba de Hausman
+    title: Random effects and Hausman test
     type: Bool
     default: false
   - name: ayuda
-    title: Mostrar «Cómo se lee»
+    title: Show “How to read it”
     type: Bool
     default: true
 ...

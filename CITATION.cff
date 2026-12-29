@@ -6,12 +6,12 @@ authors:
   - family-names: "Calvo López"
     given-names: "Cristina"
     affiliation: "Universidad Nacional de Educación a Distancia (UNED)"
-version: 0.4.2
+version: 0.5.0
 date-released: 2026-12-29
 license: GPL-3.0-or-later
 url: "https://github.com/cristinacalvolopez/tiempoSocial"
 repository-code: "https://github.com/cristinacalvolopez/tiempoSocial"
-abstract: "Módulo de jamovi en castellano para explorar, describir e interpretar series temporales y datos longitudinales en ciencias sociales."
+abstract: "Módulo de jamovi en castellano y en inglés para explorar, describir e interpretar series temporales y datos longitudinales en ciencias sociales."
 keywords:
   - jamovi
   - series temporales

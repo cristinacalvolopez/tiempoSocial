@@ -1,8 +1,10 @@
 # tiempoSocial
 
-**Módulo de jamovi para estudiar cómo cambian los fenómenos sociales con el tiempo, con menús y ayuda en castellano.**
+[English](README.en.md)
 
-> **Estado:** versión 0.4.2. Los instaladores están en el apartado [Releases](https://github.com/cristinacalvolopez/tiempoSocial/releases).
+**Módulo de jamovi para estudiar cómo cambian los fenómenos sociales con el tiempo, con menús y ayuda en castellano y en inglés.**
+
+> **Estado:** versión 0.5.0. Los instaladores están en el apartado [Releases](https://github.com/cristinacalvolopez/tiempoSocial/releases).
 
 ## Para qué sirve
 
@@ -38,6 +40,10 @@ El módulo nace en la asignatura «Análisis Temporal de Fenómenos Sociológico
 
 En la pestaña «Análisis» aparecerá el botón **tiempoSocial**. Si jamovi dice que la instalación ha ido bien pero el botón no aparece, seguramente ha instalado el archivo de otro tipo de ordenador: elimínelo e instale el otro.
 
+## Idioma
+
+El módulo sigue el idioma de jamovi: castellano si jamovi está en castellano e inglés en los demás casos. Para cambiarlo, abra los ajustes, en los tres puntos de la esquina superior derecha de jamovi.
+
 ## Qué datos necesita
 
 Puede usar sus datos en cualquier formato que abra jamovi, como CSV, Excel o SPSS, organizados así:
@@ -50,19 +56,23 @@ Los meses y los trimestres pueden estar en castellano, inglés, portugués, fran
 
 ## Datos para practicar
 
-### Una serie inventada, dentro del módulo
+### Dentro del módulo
 
-El módulo incluye una **serie inventada**, [`biblioteca_inventada.csv`](data/biblioteca_inventada.csv): los préstamos mensuales de dos bibliotecas que no existen, entre 2010 y 2021. No son datos reales y solo sirven para practicar. En marzo de 2018, la primera biblioteca abre una sala de estudio y sus préstamos aumentan. La segunda sirve de comparación.
+El módulo incluye tres archivos con datos reales del Instituto Nacional de Estadística (INE), cada uno en castellano y en inglés. En jamovi, pulse las tres rayas de la esquina superior izquierda, «Abrir» y «Biblioteca de Datos», y entre en la carpeta `tiempoSocial`.
 
-1. En jamovi, pulse las tres rayas de la esquina superior izquierda, «Abrir» y «Biblioteca de Datos». En la carpeta `tiempoSocial`, abra «Biblioteca inventada (datos ficticios)».
-2. En «Análisis», pulse «tiempoSocial» y «1. Explorar la serie».
-3. Ponga `prestamos` en «Qué se mide», `anio` en «Año» y `mes` en «Mes o trimestre».
+| Archivo | Menús | Qué se pone en cada casilla |
+|---|---|---|
+| Matrimonios por mes (España, 2010-2025) | 1 a 4 | `matrimonios` en «Qué se mide», `anio` en «Año» y `mes` en «Mes o trimestre» |
+| Panel de condiciones de vida (España, 2022-2025) | 5 | `persona` en «Persona u hogar», `anio` en «Año» y `situacion_laboral` en «Situación que se estudia». En «Categorías que cuentan» se escribe `En paro` |
+| Fecundidad por edad (España, 1975-2025) | 6 | `tasa` en «Qué se mide», `edad` en «Edad» y `anio` en «Año» |
 
-Deben salir 144 datos, una media de 3025, un mínimo de 1341 en agosto de 2010 y un máximo de 4569 en mayo de 2021. La misma serie sirve para los menús 2, 3 y 4.
+En el menú 1 deben salir 192 datos, una media de 13642, un mínimo de 300 en abril de 2020 y un máximo de 27576 en septiembre de 2017. En el menú 5, un 9,9% en paro en 2022 y un 18,2% alguna vez en los cuatro años.
 
-### Datos reales, en la carpeta `datos`
+El panel es una selección de uno de cada diez hogares y está sin ponderar: sirve para practicar, no para describir a la población. Las fuentes, la licencia y los cambios están en [DATA_SOURCES.md](inst/DATA_SOURCES.md).
 
-La carpeta [`datos`](datos/) contiene nueve archivos con datos reales de España, listos para abrir en jamovi. No van dentro del módulo: hay que descargarlos aparte.
+### Más datos, en la carpeta `datos`
+
+La carpeta [`datos`](datos/) contiene nueve archivos con datos reales de España, listos para abrir en jamovi. Hay que descargarlos aparte.
 
 | Archivo | Contenido | Menús | Origen |
 |---|---|---|---|
@@ -110,7 +120,7 @@ GitHub ofrece también la cita en el botón «Cite this repository», a la derec
 
 [GPL-3.0 o posterior](LICENSE). Puede usar, copiar, modificar y compartir `tiempoSocial` libremente, también con fines comerciales. Si distribuye el módulo o una versión modificada, debe conservar los avisos de autoría, indicar los cambios y mantener la misma licencia. Se pide además citarlo como se indica arriba.
 
-Esta licencia no cubre los datos de la carpeta [`datos`](datos/). Los del INE se difunden con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y los del CIS, con sus [condiciones de reutilización](https://www.cis.es/es/condiciones-reutilizacion-datos-cis). En los dos casos hay que citar la fuente.
+Esta licencia no cubre los datos, ni los de la carpeta [`datos`](datos/) ni los que incluye el módulo. Los del INE se difunden con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y los del CIS, con sus [condiciones de reutilización](https://www.cis.es/es/condiciones-reutilizacion-datos-cis). En los dos casos hay que citar la fuente.
 
 ## Autoría y contacto
 

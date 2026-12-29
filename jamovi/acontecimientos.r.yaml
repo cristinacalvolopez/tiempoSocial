@@ -1,6 +1,6 @@
 ---
 name: acontecimientos
-title: Cambios y acontecimientos
+title: Changes and events
 jrs: '1.1'
 clearWith: [valor, anio, periodo, otra, fanio, fper, ventana]
 items:
@@ -9,19 +9,19 @@ items:
     type: Html
     visible: false
   - name: medias
-    title: Antes y después
+    title: Before and after
     type: Table
     rows: 2
     columns:
-      - {name: tramo, title: Tramo, type: text}
-      - {name: desde, title: Desde, type: text}
-      - {name: hasta, title: Hasta, type: text}
-      - {name: n, title: Datos, type: integer}
-      - {name: media, title: Media, type: text}
-      - {name: dif, title: Cambio, type: text}
-      - {name: pct, title: Cambio en %, type: text}
+      - {name: tramo, title: Segment, type: text}
+      - {name: desde, title: From, type: text}
+      - {name: hasta, title: To, type: text}
+      - {name: n, title: Observations, type: integer}
+      - {name: media, title: Mean, type: text}
+      - {name: dif, title: Change, type: text}
+      - {name: pct, title: 'Change in %', type: text}
   - name: grafico
-    title: La serie, antes y después
+    title: 'The series, before and after'
     type: Image
     width: 680
     height: 340
@@ -31,17 +31,17 @@ items:
     type: Html
     visible: (ayuda)
   - name: esperado
-    title: Lo que cabía esperar y lo que ocurrió
+    title: What could be expected and what happened
     type: Table
     rows: 1
     visible: (esperado)
     columns:
-      - {name: real, title: Media real después, type: text}
-      - {name: esp, title: Media esperada, type: text}
-      - {name: dif, title: Diferencia, type: text}
-      - {name: pct, title: Diferencia en %, type: text}
+      - {name: real, title: Actual mean after, type: text}
+      - {name: esp, title: Expected mean, type: text}
+      - {name: dif, title: Difference, type: text}
+      - {name: pct, title: 'Difference in %', type: text}
   - name: graficoEsp
-    title: Si todo hubiera seguido igual
+    title: If everything had stayed the same
     type: Image
     width: 680
     height: 340
@@ -52,32 +52,32 @@ items:
     type: Html
     visible: (esperado && ayuda)
   - name: chow
-    title: Prueba de Chow
+    title: Chow test
     type: Table
     rows: 1
     visible: (chow)
     columns:
       - {name: F, title: F, type: text}
-      - {name: g1, title: gl1, type: integer}
-      - {name: g2, title: gl2, type: integer}
+      - {name: g1, title: df1, type: integer}
+      - {name: g2, title: df2, type: integer}
       - {name: p, title: p, type: number, format: 'zto,pvalue'}
-      - {name: d, title: Conclusión, type: text}
+      - {name: d, title: Conclusion, type: text}
   - name: chowAyuda
     title: ''
     type: Html
     visible: (chow && ayuda)
   - name: doble
-    title: Doble diferencia
+    title: Difference in differences
     type: Table
     rows: 3
     visible: (doble)
     columns:
-      - {name: serie, title: Serie, type: text}
-      - {name: antes, title: Media antes, type: text}
-      - {name: despues, title: Media después, type: text}
-      - {name: cambio, title: Cambio, type: text}
+      - {name: serie, title: Series, type: text}
+      - {name: antes, title: Mean before, type: text}
+      - {name: despues, title: Mean after, type: text}
+      - {name: cambio, title: Change, type: text}
   - name: graficoDoble
-    title: Las dos series
+    title: The two series
     type: Image
     width: 680
     height: 400

@@ -1,6 +1,6 @@
 ---
 name: dependencia
-title: Dependencia y estacionariedad
+title: Dependence and stationarity
 jrs: '1.1'
 clearWith: [valor, anio, periodo, serie]
 items:
@@ -9,17 +9,17 @@ items:
     type: Html
     visible: false
   - name: resumen
-    title: La memoria de la serie en pocas cifras
+    title: The memory of the series in a few figures
     type: Table
     rows: 1
     columns:
-      - {name: serie, title: Serie que se analiza, type: text}
-      - {name: n, title: Datos, type: integer}
-      - {name: r1, title: Con el dato anterior, superTitle: Autocorrelación, type: text}
-      - {name: ra, title: Con el año anterior, superTitle: Autocorrelación, type: text}
-      - {name: lim, title: Banda del azar, type: text}
+      - {name: serie, title: Series analyzed, type: text}
+      - {name: n, title: Observations, type: integer}
+      - {name: r1, title: With the previous observation, superTitle: Autocorrelation, type: text}
+      - {name: ra, title: With the previous year, superTitle: Autocorrelation, type: text}
+      - {name: lim, title: Chance band, type: text}
   - name: dif
-    title: La serie, antes y después de la diferencia
+    title: 'The series, before and after differencing'
     type: Image
     width: 680
     height: 400
@@ -31,7 +31,7 @@ items:
     type: Html
     visible: (ayuda)
   - name: frente
-    title: Cada dato frente al anterior
+    title: Each observation against the previous one
     type: Image
     width: 520
     height: 400
@@ -43,7 +43,7 @@ items:
     type: Html
     visible: (frente && ayuda)
   - name: corr
-    title: Correlograma
+    title: Correlogram
     type: Image
     width: 680
     height: 320
@@ -51,20 +51,20 @@ items:
     visible: (correlograma)
     clearWith: [valor, anio, periodo, serie]
   - name: tabla
-    title: Autocorrelaciones
+    title: Autocorrelations
     type: Table
     rows: 0
     visible: (valores)
     columns:
-      - {name: k, title: Distancia, type: integer}
-      - {name: r, title: Autocorrelación, type: text}
-      - {name: fuera, title: Fuera de la banda, type: text}
+      - {name: k, title: Lag, type: integer}
+      - {name: r, title: Autocorrelation, type: text}
+      - {name: fuera, title: Outside the band, type: text}
   - name: corrAyuda
     title: ''
     type: Html
     visible: (ayuda)
   - name: tramos
-    title: La serie, por tramos
+    title: 'The series, by segments'
     type: Image
     width: 680
     height: 340
@@ -72,32 +72,32 @@ items:
     visible: (comparar)
     clearWith: [valor, anio, periodo, serie]
   - name: medias
-    title: ¿Se mantienen el nivel y la variación?
+    title: Do the level and the variation hold steady?
     type: Table
     rows: 0
     visible: (comparar)
     columns:
-      - {name: tramo, title: Tramo, type: text}
-      - {name: desde, title: Desde, type: text}
-      - {name: hasta, title: Hasta, type: text}
-      - {name: media, title: Media, type: number}
-      - {name: dt, title: Desviación típica, type: number}
+      - {name: tramo, title: Segment, type: text}
+      - {name: desde, title: From, type: text}
+      - {name: hasta, title: To, type: text}
+      - {name: media, title: Mean, type: number}
+      - {name: dt, title: Standard deviation, type: number}
   - name: tramosAyuda
     title: ''
     type: Html
     visible: (comparar && ayuda)
   - name: pruebas
-    title: Pruebas de estacionariedad
+    title: Stationarity tests
     type: Table
     rows: 2
     visible: (pruebas)
     columns:
-      - {name: p, title: Prueba, type: text}
-      - {name: parte, title: Punto de partida, type: text}
-      - {name: e, title: Resultado, type: text}
-      - {name: l, title: Se rechaza si, type: text}
-      - {name: k, title: Retardos, type: integer}
-      - {name: d, title: Decisión, type: text}
+      - {name: p, title: Test, type: text}
+      - {name: parte, title: Starting point, type: text}
+      - {name: e, title: Statistic, type: text}
+      - {name: l, title: Rejected if, type: text}
+      - {name: k, title: Lags, type: integer}
+      - {name: d, title: Decision, type: text}
   - name: conclusion
     title: ''
     type: Html

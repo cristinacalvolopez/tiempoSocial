@@ -1,4 +1,4 @@
-title: Cambios y acontecimientos
+title: Changes and events
 name: acontecimientos
 jus: '3.0'
 stage: 0
@@ -10,19 +10,19 @@ children:
     stretchFactor: 1
     children:
       - type: TargetLayoutBox
-        label: Qué se mide
+        label: What is measured
         children:
           - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Año
+        label: Year
         children:
           - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Mes o trimestre (opcional)
+        label: Month or quarter (optional)
         children:
           - {type: VariablesListBox, name: periodo, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Serie de comparación (opcional)
+        label: Comparison series (optional)
         children:
           - {type: VariablesListBox, name: otra, maxItemCount: 1, isTarget: true}
   - type: LayoutBox
@@ -35,11 +35,11 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Año del acontecimiento
+            label: Year of the event
             children:
               - {type: TextBox, name: fanio, format: string, label: ''}
           - type: Label
-            label: Mes o trimestre del acontecimiento
+            label: Month or quarter of the event
             children:
               - {type: TextBox, name: fper, format: string, label: ''}
       - type: LayoutBox
@@ -48,16 +48,16 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Años antes y después
+            label: Years before and after
             children:
               - {type: TextBox, name: ventana, format: number, label: ''}
           - type: Label
-            label: Resultados
+            label: Results
             children:
               - {type: CheckBox, name: esperado}
               - {type: CheckBox, name: ayuda}
   - type: CollapseBox
-    label: Para saber más
+    label: Further options
     collapsed: true
     stretchFactor: 1
     children:

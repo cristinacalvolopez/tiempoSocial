@@ -1,65 +1,65 @@
 ---
 name: acontecimientos
-title: Cambios y acontecimientos
+title: Changes and events
 menuGroup: tiempoSocial
-menuTitle: 4. Cambios y acontecimientos
-version: '0.4.2'
+menuTitle: 4. Changes and events
+version: '0.5.0'
 jas: '1.2'
 description:
-  main: Compara una serie antes y después de una fecha.
+  main: Compares a series before and after a date.
 options:
   - name: data
     type: Data
   - name: valor
-    title: Qué se mide
+    title: What is measured
     type: Variable
     suggested: [continuous]
     permitted: [numeric]
   - name: anio
-    title: Año
+    title: Year
     type: Variable
     suggested: [continuous, ordinal, nominal]
     permitted: [numeric, factor, id]
   - name: periodo
-    title: Mes o trimestre (opcional)
+    title: Month or quarter (optional)
     type: Variable
     suggested: [nominal, ordinal]
     permitted: [numeric, factor, id]
     default: null
   - name: otra
-    title: Serie de comparación (opcional)
+    title: Comparison series (optional)
     type: Variable
     suggested: [continuous]
     permitted: [numeric]
     default: null
   - name: fanio
-    title: Año del acontecimiento
+    title: Year of the event
     type: String
     default: ''
   - name: fper
-    title: Mes o trimestre del acontecimiento
+    title: Month or quarter of the event
     type: String
     default: ''
   - name: ventana
-    title: Años que se comparan, antes y después
+    title: 'Years compared, before and after'
     type: Integer
     min: 1
     max: 20
     default: 2
   - name: esperado
-    title: Comparar con lo que cabía esperar
+    title: Compare with what could be expected
     type: Bool
     default: true
   - name: chow
-    title: Prueba de Chow
+    title: Chow test
     type: Bool
     default: false
   - name: doble
-    title: Doble diferencia
+    title: Difference in differences
     type: Bool
     default: false
   - name: ayuda
-    title: Mostrar «Cómo se lee»
+    title: Show “How to read it”
     type: Bool
     default: true
 ...

@@ -1,65 +1,65 @@
 ---
 name: generaciones
-title: Edad, periodo y cohorte
+title: 'Age, period and cohort'
 menuGroup: tiempoSocial
-menuTitle: 6. Edad, periodo y cohorte
-version: '0.4.2'
+menuTitle: '6. Age, period and cohort'
+version: '0.5.0'
 jas: '1.2'
 description:
-  main: Compara edades, épocas y generaciones.
+  main: 'Compares ages, periods and generations.'
 options:
   - name: data
     type: Data
   - name: valor
-    title: Qué se mide
+    title: What is measured
     type: Variable
     suggested: [continuous]
     permitted: [numeric]
   - name: edad
-    title: Edad
+    title: Age
     type: Variable
     suggested: [continuous, ordinal]
     permitted: [numeric]
   - name: anio
-    title: Año
+    title: Year
     type: Variable
     suggested: [continuous, ordinal, nominal]
     permitted: [numeric, factor, id]
   - name: mapa
-    title: Mapa de edades y años
+    title: Map of ages and years
     type: Bool
     default: true
   - name: epocas
-    title: Comparar épocas
+    title: Compare periods in time
     type: Bool
     default: true
   - name: cohortes
-    title: Comparar generaciones
+    title: Compare generations
     type: Bool
     default: true
   - name: tabla
-    title: Tabla de generaciones
+    title: Table of generations
     type: Bool
     default: false
   - name: anios
-    title: Años que se comparan
+    title: Years compared
     type: String
     default: ''
   - name: generaciones
-    title: Generaciones que se comparan
+    title: Generations compared
     type: String
     default: ''
   - name: acumular
-    title: Sumar a lo largo de la edad
+    title: Add up over age
     type: Bool
     default: false
   - name: divisor
-    title: Dividir los datos entre
+    title: Divide the data by
     type: Number
     min: 0.000001
     default: 1
   - name: ayuda
-    title: Mostrar «Cómo se lee»
+    title: Show “How to read it”
     type: Bool
     default: true
 ...

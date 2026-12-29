@@ -1,6 +1,6 @@
 ---
 name: predecir
-title: Predecir y evaluar
+title: Forecast and evaluate
 jrs: '1.1'
 clearWith: [valor, anio, periodo, metodo, anios, reservar, hasta]
 items:
@@ -9,18 +9,18 @@ items:
     type: Html
     visible: false
   - name: resumen
-    title: La predicción en pocas cifras
+    title: The forecast in a few figures
     type: Table
     rows: 1
     columns:
-      - {name: metodo, title: Forma de predecir, type: text}
-      - {name: usa, title: Datos que usa, type: text}
-      - {name: predice, title: Lo que predice, type: text}
-      - {name: error, title: Error medio, type: text}
-      - {name: pct, title: Error medio en %, type: text}
-      - {name: dentro, title: Aciertos del intervalo, type: text}
+      - {name: metodo, title: Forecasting method, type: text}
+      - {name: usa, title: Data used, type: text}
+      - {name: predice, title: Period forecast, type: text}
+      - {name: error, title: Mean error, type: text}
+      - {name: pct, title: 'Mean error in %', type: text}
+      - {name: dentro, title: Within the interval, type: text}
   - name: grafico
-    title: Lo que se esperaba
+    title: What was expected
     type: Image
     width: 680
     height: 360
@@ -30,42 +30,42 @@ items:
     type: Html
     visible: (ayuda)
   - name: tabla
-    title: Predicciones, una a una
+    title: 'Forecasts, one by one'
     type: Table
     rows: 0
     visible: (tabla)
     columns:
-      - {name: fecha, title: Fecha, type: text}
-      - {name: pred, title: Predicción, type: text}
-      - {name: inf, title: Desde, superTitle: Intervalo del 95%, type: text}
-      - {name: sup, title: Hasta, superTitle: Intervalo del 95%, type: text}
-      - {name: real, title: Dato real, type: text}
-      - {name: dif, title: Diferencia, type: text}
+      - {name: fecha, title: Date, type: text}
+      - {name: pred, title: Forecast, type: text}
+      - {name: inf, title: From, superTitle: '95% interval', type: text}
+      - {name: sup, title: To, superTitle: '95% interval', type: text}
+      - {name: real, title: Actual value, type: text}
+      - {name: dif, title: Difference, type: text}
   - name: tablaAyuda
     title: ''
     type: Html
     visible: (tabla && ayuda)
   - name: comparacion
-    title: ¿Qué forma de predecir se equivoca menos?
+    title: Which method makes the smallest error?
     type: Table
     rows: 0
     visible: (comparar)
     columns:
-      - {name: metodo, title: Forma de predecir, type: text}
-      - {name: error, title: Error medio, type: text}
-      - {name: pct, title: Error medio en %, type: text}
-      - {name: dentro, title: Aciertos del intervalo, type: text}
+      - {name: metodo, title: Forecasting method, type: text}
+      - {name: error, title: Mean error, type: text}
+      - {name: pct, title: 'Mean error in %', type: text}
+      - {name: dentro, title: Within the interval, type: text}
   - name: comparacionAyuda
     title: ''
     type: Html
     visible: (comparar && ayuda)
   - name: modelos
-    title: Modelos ARIMA candidatos
+    title: Candidate ARIMA models
     type: Table
     rows: 0
     visible: (modelos)
     columns:
-      - {name: modelo, title: Modelo, type: text}
+      - {name: modelo, title: Model, type: text}
       - {name: aic, title: AIC, type: text}
       - {name: bic, title: BIC, type: text}
       - {name: nota, title: '', type: text}
@@ -74,16 +74,16 @@ items:
     type: Html
     visible: (modelos && ayuda)
   - name: residuos
-    title: Prueba de Ljung-Box
+    title: Ljung-Box test
     type: Table
     rows: 1
     visible: (residuos)
     columns:
-      - {name: ret, title: Retardos, type: integer}
-      - {name: q, title: Resultado, type: text}
-      - {name: gl, title: gl, type: integer}
+      - {name: ret, title: Lags, type: integer}
+      - {name: q, title: Statistic, type: text}
+      - {name: gl, title: df, type: integer}
       - {name: p, title: p, type: number, format: 'zto,pvalue'}
-      - {name: d, title: Conclusión, type: text}
+      - {name: d, title: Conclusion, type: text}
   - name: residuosAyuda
     title: ''
     type: Html

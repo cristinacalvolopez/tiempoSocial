@@ -1,6 +1,6 @@
 ---
 name: generaciones
-title: Edad, periodo y cohorte
+title: 'Age, period and cohort'
 jrs: '1.1'
 clearWith: [valor, edad, anio, anios, generaciones, acumular, divisor]
 items:
@@ -9,7 +9,7 @@ items:
     type: Html
     visible: false
   - name: mapa
-    title: Los tres relojes a la vez
+    title: The three clocks at once
     type: Image
     width: 680
     height: 420
@@ -20,7 +20,7 @@ items:
     type: Html
     visible: (mapa && ayuda)
   - name: epocas
-    title: Las edades, en distintas épocas
+    title: 'Ages, in different periods'
     type: Image
     width: 680
     height: 340
@@ -31,7 +31,7 @@ items:
     type: Html
     visible: (epocas && ayuda)
   - name: cohortes
-    title: Las generaciones, a cada edad
+    title: 'Generations, at each age'
     type: Image
     width: 680
     height: 340
@@ -42,10 +42,10 @@ items:
     type: Html
     visible: (cohortes && ayuda)
   - name: tabla
-    title: Las generaciones, en cifras
+    title: 'Generations, in figures'
     type: Table
     rows: 0
     visible: (tabla)
     columns:
-      - {name: edad, title: Edad, type: integer}
+      - {name: edad, title: Age, type: integer}
 ...

@@ -1,4 +1,4 @@
-title: Predecir y evaluar
+title: Forecast and evaluate
 name: predecir
 jus: '3.0'
 stage: 0
@@ -10,15 +10,15 @@ children:
     stretchFactor: 1
     children:
       - type: TargetLayoutBox
-        label: Qué se mide
+        label: What is measured
         children:
           - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Año
+        label: Year
         children:
           - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Mes o trimestre (opcional)
+        label: Month or quarter (optional)
         children:
           - {type: VariablesListBox, name: periodo, maxItemCount: 1, isTarget: true}
   - type: LayoutBox
@@ -31,13 +31,13 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Forma de predecir
+            label: Forecasting method
             children:
               - {type: RadioButton, name: metodo_repetir, optionName: metodo, optionPart: repetir}
               - {type: RadioButton, name: metodo_suavizado, optionName: metodo, optionPart: suavizado}
               - {type: RadioButton, name: metodo_autorregresivo, optionName: metodo, optionPart: autorregresivo}
           - type: Label
-            label: Resultados
+            label: Results
             children:
               - {type: CheckBox, name: tabla}
               - {type: CheckBox, name: comparar}
@@ -47,20 +47,20 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Predicción
+            label: Forecast
             children:
               - {type: TextBox, name: anios, format: number}
               - {type: CheckBox, name: reservar}
           - type: Label
-            label: Último año que se usa (opcional)
+            label: Last year used (optional)
             children:
               - {type: TextBox, name: hasta, format: string, label: ''}
           - type: Label
-            label: Ayuda
+            label: Help
             children:
               - {type: CheckBox, name: ayuda}
   - type: CollapseBox
-    label: Para saber más
+    label: Further options
     collapsed: true
     stretchFactor: 1
     children:

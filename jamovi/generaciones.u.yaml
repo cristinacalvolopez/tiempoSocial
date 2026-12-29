@@ -1,4 +1,4 @@
-title: Edad, periodo y cohorte
+title: 'Age, period and cohort'
 name: generaciones
 jus: '3.0'
 stage: 0
@@ -10,15 +10,15 @@ children:
     stretchFactor: 1
     children:
       - type: TargetLayoutBox
-        label: Qué se mide
+        label: What is measured
         children:
           - {type: VariablesListBox, name: valor, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Edad
+        label: Age
         children:
           - {type: VariablesListBox, name: edad, maxItemCount: 1, isTarget: true}
       - type: TargetLayoutBox
-        label: Año
+        label: Year
         children:
           - {type: VariablesListBox, name: anio, maxItemCount: 1, isTarget: true}
   - type: LayoutBox
@@ -31,14 +31,14 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Resultados
+            label: Results
             children:
               - {type: CheckBox, name: mapa}
               - {type: CheckBox, name: epocas}
               - {type: CheckBox, name: cohortes}
               - {type: CheckBox, name: tabla}
           - type: Label
-            label: Dividir los datos entre
+            label: Divide the data by
             children:
               - {type: TextBox, name: divisor, format: number, label: '', width: largest}
       - type: LayoutBox
@@ -47,15 +47,15 @@ children:
         fitToGrid: true
         children:
           - type: Label
-            label: Años que se comparan
+            label: Years compared
             children:
               - {type: TextBox, name: anios, format: string, label: '', width: largest}
           - type: Label
-            label: Generaciones que se comparan
+            label: Generations compared
             children:
               - {type: TextBox, name: generaciones, format: string, label: '', width: largest}
           - type: Label
-            label: Opciones
+            label: Options
             children:
               - {type: CheckBox, name: acumular}
               - {type: CheckBox, name: ayuda}

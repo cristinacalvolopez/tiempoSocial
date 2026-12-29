@@ -1,4 +1,13 @@
-MESES <- c('Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre')
+# Idiomas. Los textos estan en ingles dentro de .() y su traduccion, en jamovi/i18n. Las funciones que muestran textos reciben self,
+# porque jamovi sabe por el que idioma toca. pon() rellena los huecos de una frase: pon('{n} years', n = 3)
+pon <- function(texto, ...) { v <- list(...); for (k in names(v)) texto <- gsub(paste0('{', k, '}'), as.character(v[[k]]), texto, fixed = TRUE); texto }
+frases <- function(...) paste(c(...), collapse = ' ')
+lista_textos <- function(x) strsplit(x, ';', fixed = TRUE)[[1]]
+meses <- function(self) lista_textos(.('January;February;March;April;May;June;July;August;September;October;November;December'))
+meses_eje <- function(self) lista_textos(.('Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;Nov;Dec'))
+meses_fecha <- function(self) lista_textos(.('Jan.;Feb.;Mar.;Apr.;May;June;July;Aug.;Sept.;Oct.;Nov.;Dec.'))
+periodo_txt <- function(self, f) if (f == 12) .('month') else if (f == 4) .('quarter') else .('year')
+periodos_txt <- function(self, f) if (f == 12) .('months') else if (f == 4) .('quarters') else .('years')
 VERDE <- '#0F6B4F'; GRIS <- '#B9C2BE'; NARANJA <- '#C8551B'; TINTA <- '#26332E'
 
 # Tres primeras letras de cada mes en castellano, ingles, portugues, frances, italiano, catalan, gallego, aleman y euskera
@@ -54,7 +63,6 @@ periodo_en_anio <- function(x, a) {
     if (all(p == (a[k] + 1) %% 100)) return(NULL) # cursos: 2009-10, 2010-11
     r
 }
-cuantos <- function(n, uno, varios) paste(n, if (n == 1) uno else varios)
 leer_anio <- function(x) {
     t <- as.character(x)
     suppressWarnings(as.integer(ifelse(grepl('(1[89]|20)[0-9]{2}', t), sub('^.*?((1[89]|20)[0-9]{2}).*$', '\\1', t, perl = TRUE), NA)))
@@ -68,52 +76,54 @@ parece_miles <- function(v) {
     tres <- mean(abs(v * 100 - round(v * 100)) > 1e-6)
     if (tres > .5 && any(!dec & v >= 100)) 'seguro' else if (tres > .75 && min(v) >= 1) 'posible' else 'no'
 }
-num_es <- function(x, d = NULL) {
+# Numeros con los signos del idioma, que se toman del ejemplo 1,234.5 traducido
+num_es <- function(self, x, d = NULL) {
+    ej <- .('1,234.5'); dec <- substr(ej, nchar(ej) - 1, nchar(ej) - 1); mil <- substr(ej, 2, nchar(ej) - 5)
     if (is.null(d)) d <- if (max(abs(x), na.rm = TRUE) >= 100) 0 else 1
-    sub('^-', '\u2212', sub('^-(0(,0*)?)$', '\\1', formatC(x, format = 'f', digits = d, big.mark = '.', decimal.mark = ',')))
+    sub('^-', '\u2212', sub('^-(0([^0-9]0*)?)$', '\\1', formatC(x, format = 'f', digits = d, big.mark = mil, decimal.mark = dec)))
 }
 tema <- function() ggplot2::theme_minimal(base_size = 13) + ggplot2::theme(
     panel.grid.minor = ggplot2::element_blank(), panel.grid.major.x = ggplot2::element_blank(),
     panel.grid.major.y = ggplot2::element_line(colour = '#E3E8E6', linewidth = .4),
     text = ggplot2::element_text(colour = TINTA), axis.text = ggplot2::element_text(colour = '#56625D'),
     plot.background = ggplot2::element_rect(fill = 'white', colour = NA), strip.text = ggplot2::element_text(hjust = 0, face = 'bold'))
-etq_fecha <- function(a, p, f) if (f == 12) paste(tolower(MESES[p]), 'de', a) else if (f == 4) paste0(a, ', trimestre ', p) else as.character(a)
+etq_fecha <- function(self, a, p, f) if (f == 12) pon(.('{month} {year}'), month = meses(self)[p], month_lower = tolower(meses(self)[p]), year = a) else if (f == 4) pon(.('{year}, quarter {quarter}'), year = a, quarter = p) else as.character(a)
 texto_html <- function(x) gsub('>', '&gt;', gsub('<', '&lt;', gsub('&', '&amp;', x, fixed = TRUE), fixed = TRUE), fixed = TRUE)
 caja_aviso <- function(...) paste0('<div style="border-left:4px solid #C8551B;padding:6px 12px;max-width:640px"><p>', paste(c(...), collapse = '</p><p>'), '</p></div>')
 # Lee fechas y valores, avisa de lo que falla y devuelve la serie completa y en orden. La usan todos los menus.
 # s: i (posicion), a (anio), p (periodo), v (valor), t (fecha decimal); f: 12, 4 o 1; av: avisos; hu: fechas que faltan
-leer_serie <- function(datos, valor, anio, periodo = NULL, logaritmo = FALSE) {
+leer_serie <- function(self, datos, valor, anio, periodo = NULL, logaritmo = FALSE) {
     v <- jmvcore::toNumeric(datos[[valor]]); v[!is.finite(v)] <- NA # una columna calculada puede dar infinitos
     a <- leer_anio(datos[[anio]])
     av <- character()
     per <- if (is.null(periodo)) periodo_en_anio(datos[[anio]], a) else leer_periodos(datos[[periodo]])
-    if (any(per$tipo == 'otro' & !is.na(a))) jmvcore::reject('Los datos parecen semanales o semestrales. El módulo trabaja con datos anuales, trimestrales o mensuales: agrúpelos antes, por ejemplo con la media de cada mes o de cada año.')
-    if (is.null(periodo) && !is.null(per)) av <- c(av, paste0('Los meses o trimestres se han leído de la variable «', texto_html(anio), '», que contiene fechas completas.'))
+    if (any(per$tipo == 'otro' & !is.na(a))) jmvcore::reject(.('The data look weekly or half-yearly. The module works with annual, quarterly or monthly data: aggregate them first, for example with the mean of each month or year.'))
+    if (is.null(periodo) && !is.null(per)) av <- c(av, pon(.('The months or quarters have been read from the variable “{variable}”, which contains full dates.'), variable = texto_html(anio)))
     p <- if (is.null(per)) rep(1L, length(v)) else per$p
     ok <- !is.na(a) & !is.na(p)
-    if (!any(ok) && any(!is.na(a))) jmvcore::reject('Se reconocen los años, pero no los meses o trimestres. Escríbalos con su nombre (Enero), con un número (1) o como T1.')
-    if (!any(ok)) jmvcore::reject('No se reconoce ningún año o periodo. Compruebe que la variable «Año» contiene años de cuatro cifras.')
-    if (any(!ok)) av <- c(av, paste0('<b>', cuantos(sum(!ok), 'fila sin fecha reconocible</b> no se ha usado.', 'filas sin fecha reconocible</b> no se han usado.')))
+    if (!any(ok) && any(!is.na(a))) jmvcore::reject(.('The years are recognized, but not the months or quarters. Write them by name (January), as a number (1) or as Q1.'))
+    if (!any(ok)) jmvcore::reject(.('No year or period is recognized. Check that the variable in “Year” contains four-digit years.'))
+    if (any(!ok)) av <- c(av, if (sum(!ok) == 1) .('<b>1 row without a recognizable date</b> has not been used.') else pon(.('<b>{n} rows without a recognizable date</b> have not been used.'), n = sum(!ok)))
     d <- data.frame(a = a[ok], p = as.integer(p[ok]), v = v[ok])
-    if (all(is.na(d$v))) jmvcore::reject(paste0('La variable «', valor, '» no contiene ningún número. Compruebe que ha elegido la columna correcta.'))
-    if (anyDuplicated(d[c('a', 'p')])) jmvcore::reject('Hay varias filas para la misma fecha. Una serie necesita un solo dato por fecha: filtre antes los datos (por ejemplo, una sola comunidad autónoma), añada el mes o el trimestre o, si los datos son diarios, agrúpelos por meses.')
+    if (all(is.na(d$v))) jmvcore::reject(pon(.('The variable “{variable}” contains no numbers. Check that you have chosen the right column.'), variable = valor))
+    if (anyDuplicated(d[c('a', 'p')])) jmvcore::reject(.('There are several rows for the same date. A series needs a single observation per date: filter the data first (for example, a single region), add the month or quarter or, if the data are daily, aggregate them by month.'))
     f <- if (is.null(per)) 1L else if (max(d$p) > 4 || any(per$tipo == 'mes')) 12L else 4L
-    if (max(d$p) > 12 || min(d$p) < 1) jmvcore::reject('Los periodos deben ser meses (1 a 12) o trimestres (1 a 4).')
+    if (max(d$p) > 12 || min(d$p) < 1) jmvcore::reject(.('Periods must be months (1 to 12) or quarters (1 to 4).'))
     # fechas o meses separados de tres en tres (enero, abril, julio y octubre): son trimestres
-    if (f == 12 && length(m3 <- sort(unique(d$p))) == 4 && all(diff(m3) == 3)) { d$p <- match(d$p, m3); f <- 4L; av <- c(av, 'Hay un dato cada tres meses. Se tratan como <b>trimestres</b>.') }
+    if (f == 12 && length(m3 <- sort(unique(d$p))) == 4 && all(diff(m3) == 3)) { d$p <- match(d$p, m3); f <- 4L; av <- c(av, .('There is one observation every three months. They are treated as <b>quarters</b>.')) }
     pm <- parece_miles(d$v)
-    if (pm == 'seguro') av <- c(av, '<b>Revise el separador de miles.</b> Parece que jamovi ha leído como decimal el punto que separa los miles: 7.485 matrimonios se convierten en 7,485. Los resultados de abajo no son válidos. Haga una copia del archivo original, quite los puntos con un editor de texto y vuelva a abrirla.')
-    if (pm == 'posible') av <- c(av, '<b>Compruebe el separador de miles.</b> Casi todos los datos tienen tres decimales. Si en el original son números grandes, como 34.123, jamovi ha leído el punto de los miles como decimal: quite los puntos en una copia del archivo y vuelva a abrirla. Si los decimales son correctos, no haga caso de este aviso.')
-    if (logaritmo) { if (any(d$v <= 0, na.rm = TRUE)) jmvcore::reject('Los logaritmos exigen que todos los valores sean mayores que cero.'); d$v <- log(d$v) }
+    if (pm == 'seguro') av <- c(av, .('<b>Check the thousands separator.</b> jamovi seems to have read a full stop that separates thousands as a decimal point: 7.485, meaning more than seven thousand, has become a little over seven. The results below are not valid. Make a copy of the original file, remove the full stops with a text editor and open it again.'))
+    if (pm == 'posible') av <- c(av, .('<b>Check the thousands separator.</b> Almost all the values have three decimal places. If they are large numbers in the original file, such as 34.123 for more than thirty-four thousand, jamovi has read the full stop as a decimal point: remove the full stops in a copy of the file and open it again. If the decimals are correct, ignore this warning.'))
+    if (logaritmo) { if (any(d$v <= 0, na.rm = TRUE)) jmvcore::reject(.('Logarithms require all values to be greater than zero.')); d$v <- log(d$v) }
     i <- (d$a * f + d$p - 1L)
     todo <- seq(min(i), max(i))
     s <- data.frame(i = todo, a = todo %/% f, p = todo %% f + 1L, v = d$v[match(todo, i)])
     s$t <- s$a + (s$p - 1) / f
     hu <- sum(is.na(s$v))
-    if (hu > 0) av <- c(av, paste0('<b>', if (hu == 1) 'Falta ' else 'Faltan ', cuantos(hu, 'fecha</b> dentro de la serie. En el gráfico aparece como un hueco.', 'fechas</b> dentro de la serie. En el gráfico aparecen como huecos.')))
+    if (hu > 0) av <- c(av, if (hu == 1) .('<b>1 date is missing</b> within the series. It appears as a gap in the plot.') else pon(.('<b>{n} dates are missing</b> within the series. They appear as gaps in the plot.'), n = hu))
     list(s = s, f = f, av = av, hu = hu)
 }
-caja_ayuda <- function(...) paste0('<div style="background:#F1F6F3;padding:8px 14px;max-width:640px"><p><b>Cómo se lee.</b> ', paste(c(...), collapse = '</p><p>'), '</p></div>')
+caja_ayuda <- function(self, ...) paste0('<div style="background:#F1F6F3;padding:8px 14px;max-width:640px"><p><b>', .('How to read it.'), '</b> ', paste(c(...), collapse = '</p><p>'), '</p></div>')
 eje_anios <- function(s) { an <- diff(range(s$a)) + 1; ggplot2::scale_x_continuous(breaks = seq(min(s$a), max(s$a), by = max(1, ceiling(an / 9))), expand = ggplot2::expansion(mult = c(.01, .03))) }
 
 # --- Menu 2 -----------------------------------------------------------------------------------------
@@ -186,26 +196,26 @@ predice <- function(z, f, h, metodo) {
     list(m = m, l = m - q * se, u = m + q * se, res = as.numeric(stats::residuals(w$m)), np = w$np, nom = w$nom)
 }
 # Error medio absoluto, el mismo en %, y cuantas veces acierta el intervalo
-evalua <- function(b) {
+evalua <- function(self, b) {
     b <- b[!is.na(b$real), ]; if (!nrow(b)) return(list(e = '', p = '', d = ''))
     e <- abs(b$real - b$m)
-    list(e = num_es(mean(e), if (stats::median(abs(b$real)) >= 100) 0 else 2), p = if (any(b$real <= 0)) 'No procede' else paste0(num_es(100 * mean(e / b$real), 1), '%'), d = paste(sum(b$real >= b$l & b$real <= b$u), 'de', nrow(b)))
+    list(e = num_es(self, mean(e), if (stats::median(abs(b$real)) >= 100) 0 else 2), p = if (any(b$real <= 0)) .('Not applicable') else paste0(num_es(self, 100 * mean(e / b$real), 1), '%'), d = pon(.('{hits} of {total}'), hits = sum(b$real >= b$l & b$real <= b$u), total = nrow(b)))
 }
-etq_corta <- function(a, p, f) if (f == 12) paste(c('ene.','feb.','mar.','abr.','may.','jun.','jul.','ago.','sept.','oct.','nov.','dic.')[p], a) else if (f == 4) paste0('T', p, ' ', a) else as.character(a)
+etq_corta <- function(self, a, p, f) if (f == 12) paste(meses_fecha(self)[p], a) else if (f == 4) paste0(.('Q'), p, ' ', a) else as.character(a)
 
 # --- Menus 5 y 6 ------------------------------------------------------------------------------------
 # Que filas estan en las categorias escritas (nombres o codigos separados por ;). NA si no hay dato
-en_categorias <- function(x, texto, nombre) {
+en_categorias <- function(self, x, texto, nombre) {
     pide <- trimws(strsplit(texto, ';', fixed = TRUE)[[1]]); pide <- pide[nzchar(pide)]
     e <- as.character(x); cod <- if (is.factor(x)) tryCatch(as.character(jmvcore::toNumeric(x)), error = function(z) e) else e
     n <- function(z) chartr('\u00e1\u00e9\u00ed\u00f3\u00fa', 'aeiou', tolower(trimws(z)))
     falta <- pide[!(n(pide) %in% n(e)) & !(pide %in% cod)]
-    if (length(falta)) jmvcore::reject(paste0('No encuentro la categoría «', falta[1], '» en ', nombre, '. Las que hay son: ', ver_categorias(x), '. Escríbalas igual, separadas por punto y coma.'))
+    if (length(falta)) jmvcore::reject(pon(.('The category “{category}” is not in {variable}. The categories are: {list}. Write them in the same way, separated by semicolons.'), category = falta[1], variable = nombre, list = ver_categorias(x)))
     r <- n(e) %in% n(pide) | cod %in% pide; r[is.na(x) | !nzchar(e)] <- NA; r
 }
 ver_categorias <- function(x) { v <- if (is.factor(x)) levels(droplevels(x)) else as.character(sort(unique(x))); paste(utils::head(v[nzchar(v)], 12), collapse = '; ') }
-pct_es <- function(x, d = 1) if (length(x) != 1 || !is.finite(x)) '' else paste0(num_es(100 * x, d), '%')
-ent_es <- function(x) formatC(x, format = 'd', big.mark = '.', decimal.mark = ',')
+pct_es <- function(self, x, d = 1) if (length(x) != 1 || !is.finite(x)) '' else paste0(num_es(self, 100 * x, d), '%')
+ent_es <- function(self, x) { ej <- .('1,234.5'); formatC(x, format = 'd', big.mark = substr(ej, 2, nchar(ej) - 5), decimal.mark = substr(ej, nchar(ej) - 1, nchar(ej) - 1)) }
 # Panel: y (0/1) frente a x (0/1), con el anio como control. Efectos fijos con errores agrupados por persona
 panel_xy <- function(id, an, y, x) {
     g <- match(id, unique(id)); n <- max(g); Ti <- tabulate(g, n); N <- length(y)
