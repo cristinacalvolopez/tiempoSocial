@@ -27,8 +27,8 @@ The module follows the language of jamovi: Spanish if jamovi is in Spanish and E
 
 ## Installation
 
-1. Install jamovi from [www.jamovi.org](https://www.jamovi.org). Choose the “Solid” version: the module was developed with jamovi 2.7.41.
-2. In [Releases](https://github.com/cristinacalvolopez/tiempoSocial/releases), download the `.jmo` file for your computer: `Windows_y_Mac_Intel.jmo` for Windows and Intel Macs, `Mac_Apple.jmo` for Macs with an Apple processor.
+1. Install jamovi from [www.jamovi.org](https://www.jamovi.org). On Windows and Mac, choose the “Solid” version: the module was developed with jamovi 2.7.41. On Linux, install the version from [Flathub](https://flathub.org/apps/org.jamovi.jamovi), from the 28 series.
+2. In [Releases](https://github.com/cristinacalvolopez/tiempoSocial/releases), download the `.jmo` file for your computer: `Windows_y_Mac_Intel.jmo` for Windows and Intel Macs, `Mac_Apple.jmo` for Macs with an Apple processor and `Linux.jmo` for Linux.
 3. In jamovi, open the “Analyses” tab, click “Modules” at the top right, then “jamovi library” and “Sideload”.
 4. Click the arrow and choose the `.jmo` file.
 
@@ -53,7 +53,7 @@ These are the values you should get:
 
 The panel is unweighted: its results are for practice and are not estimates for the population. Sources, licence and changes made are in [DATA_SOURCES.md](inst/DATA_SOURCES.md). INE does not take part in, sponsor or endorse this module.
 
-The [`datos`](datos/) folder has more real data on Spain, from INE and the Centro de Investigaciones Sociológicas (CIS), with names and documentation in Spanish.
+The [`datos`](datos/) folder has more real data on Spain, from INE, the Centro de Investigaciones Sociológicas (CIS) and the POLAT political panel (Universitat Autònoma de Barcelona), with names and documentation in Spanish.
 
 ## Using your own data
 

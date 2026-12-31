@@ -25,7 +25,7 @@ El módulo nace en la asignatura «Análisis Temporal de Fenómenos Sociológico
 
 ## Cómo descargarlo e instalarlo
 
-1. Instale jamovi desde [www.jamovi.org](https://www.jamovi.org). Elija la versión «Solid»: el módulo se ha desarrollado con jamovi 2.7.41.
+1. Instale jamovi desde [www.jamovi.org](https://www.jamovi.org). En Windows y Mac, elija la versión «Solid»: el módulo se ha desarrollado con jamovi 2.7.41. En Linux, instale la de [Flathub](https://flathub.org/apps/org.jamovi.jamovi), de la serie 28.
 2. En [Releases](https://github.com/cristinacalvolopez/tiempoSocial/releases), descargue el archivo `.jmo` que corresponda a su ordenador:
 
    | Ordenador | Archivo terminado en |
@@ -33,6 +33,7 @@ El módulo nace en la asignatura «Análisis Temporal de Fenómenos Sociológico
    | Windows | `Windows_y_Mac_Intel.jmo` |
    | Mac con procesador Intel | `Windows_y_Mac_Intel.jmo` |
    | Mac con procesador Apple (M1 y siguientes) | `Mac_Apple.jmo` |
+   | Linux | `Linux.jmo` |
 
 3. El archivo no se abre con doble clic. En jamovi, abra la pestaña «Análisis» y pulse «Módulos», arriba a la derecha.
 4. Elija «Biblioteca jamovi» y después «Carga lateral».
@@ -72,7 +73,7 @@ El panel es una selección de uno de cada diez hogares y está sin ponderar: sir
 
 ### Más datos, en la carpeta `datos`
 
-La carpeta [`datos`](datos/) contiene nueve archivos con datos reales de España, listos para abrir en jamovi. Hay que descargarlos aparte.
+La carpeta [`datos`](datos/) contiene doce archivos con datos reales de España, listos para abrir en jamovi. Hay que descargarlos aparte.
 
 | Archivo | Contenido | Menús | Origen |
 |---|---|---|---|
@@ -80,16 +81,19 @@ La carpeta [`datos`](datos/) contiene nueve archivos con datos reales de España
 | `nacimientos_mes` | Nacimientos, España y comunidades | 1 a 4 | INE, tabla 46682 |
 | `paro_trimestre` | Tasa de paro por edad y sexo | 1 a 4 | INE, tabla 65219 |
 | `religiosidad_mes` | Autodefinición religiosa | 1, 2 y 4 | CIS, serie F.1.04.01.103 |
+| `religiosidad_trimestre` | Lo mismo, con la media de cada trimestre | 1 a 4 | CIS, serie F.1.04.01.103 |
 | `ideologia_mes` | Escala de izquierda a derecha | 1, 2 y 4 | CIS, series A.3.06.01.087 y A.3.06.01.032 |
+| `ideologia_trimestre` | Escala de 1 a 10, con la media de cada trimestre | 1 a 4 | CIS, serie A.3.06.01.087 |
 | `internet_comunidades` | Uso de internet por comunidades | 1 | INE, tabla 45877 |
 | `ecv_panel` y `ecv_panel_4_anios` | Panel de condiciones de vida | 5 | INE, Encuesta de Condiciones de Vida 2022-2025 |
+| `panel_politico` | Voto y actitudes políticas de las mismas personas | 5 | Panel POLAT, Universitat Autònoma de Barcelona |
 | `fecundidad_edad` | Fecundidad por edad de la madre | 6 | INE, tabla 1406 |
 
-Las dos series del CIS tienen meses sin encuesta. Por eso no sirven para predecir (menú 3) y el menú 2 no calcula con ellas las pruebas ADF y KPSS. En `internet_comunidades` hay que elegir antes una comunidad con un filtro de jamovi, por ejemplo `comunidad == 'España'`.
+Las dos series mensuales del CIS tienen meses sin encuesta. Por eso no sirven para predecir (menú 3) y el menú 2 no calcula con ellas las pruebas ADF y KPSS. Para eso están las versiones por trimestres, que no tienen huecos. En `internet_comunidades` hay que elegir antes una comunidad con un filtro de jamovi, por ejemplo `comunidad == 'España'`.
 
-Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Origen de los datos de religiosidad e ideología: Centro de Investigaciones Sociológicas. Consulta: 29 de diciembre de 2026. Ni el INE ni el CIS participan en este módulo, lo patrocinan o lo apoyan.
+Elaboración propia con datos extraídos del sitio web del INE: www.ine.es. Origen de los datos de religiosidad e ideología: Centro de Investigaciones Sociológicas. Consulta: 29 de diciembre de 2026. Datos del panel político: Pannico, R. et al. (2025), *POLAT Panel. Spanish Political Attitudes Dataset (12 waves)*, versión 4, https://doi.org/10.34810/data1486, consultados el 31 de diciembre de 2026. Ninguna de estas instituciones participa en este módulo, lo patrocina o lo apoya.
 
-Antes de usarlos, lea [las fuentes, las condiciones y los límites de cada archivo](datos/README.md). Si los emplea en un trabajo, cite al organismo que los publica, no solo el módulo.
+Antes de usarlos, lea [las fuentes, las condiciones y los límites de cada archivo](datos/README.md). Si los emplea en un trabajo, cite a quien los publica, no solo el módulo.
 
 ## Comprobaciones
 
@@ -120,7 +124,7 @@ GitHub ofrece también la cita en el botón «Cite this repository», a la derec
 
 [GPL-3.0 o posterior](LICENSE). Puede usar, copiar, modificar y compartir `tiempoSocial` libremente, también con fines comerciales. Si distribuye el módulo o una versión modificada, debe conservar los avisos de autoría, indicar los cambios y mantener la misma licencia. Se pide además citarlo como se indica arriba.
 
-Esta licencia no cubre los datos, ni los de la carpeta [`datos`](datos/) ni los que incluye el módulo. Los del INE se difunden con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y los del CIS, con sus [condiciones de reutilización](https://www.cis.es/es/condiciones-reutilizacion-datos-cis). En los dos casos hay que citar la fuente.
+Esta licencia no cubre los datos, ni los de la carpeta [`datos`](datos/) ni los que incluye el módulo. Los del INE y los del panel POLAT se difunden con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y los del CIS, con sus [condiciones de reutilización](https://www.cis.es/es/condiciones-reutilizacion-datos-cis). En todos los casos hay que citar la fuente.
 
 ## Autoría y contacto
 
